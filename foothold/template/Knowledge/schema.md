@@ -74,6 +74,8 @@ audience: "Defence supplier community"
 
 A pack page that takes in notes from Alexandria lists their ids in the field `absorbs`, as a list: `absorbs: [bid-0001, bid-0006]`. It may go on any page type. Each id is three lower-case letters, a hyphen and four digits, and the pack's checks refuse anything else.
 
+A page with no frontmatter records what it absorbs elsewhere: a skill's reference page in that skill's changelog, and the vault's own `CLAUDE.md`, which has no frontmatter, here: it absorbs kna-0003.
+
 ## What a skill reads and writes
 
 Each skill says which folders it reads from and which it writes to, in two fields at the top of its `SKILL.md`:

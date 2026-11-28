@@ -59,7 +59,7 @@ Large primes and system integrators that serve as strategic partners to MOD, oft
 - Rolls-Royce
 - Thales UK
 
-The exact 18-name list is not consistently published; defer to current gov.uk and MOD Acquisition Pipeline output for the formal designation.
+The exact 18-name list is not consistently published; defer to current gov.uk output for the formal designation.
 
 ## Mid-tier suppliers
 

@@ -2,7 +2,7 @@
 type: reference
 status: active
 created: 2026-07-02
-last_reviewed: 2026-10-15
+last_reviewed: 2026-11-28
 tags: [reading-list, uk-defence, reference]
 ---
 
@@ -14,7 +14,7 @@ What to read to get up to speed on the UK defence landscape, sorted by type rath
 
 - **Strategic Defence Review 2025** (gov.uk). The document reshaping everything else on this list. Read the summary at minimum; the landscape pages in this vault describe the world it created.
 - **Defence Industrial Strategy 2025** (gov.uk). How the government intends to treat industry, including SMEs; the source of the SME targets and the DIJC.
-- **[The Defence Investment Plan](https://www.gov.uk/government/publications/the-defence-investment-plan)** (MOD and HM Treasury, 30 June 2026). £298bn over four years: where the money is actually going, and what was cancelled. This vault's reading of it is [[Intelligence/defence-landscape/Defence Investment Plan 2026|Defence Investment Plan 2026]]. Read alongside the [[Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline|MOD Acquisition Pipeline]] to see spend turning into tenders.
+- **[The Defence Investment Plan](https://www.gov.uk/government/publications/the-defence-investment-plan)** (MOD and HM Treasury, 30 June 2026). £298bn over four years: where the money is actually going, and what was cancelled. This vault's reading of it is [[Intelligence/defence-landscape/Defence Investment Plan 2026|Defence Investment Plan 2026]]. Read alongside the MOD's pipeline notices (UK01) on [[Intelligence/defence-landscape/Portals/Find a Tender Service|Find a Tender]] to see spend turning into tenders; they replaced the [[Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline|MOD Acquisition Pipeline]] publication, withdrawn on 14 October 2026.
 - **[MOD SME Action Plan](https://www.gov.uk/government/publications/mod-small-and-medium-sized-enterprise-sme-action-plan)** (21 July 2026). How the MOD intends to make it easier for SMEs to win work, led by the Defence Office for Small Business Growth.
 - **National Armaments Director Group pages** (gov.uk). The org chart behind [[Intelligence/defence-landscape/MOD Structure|MOD Structure]]; check here when a body seems to have changed its name, because it probably has.
 

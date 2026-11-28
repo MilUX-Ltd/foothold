@@ -6081,6 +6081,12 @@
   {
    "from": "Intelligence/defence-landscape/Portals/DefTechLink",
    "origin": "body",
+   "to": "Intelligence/defence-landscape/Portals/Find a Tender Service",
+   "type": "mentions"
+  },
+  {
+   "from": "Intelligence/defence-landscape/Portals/DefTechLink",
+   "origin": "body",
    "to": "Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline",
    "type": "mentions"
   },
@@ -6220,6 +6226,12 @@
    "from": "Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline",
    "origin": "body",
    "to": "Intelligence/defence-landscape/Portals/Defence Sourcing Portal",
+   "type": "mentions"
+  },
+  {
+   "from": "Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline",
+   "origin": "body",
+   "to": "Intelligence/defence-landscape/Portals/Find a Tender Service",
    "type": "mentions"
   },
   {
@@ -11162,7 +11174,7 @@
    "layer": "defence",
    "name": "MOD Acquisition Pipeline",
    "path": "Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline.md",
-   "status": "active",
+   "status": "retired",
    "website": "https://www.gov.uk/government/publications/mod-acquisition-pipeline"
   },
   {

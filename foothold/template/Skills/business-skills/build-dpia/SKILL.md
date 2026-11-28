@@ -10,7 +10,7 @@ description: |
   "build a DPIA", "create a DPIA", "data protection impact assessment", "do I need
   a DPIA", "DPIA for my business", "GDPR impact assessment", or when the founder
   asks to assess the data-protection risk of how they process personal data.
-version: 1.0.2
+version: 1.0.3
 framework: "ICO DPIA template (UK GDPR Article 35)"
 last_reviewed: 2026-11-28
 maintainer: MilUX
@@ -129,7 +129,7 @@ Ask the founder whether they want a PDF version of the DPIA. If yes, build one f
 1. Convert the DPIA markdown body to HTML (pandoc if available), strip any vault wikilinks to plain text, and place it inside the template, filling the cover fields (document title, the controller, the author, the date, the review date).
 2. If the founder has a brand (colours, logo, fonts) recorded in their vault, apply it. Otherwise use the clean neutral style in the template.
 3. Render to PDF with WeasyPrint: `python3 -c "from weasyprint import HTML; HTML('dpia.html').write_pdf('...')"`, writing the PDF next to the markdown in `Operations/`.
-4. If WeasyPrint is not installed, offer to install it (`pip install weasyprint --break-system-packages`), or fall back to leaving the styled HTML file so the founder can print to PDF from a browser. Tell the founder honestly which happened.
+4. If WeasyPrint is not installed, do not install it and do not offer to. Tell the founder that making the PDF needs WeasyPrint, which they can install themselves if they want it, in a Python virtual environment and never into the system's own Python. Then leave the DPIA markdown and the styled HTML file in `Operations/` so the founder can print to PDF from a browser, and tell them honestly that no PDF was made.
 
 ### Step 9. Close out
 
@@ -140,4 +140,4 @@ Tell the founder, in plain English, where everything is: the DPIA markdown, the 
 
 ## Consent and audit footer
 
-This skill is maintained by MilUX as part of the Foothold pack. It does not phone home, send telemetry, or collect any data about the founder or their business. It reads the founder's own vault to draft the DPIA, writes only to the founder's `Operations/` folder (and, with consent, registers a scheduled task), and makes no external calls except, if the founder asks, fetching public guidance from the ICO, legislation.gov.uk and GOV.UK. The optional PDF install, if the founder agrees to it, reaches the Python package index. Every write and every schedule is made with the founder's explicit consent.
+This skill is maintained by MilUX as part of the Foothold pack. It does not phone home, send telemetry, or collect any data about the founder or their business. It reads the founder's own vault to draft the DPIA, writes only to the founder's `Operations/` folder (and, with consent, registers a scheduled task), and makes no external calls except, if the founder asks, fetching public guidance from the ICO, legislation.gov.uk and GOV.UK. The skill never installs software: making the PDF uses WeasyPrint only if the founder already has it, and reaches nothing outside their machine. Every write and every schedule is made with the founder's explicit consent.

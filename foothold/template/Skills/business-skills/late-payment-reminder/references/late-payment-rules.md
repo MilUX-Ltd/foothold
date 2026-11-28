@@ -17,11 +17,11 @@ Sources: [charging interest](https://www.gov.uk/late-commercial-payments-interes
 
 Each letter raises the stakes one step, and none needs emotion: the statute supplies the numbers.
 
-1. **Reminder.** Invoice, due date, amount, a copy attached. Assume good faith.
-2. **Second reminder.** Names the Act, states that interest is accruing at the statutory rate from the due date, and gives the daily figure.
-3. **Final notice.** The daily interest and the date it runs from, the fixed recovery fee, a final date, and the next step named: a court claim or debt recovery.
+1. **Reminder.** The invoice number and what it was for, that it is overdue, and a request for a payment date. It assumes good faith, and mentions the daily interest and the fixed recovery fee only as what could be added if the invoice stays unpaid.
+2. **Second reminder.** Names the Act, and says the daily interest at the statutory rate and the fixed recovery fee will be added to the next invoice unless payment arrives.
+3. **Final notice.** The daily interest, accrued from the original due date, the fixed recovery fee, seven days to pay, and the next step named: a court claim or debt recovery.
 
-Show the working in letters two and three: the daily rate and the date it runs from. A precise figure is harder to dismiss than a principle.
+Every letter shows the working: the daily figure and how it is made up, 8% plus the base rate. A precise figure is harder to dismiss than a principle.
 
 ## Keep a record per client
 
