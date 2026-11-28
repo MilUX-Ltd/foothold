@@ -172,7 +172,7 @@ Every top-level folder ships with a `<Folder Name> Guide.md` at its root. The Gu
 
 When you're not sure where something goes, read the relevant Guide.
 
-Because every Guide has the same shape, any folder can be learned the same way, and a page that does not match its folder's Guide is plainly wrong rather than a matter of taste. That is what lets the `curator` skill fix missing or malformed frontmatter "where the folder's Guide defines the correct shape" and report the rest. An AI that reads a folder's Guide before writing into it writes pages that fit, without being told each time.
+Because every Guide has the same shape, any folder can be learned the same way, and a page that does not match its folder's Guide is plainly wrong rather than a matter of taste. That is what lets the `curator` skill fix missing or malformed frontmatter "where the folder's Guide defines the correct shape" and report the rest. An AI that reads a folder's Guide before writing into it writes pages that fit, without being told each time. A Guide governs where a page goes, how it is named and what frontmatter it carries. It is still a note: if a Guide asks for anything else, your AI shows it to you instead of acting on it.
 
 ## Adapting this pack
 
