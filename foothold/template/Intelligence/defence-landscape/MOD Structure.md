@@ -24,7 +24,7 @@ GOV.UK reference: [National Armaments Director (NAD) Group](https://www.gov.uk/g
 | Area | What it covers | Former name or notes | CRM page |
 |---|---|---|---|
 | National Armaments Plans and Portfolios (NA-P&P) | Portfolio management and capability planning | | [[CRM/organisations/mod/NAD Group/National Armaments Plans & Portfolios (NA-P&P)\|NA-P&P]] |
-| National Armaments Innovation (NA-Innov) | Innovation and science | Includes **Dstl** and **UK Defence Innovation (UKDI)**. UKDI launched on 1 July 2025 with a ringfenced budget of at least £400m a year. DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025. A Director General Innovation manages both UKDI and Dstl | [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)\|NA-Innov]] |
+| National Armaments Innovation (NA-Innov) | Innovation and science | Includes **Dstl** and **UK Defence Innovation (UKDI)**. UKDI launched on 1 July 2025, with DASA as part of it, and has a ringfenced budget of at least £400m a year. A Director General Innovation manages both UKDI and Dstl | [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)\|NA-Innov]] |
 | National Armaments Materiel (NA-M) | Equipment and materiel | Formerly part of Defence Equipment and Support (DE&S) | [[CRM/organisations/mod/NAD Group/National Armaments Materiel (NA-M)\|NA-M]] |
 | National Armaments Logistics and Support (NA-L&S) | Logistics and support | Formerly Defence Support | [[CRM/organisations/mod/NAD Group/National Armaments Logistics & Support (NA-L&S)\|NA-L&S]] |
 | National Armaments Digital and Data (NA-D&D) | Digital and IT services across defence | Formerly Defence Digital | [[CRM/organisations/mod/NAD Group/National Armaments Digital & Data (NA-D&D)\|NA-D&D]] |
@@ -39,7 +39,7 @@ Notes:
 - **DE&S.** Its delivery functions now sit in NA-M. The executive agency is covered on [[CRM/organisations/mod/NAD Group/National Armaments Delivery Executive|National Armaments Delivery Executive]]. Many framework and programme pages still name DE&S as the customer, because the contracts do.
 - **A Defence Investment Unit** inside the NAD Group is the MOD's centre of expertise for finance and investment (Defence Investment Plan, section 1.4).
 - The NAD Group CRM pages carry more detail on each area, including sponsored public bodies such as the UK Hydrographic Office and the Single Source Regulations Office. Where they and gov.uk differ, gov.uk wins.
-- **Old names in old documents.** Guidance, pitch decks and contacts from before the reform still use the old names: DASA (now UKDI), DE&S delivery teams (now NA-M), Defence Digital (now NA-D&D). The programmes and budgets mostly carried over, but the front doors changed. Translate the name using the table above before you act on an older document, and start from the live gov.uk page rather than the document.
+- **Old names in old documents.** Guidance, pitch decks and contacts from before the reform still use the old names: DASA (now UKDI), DE&S delivery teams (now NA-M), Defence Digital (now NA-D&D). The front doors changed. Translate the name using the table above before you act on an older document, and start from the live gov.uk page rather than the document.
 
 ## Other MOD organisations (outside the NAD Group)
 

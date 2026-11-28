@@ -15,19 +15,19 @@ Procurement and opportunity-discovery portals that defence-sector SMEs need to k
 
 A new supplier needs a handful of free registrations, and the discipline to watch them:
 
-1. **The Defence Sourcing Portal**, where the MOD publishes all its advertised contracts. Register and set alerts for the categories you actually sell in.
+1. **The Defence Sourcing Portal**, which MOD guidance says is mandated for MOD procurements up to OFFICIAL-SENSITIVE valued over £10,000. Register and set alerts for the categories you actually sell in.
 2. **The Central Digital Platform.** Since 1 April 2026, before a public buyer publishes the details of even a smaller contract it must publish (from £12,000 for central government buyers such as the MOD, £30,000 for most others), it must confirm the supplier has registered on the platform and get its unique identifier. Larger contracts ask more of you; the Central Digital Platform page sets out what. Registration is free; do it once, well before a deadline, and keep it current. See [[Intelligence/defence-landscape/Portals/Central Digital Platform|Central Digital Platform]].
-3. **Contracts Finder and Find a Tender**, for the wider public sector. Defence-adjacent work in security, resilience and the emergency services often appears there rather than on the Defence Sourcing Portal.
+3. **Contracts Finder and Find a Tender**, for the wider public sector. Security, resilience and emergency-services work bought by public bodies other than the MOD is advertised there, not on the Defence Sourcing Portal.
 4. **The Helios SME Portal**, so prime supply-chain teams can find you.
 
-Then add the **MOD Acquisition Pipeline**: it is a forward look, not a tender board, and it is the published notice of what to start positioning for.
+Then watch the MOD's **UK01 pipeline notices** on Find a Tender: they are a forward look, not a tender board. They replaced the MOD Acquisition Pipeline publication, which was withdrawn on 14 October 2026.
 
 ## UK government portals
 
 - [[Intelligence/defence-landscape/Portals/Helios SME Portal|Helios SME Portal]]. Essential SME registration. JOSCAR-linked.
 - [[Intelligence/defence-landscape/Portals/Contracts Finder|Contracts Finder]]. Central live-opportunity index for UK public-sector contracts.
-- [[Intelligence/defence-landscape/Portals/Defence Sourcing Portal|Defence Sourcing Portal]]. MOD-specific supplier portal, free to use. The MOD publishes all its advertised contracts here.
-- [[Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline|MOD Acquisition Pipeline]]. Forward-look publication for upcoming MOD procurement activity.
+- [[Intelligence/defence-landscape/Portals/Defence Sourcing Portal|Defence Sourcing Portal]]. MOD-specific supplier portal, free to use. MOD guidance says it is mandated for MOD procurements up to OFFICIAL-SENSITIVE valued over £10,000.
+- [[Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline|MOD Acquisition Pipeline]]. Withdrawn on 14 October 2026; the MOD now publishes its pipeline as UK01 notices on Find a Tender.
 - [[Intelligence/defence-landscape/Portals/Central Digital Platform|Central Digital Platform]]. Procurement Act 2023 platform. Registration is required before award, including, since 1 April 2026, for notifiable below-threshold contracts.
 - [[Intelligence/defence-landscape/Portals/Find a Tender Service|Find a Tender Service (FTS)]]. Central publication service for high-value (above-threshold) public procurement notices. Post-Brexit replacement for OJEU / TED; sits inside the Central Digital Platform.
 
@@ -42,7 +42,7 @@ Then add the **MOD Acquisition Pipeline**: it is a forward look, not a tender bo
 
 ## Working pattern
 
-Register in an afternoon. Set alerts narrowly enough that you still read them. Review the acquisition pipeline monthly, and when something well ahead matches what you sell, start the conversation then, at industry days and through the buying organisation's front door, rather than when the notice is published. The portals are free; what they cost is the time to watch them.
+Register in an afternoon. Set alerts narrowly enough that you still read them. Review the MOD's UK01 pipeline notices on Find a Tender monthly, and when something well ahead matches what you sell, start the conversation then, at industry days and through the buying organisation's front door, rather than when the notice is published. The portals are free; what they cost is the time to watch them.
 
 ## Related
 

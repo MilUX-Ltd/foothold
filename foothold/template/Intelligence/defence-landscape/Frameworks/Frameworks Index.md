@@ -16,10 +16,10 @@ Commercial routes to market for defence technology companies. Each framework liv
 A framework is a pre-agreed commercial route: once you are on one that fits what you sell, buyers on it can contract you quickly. Start from what you sell:
 
 - **Digital services, software or cloud.** The Government Commercial Agency frameworks: G-Cloud for cloud hosting, software and support; Digital Outcomes and Specialists for digital outcomes, specialist roles and user research; Technology Services for larger IT services. DIPS is for MOD customers only and its supplier list is fixed until it ends, so the way in is associate or subcontract work through a supplier that holds a place.
-- **Engineering services into the MOD.** The Engineering Delivery Partner, through the Aurora Provider Network, which is how smaller engineering firms reach that work without a prime contract.
+- **Engineering services into the MOD.** The Engineering Delivery Partner, and the Aurora Provider Network of suppliers under it.
 - **Science and technology research.** Dstl's frameworks: Serapis, R-Cloud (a research marketplace, despite the name), ASTRID and the Weapons Sector Research Framework.
 - **Novel technology, new to the MOD.** The MOD commercial routes run by Commercial X, including the Neutral Vendor Framework for Innovation and the Commercial X Dynamic Market, which admit new suppliers.
-- **Proof of concept with a bigger partner.** DTEP grants pair a small supplier with a higher-tier partner.
+- **Proof of concept with a bigger partner.** DTEP grants pair a small supplier with a higher-tier partner; DTEP is closed to new applications, and UKDI lists its relaunch in its pipeline, date to be confirmed.
 
 One framework that carries your actual offer beats several that carry only your logo. Each framework's current generation, lots and reopening dates are on its operator's page, which outranks this index.
 

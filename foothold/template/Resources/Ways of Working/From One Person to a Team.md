@@ -23,7 +23,7 @@ Is the vault used every day, and corrected when it gets something wrong? If one 
 
 ### 2. One named curator
 
-One person decides what becomes part of the vault for good, and has the time in their diary to do it. In a small firm that is usually the operations lead rather than the managing director, because the weekly review is a standing job. Everyone else's new notes land in `Inbox/`, and the curator files or promotes them (rule R-06: promotion is deliberate). Without a curator, every person's version counts the same, and the same organisation ends up described on several pages (rule R-04: one home per entity). The `curator` skill does the mechanical part, fixing broken links and missing frontmatter and listing the rest for a person to decide. The write boundaries in `CLAUDE.md` say who may write where.
+One person decides what becomes part of the vault for good, and has the time in their diary to do it. Choose someone with time for a standing weekly review; that need not be the managing director. Everyone else's new notes land in `Inbox/`, and the curator files or promotes them (rule R-06: promotion is deliberate). Without a curator, every person's version counts the same, and the same organisation ends up described on several pages (rule R-04: entities live in CRM, one page each). The `curator` skill does the mechanical part, fixing broken links and missing frontmatter and listing the rest for a person to decide. The write boundaries in `CLAUDE.md` say who may write where.
 
 ### 3. What each person and tool can open
 

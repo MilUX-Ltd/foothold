@@ -52,7 +52,7 @@ The companion to the [[Intelligence/defence-landscape/Security Readiness Ladder|
 - Documents that stand up to scrutiny without a scramble.
 - A regular check of your policies against current rules. The Procurement Act 2023 came into force on 24 February 2025 and changed how public bodies buy ([GOV.UK: Transforming public procurement](https://www.gov.uk/government/collections/transforming-public-procurement)); more change will follow.
 - A current capability statement and past-performance file.
-- Early contact with the [[Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline|MOD Acquisition Pipeline]] rather than waiting for tenders to publish.
+- Early contact, prompted by the MOD's UK01 pipeline notices on [[Intelligence/defence-landscape/Portals/Find a Tender Service|Find a Tender]], rather than waiting for tenders to publish.
 
 The test of the whole ladder: a pre-qualification questionnaire answered from files you already hold.
 

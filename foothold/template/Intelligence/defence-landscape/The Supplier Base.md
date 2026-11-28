@@ -6,7 +6,7 @@ created: 2026-11-28
 last_reviewed: 2026-11-28
 parent: "[[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]"
 source: MOD trade, industry and contracts statistics and MOD announcements, gov.uk
-source-url: https://www.gov.uk/government/statistics/mod-trade-industry-and-contracts-2023/mod-trade-industry-and-contracts-2023
+source-url: https://www.gov.uk/government/statistics/mod-trade-industry-and-contracts-2026/mod-trade-industry-and-contracts-2026
 absorbs: [bid-0027]
 tags: [defence-landscape, uk-defence, suppliers, sme, market-structure]
 ---
@@ -15,16 +15,16 @@ tags: [defence-landscape, uk-defence, suppliers, sme, market-structure]
 
 Who else sells to the MOD, and what that means for a new entrant. The figures are the MOD's own; where this page and gov.uk disagree, gov.uk wins. To find the companies themselves, use [Tally](https://tally.milux.co.uk), a free, open directory of UK defence companies, clusters and defence sites, searchable by capability and place, built and run by MilUX.
 
-## The shape, in the MOD's numbers (2022/23)
+## The shape, in the MOD's numbers (2025/26)
 
-- **About 9,900 organisations** were paid by the MOD's core department in 2022/23, out of £33.0bn paid to UK and foreign-owned organisations (excluding Foreign Military Sales).
-- **424 of them**, about 4.3%, were paid more than £5m each.
-- **37%** of MOD procurement spending went to its top ten suppliers.
-- **5%** of MOD spending with UK industry in 2022/23 went to SMEs directly. The MOD gave 4% for 2023-24.
+- **About 9,700 organisations** were paid by the MOD's core department in 2025/26, out of £43.4bn paid to UK and foreign-owned organisations (excluding Foreign Military Sales).
+- **438 of them**, about 4.5%, were paid more than £5m each, and received about 95% of direct spending.
+- **40%** of MOD procurement spending went to its top ten suppliers.
+- **£1.3bn** of MOD direct spending with UK industry went to SMEs in 2025/26. The previous edition put the SME share at 4% for 2024/25.
 
-So the market is a short head of large firms holding the big contracts, and a long tail of firms paid smaller sums. The MOD itself spoke of "up to 12,000 SMEs" when it announced its SME measures in March 2025.
+So the market is a short head of large firms holding the big contracts, and a long tail of firms paid smaller sums. When it announced its SME measures in March 2025, the MOD said only 4% of its 2023-24 spending with UK industry went to SMEs.
 
-These figures are from the 2023 edition of the statistics. Check the [latest edition](https://www.gov.uk/government/statistics/mod-trade-industry-and-contracts-2023) before you quote them.
+These figures are from the 2026 edition of the statistics, published on 1 October 2026. Check for a later edition before you quote them.
 
 ## What it means for a new entrant
 
@@ -38,7 +38,8 @@ Tally lists UK defence companies, clusters and defence sites, and is free to sea
 
 ## Sources
 
-- GOV.UK: [MOD trade, industry and contracts 2023](https://www.gov.uk/government/statistics/mod-trade-industry-and-contracts-2023/mod-trade-industry-and-contracts-2023) (accredited official statistics, updated 15 February 2024).
+- GOV.UK: [MOD trade, industry and contracts 2026](https://www.gov.uk/government/statistics/mod-trade-industry-and-contracts-2026/mod-trade-industry-and-contracts-2026) (published 1 October 2026).
+- GOV.UK: [MOD trade, industry and contracts 2025](https://www.gov.uk/government/statistics/mod-trade-industry-and-contracts-2025/mod-trade-industry-and-contracts-2025) (the 4% SME share for 2024/25).
 - GOV.UK: [New measures to boost small businesses benefitting from UK's defence investment](https://www.gov.uk/government/news/new-measures-to-boost-small-businesses-benefitting-from-uks-defence-investment) (3 March 2025).
 - GOV.UK: [The Defence Investment Plan](https://www.gov.uk/government/publications/the-defence-investment-plan) (30 June 2026).
 - GOV.UK: [MOD SME Action Plan](https://www.gov.uk/government/publications/mod-small-and-medium-sized-enterprise-sme-action-plan) (21 July 2026).

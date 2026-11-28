@@ -51,7 +51,7 @@ ISN 2026/02 (30 March 2026) instructs MOD buyers that a supplier holding current
 
 One caution. MOD's Cyber Security Model guidance, last updated 6 March 2026, says "Suppliers with a valid DCC certificate are not yet exempt from completing elements of the SAQ". Expect to answer the questionnaire and use the certificate as the evidence behind your answers ([Cyber Security Model](https://www.gov.uk/guidance/cyber-security-model)).
 
-DCC was created with industry and IASME, the scheme's Certification Authority, as a way of independently evidencing compliance with the Cyber Security Model; certification is done by DCC certifying bodies. Certification can be obtained whether or not you hold a defence contract today, and covers only the legal entity assessed.
+DCC is MOD's way of independently evidencing compliance with the Cyber Security Model. IASME runs it, and certification is done by certification bodies IASME appoints. Certification can be obtained whether or not you hold a defence contract today, and covers only the legal entity assessed unless a group arrangement is approved ([ISN 2026/01](https://assets.publishing.service.gov.uk/media/69cba74d69dd81b3f213c618/ISN_2026-01_Update_to_DEFSTAN_05-138__Issue_4___covering_narrative-Clarification_to_Cyber_Security_Model_scope.pdf), Annex A; [Defence Digital blog](https://defencedigital.blog.gov.uk/2026/05/08/one-year-of-defence-cyber-certification-building-stronger-cyber-resilience-together/)).
 
 ## What Level 0 asks
 
@@ -62,7 +62,7 @@ MOD's Level 0 questionnaire preview (version 1.0, December 2025) asks:
 - **data security**: whether you have documented policies and procedures for complying with UK GDPR;
 - **resilience**: whether you have assessed how resilient your systems must be to cyber attack and system failure, and built that resilience in.
 
-In a five-person firm the head of cyber security is a named director, and the address is a mailbox someone reads. For the data security answer, a current DPIA and records of lawful basis are the evidence (the `build-dpia` skill builds one). For resilience, a short statement of what must keep working and how fast it must come back, and one restore you have actually tested, dated.
+In a small firm the head of cyber security can be a named director, and the address should be a mailbox someone reads. The data security question asks for documented policies and procedures for complying with UK GDPR; a DPIA, where your processing needs one, is part of that evidence, not all of it (the `build-dpia` skill builds one). For resilience, a short statement of what must keep working and how fast it must come back, and one restore you have actually tested, dated.
 
 Source: [CSM SAQ Level 0 preview](https://assets.publishing.service.gov.uk/media/69b00967671a8a924c83ef44/CSM_SAQ_Level_0_for_GOV.UK.pdf). IASME publishes applicant guides that go control by control.
 
@@ -84,11 +84,11 @@ A plan a prime can rely on has a date on every line, worked back from the date t
 1. **Scope statement.** The operations the business cannot run without, the systems and services under them (cloud and managed services included), which touch the internet, and why anything is left out.
 2. **Cyber Essentials to match.** Check that your Cyber Essentials scope covers that scope, and note the certificate's expiry; Level 0 asks you to commit to keeping it for the life of the contract. See [[Intelligence/defence-landscape/Cyber Essentials|Cyber Essentials]].
 3. **Book a certification body early**, before your evidence is finished.
-4. **The other two controls.** Data protection policies and procedures with DPIA evidence; a resilience statement with one tested restore, dated.
+4. **The other two controls.** Documented UK GDPR policies and procedures, with a DPIA where one is needed; a resilience statement with one tested restore, dated.
 5. **Named owners.** The head of cyber security and the monitored address.
 6. **A written answer to the prime** with those dates and the expected certificate date. If you cannot meet the prime's date, say so now with the dates you can meet; the Cyber Improvement Plan exists for that case.
 
-Several clocks now run side by side: the Cyber Essentials renewal, the DCC certificate, and on DEFCON 658 contracts the SAQ on each award anniversary. Put them in one calendar with an owner each.
+Several clocks now run side by side: the Cyber Essentials renewal, the DCC annual attestation and three-yearly recertification, and on DEFCON 658 contracts the SAQ on each award anniversary. Put them in one calendar with an owner each.
 
 ## Sources
 

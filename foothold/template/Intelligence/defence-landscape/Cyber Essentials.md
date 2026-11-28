@@ -13,7 +13,7 @@ absorbs: [cas-0002]
 
 # Cyber Essentials
 
-This page is a guide to published rules as at 28 November 2026. It is not legal advice. Where it and the NCSC requirements disagree, the NCSC requirements win. The scheme is revised each April, so check the requirements version and the question set every spring.
+This page is a guide to published rules as at 28 November 2026. It is not legal advice. Where it and the NCSC requirements disagree, the NCSC requirements win. The requirements change from time to time (v3.3 took effect in April 2026), so check the requirements version and the question set before every assessment.
 
 Cyber Essentials is the government-backed certification of five basic technical controls. In defence it is also the first thing MOD's Defence Cyber Certification asks for: MOD has asked every industry partner to reach Level 0 of that scheme by 31 December 2026, including Cyber Essentials across the business-critical systems in scope. See [[Intelligence/defence-landscape/Defence Cyber Certification|Defence Cyber Certification]].
 
@@ -38,7 +38,7 @@ The current requirements are NCSC's *Cyber Essentials: Requirements for IT Infra
 - **Phones and tablets used for work are in scope**, including personal devices that reach organisational data or services. A device used only for calls, texts and an authenticator app is out.
 - **Cloud services that hold your data or run your services are in scope and cannot be excluded.** You are responsible for every control, even where the provider carries some of them.
 - **Home working.** Home and remote devices used for the business are in scope. A router the company gives a worker is in scope; any other home router is out, so the software firewall on each device carries the firewall control. A worker on a corporate VPN sits behind the company firewall.
-- **Exclusions.** Anything left out must be justified, with an explanation of how it is kept separate. Each legal entity in scope is listed with its name, address and company number.
+- **Exclusions.** Anything left out must be justified to the assessor and described. Every legal entity in scope must be listed.
 
 A certificate covers a fixed certification period, not for ever. Renewing means a new assessment, on a new assessment account, against whatever requirements are current when that account is opened.
 

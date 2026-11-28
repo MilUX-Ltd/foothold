@@ -25,6 +25,7 @@ This is a screening orientation, not legal advice, and export controls carry cri
   - A new **open licence under the Agreement on Defence Export Controls**, for "de minimis" exports, was published on 9 September 2026 alongside an updated GCAP open licence (Notice to exporters 2026/19).
   - The **Control List Classification (CLC) service is paused** from 12 October 2026 (Notice to exporters 2026/22). Requests already submitted are still being processed, more slowly; new requests will not be processed; ECJU will update before the end of the year. You remain responsible for deciding whether your goods, software or technology are controlled.
   - The **military and dual-use open general export licences were expanded** on 14 October 2026 (Notice to exporters 2026/23). If an OGEL did not cover you before, check again.
+  - **Amendments to UK strategic export controls** were published on 23 October 2026 and updated on 11 November 2026 (Notice to exporters 2026/24). Read them if you are classifying an item now.
   - Check the [OGEL collection](https://www.gov.uk/government/collections/open-general-export-licences-ogels) and the [notices to exporters](https://www.gov.uk/government/collections/notices-to-exporters) for the live position.
 
 ## The trap founders miss: transfer counts as export

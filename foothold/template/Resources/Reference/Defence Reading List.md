@@ -43,7 +43,7 @@ The publications that orient a new defence-sector founder fastest. Curated for f
 | [Information and guidance for suppliers (gov.uk collection)](https://www.gov.uk/government/collections/information-and-guidance-for-suppliers) | The official supplier-guidance collection. The catch-all index for "how do I sell?" |
 | [SMEs: A guide to working with government (PDF)](https://assets.publishing.service.gov.uk/media/619fabe8e90e070448c51fb6/SME-Selling-to-Government-Guide.pdf) | Cabinet Office SME selling guide. Cross-government but the same buying authority concepts apply to Defence. |
 | [How to supply through the Government Commercial Agency](https://www.gca.gov.uk/how-to-supply) | Onboarding for suppliers from the Government Commercial Agency (formerly Crown Commercial Service); useful for understanding the wider HMG framework estate that Defence buys from. |
-| [What is a framework: procurement essentials (GCA)](https://www.gca.gov.uk/news/what-is-a-framework-procurement-essentials) | The plain-English explanation of framework agreements. |
+| [What is a framework: procurement essentials (GCA)](https://www.gca.gov.uk/news/what-is-a-framework-procurement-essentials) | A short explanation of framework agreements. |
 | [DSP Supplier Registration Guide (PDF)](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/956927/Defence_Sourcing_Portal_-_Supplier_Registration_Guide.pdf) | How to register on the MOD's e-sourcing portal. |
 | [MOD SME Action Plan (21 July 2026)](https://www.gov.uk/government/publications/mod-small-and-medium-sized-enterprise-sme-action-plan) | The current plan, led by the Defence Office for Small Business Growth: how the MOD will reduce barriers for SMEs. Replaces the 2019 plan. |
 | [MOD SME Action Plan 2019-2022 (PDF)](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/793101/20190405_SME_Action_Plan_2019.pdf) | Superseded by the 2026 plan; useful only for history. |
@@ -147,7 +147,7 @@ Dstl's "biscuit books" are accessible, defence-relevant primers — useful for a
 
 This is a reference index, not a curriculum. Reading the right dozen beats reading a hundred. The faster route in:
 
-1. **Start with three**: [How Defence Works](https://assets.publishing.service.gov.uk/media/5f6a2232e90e073fd9f7f466/20200922-How_Defence_Works_V6.0_Sep_2020.pdf) (the MOD's own primer on how the Department is structured and how decisions flow, version 6.0, September 2020), the SDR 2025, and the Procurement Act 2023 short guide for suppliers.
+1. **Start with three**: [How Defence Works](https://assets.publishing.service.gov.uk/media/5f6a2232e90e073fd9f7f466/20200922-How_Defence_Works_V6.0_Sep_2020.pdf) (the MOD's own primer on how the Department is structured and how decisions flow, version 6.0, September 2020; it predates the NAD Group, UKDI and CSOC, so read it alongside [[Intelligence/defence-landscape/MOD Structure|MOD Structure]]), the SDR 2025, and the Procurement Act 2023 short guide for suppliers.
 2. **Then the money and the direction**: the Defence Industrial Strategy 2025 and the Defence Investment Plan (2026), read as a demand signal in [[Intelligence/defence-landscape/Defence Investment Plan 2026|Defence Investment Plan 2026]].
 3. **One innovation anchor**: read How to work with UKDI, and the Defence AI Playbook before any AI pitch.
 4. **One doctrinal touch**: skim Global Strategic Trends.

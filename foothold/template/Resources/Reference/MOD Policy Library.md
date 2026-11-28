@@ -16,7 +16,7 @@ Work out which family a document belongs to before you read it, because each car
 
 - **JSPs (Joint Service Publications) are policy:** how Defence governs itself, what must be done and who owns it. When a contract or a customer invokes a JSP, the question is obligation and ownership. Read the parts invoked; JSPs are long and specific about who must do what.
 - **Def Stans (Defence Standards) are technical standards:** what a thing must be and how that is shown. They matter when a tender or contract names them, at the issue named, so check the current issue every time; a bid that cites a superseded issue reads badly.
-- **Doctrine (JDPs) and concept notes are thinking:** how Defence intends to operate, and where that thinking is heading. They do not bind a supplier, but they are the customer's own published account of its problems, and concept notes signal where requirements may go. Echo their framing accurately in bids, and read them on the same rhythm as the [[Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline|MOD Acquisition Pipeline]].
+- **Doctrine (JDPs) and concept notes are thinking:** how Defence intends to operate, and where that thinking is heading. They do not bind a supplier, but they are the customer's own published account of its problems, and concept notes signal where requirements may go. Echo their framing accurately in bids, and read them on the same rhythm as the MOD's UK01 pipeline notices on [[Intelligence/defence-landscape/Portals/Find a Tender Service|Find a Tender]].
 
 ## Joint Service Publications (JSPs)
 
@@ -85,7 +85,7 @@ Useful starting points, with their GOV.UK titles:
 
 ## Defence-Innovation guidance
 
-DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025. GOV.UK marks the [Defence and Security Accelerator organisation page](https://www.gov.uk/government/organisations/defence-and-security-accelerator) as merged; some DASA titles remain.
+DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025. The [Defence and Security Accelerator organisation page](https://www.gov.uk/government/organisations/defence-and-security-accelerator) on GOV.UK now says DASA became part of UK Defence Innovation in February 2026, the date its GOV.UK pages moved; some DASA titles remain.
 
 - [UKDI Standard Terms and Conditions](https://www.gov.uk/guidance/defence-and-security-accelerator-terms-and-conditions-and-contract-guidance).
 - [Assessment process and criteria](https://www.gov.uk/guidance/assessment-process-and-criteria).
