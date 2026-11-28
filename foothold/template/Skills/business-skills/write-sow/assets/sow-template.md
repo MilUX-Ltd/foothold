@@ -83,7 +83,7 @@ This SOW starts on {{START}} and ends on acceptance of the final deliverable, ex
 
 ## 14. Status and IR35
 
-This Statement of Work has been drafted to reflect an outcome-based, supplier engagement consistent with an outside-IR35 position. It is not a determination of employment status for tax. Where the Client is a medium or large organisation, the Client is responsible for determining status under the off-payroll working rules and issuing a Status Determination Statement. Status is ultimately a question of fact about the working relationship. The parties should ensure the actual working practices match the terms set out here.
+This Statement of Work has been drafted to reflect an outcome-based, supplier engagement consistent with an outside-IR35 position. It is not a determination of employment status for tax. Where the Client is a public authority, or a medium or large organisation with a UK connection, the Client is responsible for determining status under the off-payroll working rules and issuing a Status Determination Statement. Status is ultimately a question of fact about the working relationship. The parties should ensure the actual working practices match the terms set out here.
 
 ## 15. Signatures
 

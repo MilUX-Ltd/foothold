@@ -63,7 +63,7 @@ Conclusion: { which triggers apply, and that the DPIA proceeds }.
 
 ## Part 4 — Necessity and proportionality
 
-**Lawful basis** (one per activity; see `references/lawful-basis-and-screening.md`).
+**Lawful basis** (the basis, or bases, for each activity; see `references/lawful-basis-and-screening.md`).
 
 | Processing activity | Lawful basis (Art 6) | Note |
 |---|---|---|
