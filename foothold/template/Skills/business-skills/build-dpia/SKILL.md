@@ -10,9 +10,9 @@ description: |
   "build a DPIA", "create a DPIA", "data protection impact assessment", "do I need
   a DPIA", "DPIA for my business", "GDPR impact assessment", or when the founder
   asks to assess the data-protection risk of how they process personal data.
-version: 1.0.0
+version: 1.0.1
 framework: "ICO DPIA template (UK GDPR Article 35)"
-last_reviewed: 2026-06-27
+last_reviewed: 2026-11-28
 maintainer: MilUX
 license: Foothold pack, MIT
 audited: 2026-06-27

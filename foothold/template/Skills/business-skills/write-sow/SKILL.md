@@ -2,7 +2,7 @@
 name: write-sow
 description: |
   Turn a client conversation into an outcome-based, outside-IR35-shaped Statement of Work, with clearly defined deliverables, measurable acceptance criteria, a risk register, and a pricing recommendation. Use this skill whenever the user says any of: "write a SOW", "draft a statement of work", "turn this into a SOW", "SOW for X", "scope of work for X", "make a statement of work from this transcript / job spec / statement of requirement", "scope this engagement", or names a client and asks for a statement of work, scope, or engagement document. The input can be a meeting transcript, a job specification, a statement of requirement (SoR), or a few bullet points. The skill classifies the input, interviews the user to fill the gaps the SOW needs, drafts an outcome-based SOW that supports an outside-IR35 position, builds a risk register scored by severity and likelihood with a pricing recommendation against it (fixed-price, day-rate capped, or milestone), and produces a branded PDF in the founder's own brand plus a markdown working draft. It does not execute the contract or send anything; signature goes through the user's e-signature tool and sending through the user's email.
-version: 1.0.0
+version: 1.0.1
 audited: 2026-06-19
 audit_verdict: pass
 audited_with: skill-safety-audit v3
@@ -10,7 +10,7 @@ origin: built
 maintainer: MilUX
 maintainer_url: https://milux.co.uk
 license: MIT
-last_reviewed: 2026-06-19
+last_reviewed: 2026-11-28
 category: comms-crm-ops
 reads:
   - Context

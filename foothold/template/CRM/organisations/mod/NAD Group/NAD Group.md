@@ -7,7 +7,7 @@ established: 2025-03
 restructured: 2026-04-13
 status: active
 category: mod-component
-last_updated: 2026-10-15
+last_updated: 2026-11-28
 tags:
   - government
   - defence
@@ -34,7 +34,7 @@ Nine areas, as gov.uk lists them; National Armaments Infrastructure is the Defen
 | Area | Acronym | DG | Former name | Child orgs |
 |------|---------|----|-------------|-----------|
 | [[CRM/organisations/mod/NAD Group/National Armaments Plans & Portfolios (NA-P&P)\|National Armaments Plans & Portfolios]] | NA-P&P | DG Plans & Portfolios | Options & Commissioning (O&C) | (portfolio-sequencing function — no standalone child orgs) |
-| [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)\|National Armaments Innovation]] | NA-Innov | DG Innovation (3\* appointment pending) | (new pillar) | Dstl, UKDI (absorbed DASA in February 2026; includes FCI and the Rapid Innovation Team) |
+| [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)\|National Armaments Innovation]] | NA-Innov | DG Innovation (3\* appointment pending) | (new pillar) | Dstl, UKDI (DASA became part of UKDI at its launch on 1 July 2025; includes FCI and the Rapid Innovation Team) |
 | [[CRM/organisations/mod/NAD Group/National Armaments Materiel (NA-M)\|National Armaments Materiel]] | NA-M | DG Materiel | DE&S Core Delivery | (former DE&S delivery functions absorbed) |
 | [[CRM/organisations/mod/NAD Group/National Armaments Logistics & Support (NA-L&S)\|National Armaments Logistics & Support]] | NA-L&S | DG Logistics & Support (also CDLS) | Defence Support | (support and logistics functions); Oil & Pipelines Agency aligned as sponsored Public Body |
 | [[CRM/organisations/mod/NAD Group/Defence Infrastructure Organisation (DIO)\|National Armaments Infrastructure (Defence Infrastructure Organisation)]] | DIO | DG Infrastructure | (unchanged) | MOD estate, facilities, training areas. Name and brand retained. |

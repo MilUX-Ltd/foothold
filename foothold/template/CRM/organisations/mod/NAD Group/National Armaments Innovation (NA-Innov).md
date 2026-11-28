@@ -9,7 +9,7 @@ renamed: 2026-04-13
 status: active
 category: mod-component
 constituent_bodies: Dstl; UK Defence Innovation (UKDI, formerly DASA, including FCI and the Rapid Innovation Team)
-last_updated: 2026-10-15
+last_updated: 2026-11-28
 tags:
   - mod
   - innovation
@@ -33,7 +33,7 @@ tags:
 Defence's innovation pillar. Houses two named constituent bodies:
 
 - **Defence Science and Technology Laboratory (Dstl)**, the MOD's executive-agency science and technology arm.
-- **UK Defence Innovation (UKDI)**, the consolidated central MOD innovation function announced under the 2025 Strategic Defence Review; DASA (the Defence and Security Accelerator) became part of UKDI in February 2026; UKDI also takes in **FCI (Future Capability Innovation)**, the **Rapid Innovation Team**, and the **Command Innovation Hubs**. UKDI has a ringfenced annual budget of at least £400 million.
+- **UK Defence Innovation (UKDI)**, the consolidated central MOD innovation function announced under the 2025 Strategic Defence Review; DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025; UKDI also takes in **FCI (Future Capability Innovation)**, the **Rapid Innovation Team**, and the **Command Innovation Hubs**. UKDI has a ringfenced annual budget of at least £400 million.
 The **Defence Investment Unit** is covered below, but published sources place it only within the NAD Group, not in NA-Innov (see the Defence Investment Unit section).
 
 Led by **DG Innovation** (3\* appointment pending). The mix of role titles below DG level ('Deputy Director', 'Head of', 'Lead') reflects current local nuances across the Group and will be standardised as the new operating conditions are confirmed.
@@ -94,7 +94,7 @@ Dstl publishes around 1,125 pages on GOV.UK including 68 policy papers, detailed
 
 The MOD's single innovation front door. Launched on 1 July 2025 under the 2025 Strategic Defence Review, with a ringfenced annual budget of at least £400 million: £1.6bn over the four years of the [[Intelligence/defence-landscape/Defence Investment Plan 2026|Defence Investment Plan]]. UKDI brought together previously separate innovation organisations:
 
-- **DASA** (Defence and Security Accelerator). gov.uk records that DASA **became part of UKDI in February 2026**; the DASA name is no longer used as a front door, although some web addresses still carry it.
+- **DASA** (Defence and Security Accelerator). DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025; the DASA name is no longer used as a front door, although some web addresses still carry it.
 - **Defence Innovation Unit (DIU)**, distinct from the Defence Investment Unit below; note the acronym collision.
 - **DE&S Future Capability Innovation (FCI)**.
 - **Command Innovation Hubs** across the Services.

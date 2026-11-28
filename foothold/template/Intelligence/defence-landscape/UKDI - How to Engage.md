@@ -3,7 +3,7 @@ type: guide
 category: defence-landscape
 status: active
 created: 2026-10-15
-last_reviewed: 2026-10-15
+last_reviewed: 2026-11-28
 parent: "[[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]"
 source: gov.uk UK Defence Innovation guidance and live funding pages
 source-url: https://www.gov.uk/guidance/how-to-work-with-uk-defence-innovation-ukdi
@@ -16,7 +16,7 @@ tags: [defence-landscape, uk-defence, ukdi, dasa, innovation, funding, playbook]
 
 ## What UKDI is
 
-- **Formerly DASA.** The Defence and Security Accelerator became part of UKDI in **February 2026**.
+- **Formerly DASA.** DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025. GOV.UK's DASA organisation record was marked as part of UKDI in February 2026.
 - **Launched 1 July 2025**, following the Strategic Defence Review. It sits within the NAD Group; a Director General Innovation manages both UKDI and Dstl.
 - **Money.** A ringfenced budget of **at least £400m a year**, totalling **£1.6bn** to 2030 in the [[Intelligence/defence-landscape/Defence Investment Plan 2026|Defence Investment Plan 2026]].
 - **Five themes** that set what it buys:

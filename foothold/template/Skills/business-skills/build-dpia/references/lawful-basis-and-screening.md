@@ -2,16 +2,20 @@
 
 Plain-English reference for the `build-dpia` skill. Source: ICO guidance on lawful basis and on DPIAs (https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/).
 
-## The four lawful bases that occur in a small B2B business
+## Lawful basis: seven in law, four in daily use
 
-Under UK GDPR Article 6 you must have exactly one lawful basis for each processing activity. For most founders, four apply:
+UK GDPR Article 6 has seven lawful bases. You must identify the basis for each purpose before you start, and more than one may apply: the ICO says "You might consider that more than one basis applies to your purpose", and if so you identify and document all of them ([ICO: a guide to lawful basis](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/)). For most founders, four do the work:
 
 - **Legitimate interests.** You process the data because it is in your genuine business interest and that interest is not overridden by the person's rights. The usual basis for holding business contacts, prospects and network relationships, including details gathered from public sources. Needs a short balancing judgement (a legitimate interests assessment).
 - **Consent.** The person actively opted in to a specific use, for example a newsletter sign-up. Must be freely given and withdrawable. The right basis for marketing to people who subscribed; a poor fit for general relationship-holding.
 - **Contract.** Processing is necessary to deliver a contract with the person, or to take steps before one. Clients, associates, contractors, suppliers you transact with.
 - **Legal obligation.** The law requires the processing, for example keeping accounting and tax records.
 
-Two further Article 6 bases exist but almost never apply to a small consultancy: **public task** (public bodies exercising official functions) and **vital interests** (protecting someone's life). Leave them out unless the founder's situation genuinely involves them.
+The other three rarely apply to a small firm:
+
+- **Public task**: public bodies exercising official functions.
+- **Vital interests**: protecting someone's life.
+- **Recognised legitimate interest**, added by the Data (Use and Access) Act 2025 and in force from 5 February 2026 ([legislation.gov.uk](https://www.legislation.gov.uk/uksi/2026/82/regulation/2/made)). It covers five purposes the law has already judged to be in the public interest: responding to a public body's request for its public task, national security, public security and defence, emergencies, crime, and safeguarding. For these, no balancing test is needed, but the processing must still be necessary ([ICO: recognised legitimate interest](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/recognised-legitimate-interest/)). A defence supplier answering a request from a public body may meet it; check the ICO page before using it.
 
 If the founder processes **special category data** (health, race or ethnicity, religion, sexual orientation, political opinions, trade union membership, genetic or biometric data) they also need an Article 9 condition on top of the Article 6 basis. Flag this and tell them to take care; do not pick a condition for them without checking.
 
@@ -21,20 +25,25 @@ The Foothold CRM records the basis on each contact two ways that must agree: a `
 
 ## ICO high-risk screening
 
-A DPIA is mandatory where processing is "likely to result in a high risk" to individuals. Walk these indicators with the founder and record which apply. The ICO treats the following as signals (a processing operation hitting two or more is very likely to need a DPIA):
+A DPIA is required where processing is likely to result in a high risk to individuals. Screen in three steps and record the result in Part 1 ([ICO: when do we need to do a DPIA?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/when-do-we-need-to-do-a-dpia/)).
 
-- Innovative use of technology, including AI.
-- Combining or matching data from several sources.
-- Processing on a large scale.
-- Systematic monitoring, tracking, or profiling.
+**1. The three cases that always need one.** Systematic and extensive profiling with significant effects; large-scale use of sensitive data; public monitoring.
+
+**2. The nine screening criteria.** The ICO says that "In most cases, a combination of two of these factors indicates the need for a DPIA":
+
+- Evaluation or scoring.
 - Automated decision-making with legal or similarly significant effect.
-- Special category or criminal offence data, or data of a highly personal nature.
-- Processing children's data.
-- Processing that could deny someone a service or opportunity.
-- Processing data about vulnerable people.
-- Processing that prevents people exercising a right or using a service.
+- Systematic monitoring.
+- Sensitive data or data of a highly personal nature.
+- Data processed on a large scale.
+- Matching or combining datasets.
+- Data concerning vulnerable people.
+- Innovative use or applying new technological or organisational solutions.
+- Preventing people from exercising a right or using a service or contract.
 
-Record the result in Part 1. Even where few apply, building the DPIA is good practice and useful evidence.
+**3. The ICO's own list.** Some kinds of processing need a DPIA on their own: denial of service based on automated decisions or special category data, large-scale profiling, data matching, targeting children or other vulnerable people, and risk of physical harm. Others need one when combined with any of the nine criteria: innovative technology (the ICO names AI and machine learning), biometric data, genetic data, invisible processing (where you decide telling people would take disproportionate effort), and tracking ([ICO: examples of processing likely to result in high risk](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/examples-of-processing-likely-to-result-in-high-risk/)).
+
+Where only one criterion applies, the ICO says doing a DPIA anyway "is good practice".
 
 ## Tool prompt checklist
 

@@ -1,5 +1,14 @@
 # write-sow changelog
 
+## 1.0.1, 2026-11-28
+
+Corrections to `references/ir35-outside-checklist.md`, from HMRC's published guidance.
+
+- Who decides status: the client decides for public-sector clients of any size as well as for medium and large private-sector clients; your own company decides for small clients and where the client is wholly overseas. Adds the size thresholds and their change from April 2025, the route to disagree with a determination, and a line saying the checklist is a guide to HMRC's published rules, not tax advice.
+- Mutuality of obligation is now stated from HMRC's manual (ESM0543).
+- The disclaimer text names public-authority clients.
+- Sources: replaces a link that now redirects with HMRC's current page, and adds ESM10006a and ESM0543.
+
 ## 1.0.0, 2026-06-19
 
 Initial release.

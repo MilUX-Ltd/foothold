@@ -9,7 +9,7 @@ status: active
 category: mod-component
 parent: "[[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)|UK Defence Innovation (UKDI)]]"
 website: https://www.gov.uk/guidance/how-to-work-with-uk-defence-innovation-ukdi
-last_updated: 2026-10-15
+last_updated: 2026-11-28
 tags:
   - mod
   - ukdi
@@ -40,7 +40,7 @@ The cross-cutting framing is the key distinction. FCI is not a competition pipel
 
 ### Consolidation under UKDI (1 July 2025)
 
-UKDI's launch press release ([gov.uk, 1 July 2025](https://www.gov.uk/government/news/launch-of-new-body-to-harness-innovative-tech-for-the-uks-armed-forces)) explicitly listed the integration: DASA, the Defence Innovation Unit (DIU), the DE&S Future Capability Innovation team, and various Command Innovation Hubs all united into UKDI under a ringfenced annual budget of at least £400 million. The Defence Investment Plan (30 June 2026) set UKDI's full operating capability for 1 July 2026, and gov.uk records that DASA became part of UKDI in February 2026.
+UKDI's launch press release ([gov.uk, 1 July 2025](https://www.gov.uk/government/news/launch-of-new-body-to-harness-innovative-tech-for-the-uks-armed-forces)) explicitly listed the integration: DASA, the Defence Innovation Unit (DIU), the DE&S Future Capability Innovation team, and various Command Innovation Hubs all united into UKDI under a ringfenced annual budget of at least £400 million. The Defence Investment Plan (30 June 2026) set UKDI's full operating capability for 1 July 2026. DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025.
 
 This consolidation is the headline structural change in UK defence innovation since DASA was set up in 2016. The practical implication is that FCI is not a separate front door: approach through UKDI. See [How to work with UKDI](https://www.gov.uk/guidance/how-to-work-with-uk-defence-innovation-ukdi).
 
