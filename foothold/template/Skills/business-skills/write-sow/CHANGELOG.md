@@ -1,5 +1,12 @@
 # write-sow changelog
 
+## 1.0.2, 2026-11-28
+
+Adds a section to `references/ir35-outside-checklist.md`.
+
+- A new section, "Keep checking the facts during the engagement": when the working pattern changes, compare it with the facts the Status Determination Statement rested on, and ask the client to review the determination if they no longer match.
+- Absorbs Alexandria note cas-0003.
+
 ## 1.0.1, 2026-11-28
 
 Corrections to `references/ir35-outside-checklist.md`, from HMRC's published guidance.

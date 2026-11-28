@@ -3,8 +3,9 @@ type: map
 category: defence-landscape
 status: active
 created: 2026-05-20
-last_reviewed: 2026-10-15
+last_reviewed: 2026-11-28
 parent: "[[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]"
+absorbs: [bid-0014]
 tags: [defence-landscape, government, hmg, uk-defence]
 ---
 
@@ -36,12 +37,19 @@ What it means in practice: a funding round, a strategic investor or an acquisiti
 
 ## Where the cross-government work happens
 
-Many defence-relevant programmes are joint between MOD and another department. Common patterns:
+Many defence-relevant programmes are joint between MOD and another department. Knowing which pattern a programme follows tells you who holds the requirement and who holds the money, and so who to talk to. Common patterns:
 
 - **MOD + BIST.** Research and innovation funding (UKRI and Innovate UK, ARIA), export licensing through ECJU, and investment screening. The MOD's own innovation route is UK Defence Innovation (UKDI, formerly DASA).
-- **MOD + Home Office.** Border, counter-terror, and resilience-adjacent technology.
+- **MOD + Home Office.** Border, counter-terror, and resilience-adjacent technology. See the Home Office front doors below.
 - **MOD + Cabinet Office.** National-security strategy, resilience, integrated security planning, vetting, and government AI.
 - **MOD exports.** Defence export promotion moved from DBT to the MOD in July 2025. The Defence Investment Plan (30 June 2026) describes UK Defence and Security Exports (UKDSE) as now inside the NAD Group, in NA-Intl; gov.uk's UKDSE page still says it is part of BIST, so check gov.uk if in doubt.
+
+## Home Office front doors for security suppliers
+
+If your product serves security more widely than defence alone, the Home Office has two routes in that are separate from the MOD's.
+
+- [[CRM/organisations/government/Accelerated Capability Environment (ACE)|Accelerated Capability Environment (ACE)]]. A Home Office unit that commissions work on public-safety and security problems from its ACE community, a selected network of organisations. To take part you join that community rather than answer a tender. Source: gov.uk [About ACE](https://www.gov.uk/government/organisations/accelerated-capability-environment/about).
+- [[CRM/organisations/government/Joint Security and Resilience Centre|Joint Security and Resilience Centre (JSaRC)]]. Set up by the Home Office to help government and security suppliers work more closely and to make it quicker to connect government customers with security solutions. At its founding the Home Office, with the RISC alliance of security organisations, committed £11m and the security sector matched it with people, expertise and facilities. JSaRC hosts the [[Intelligence/events/Security and Policing/About Security and Policing|Security and Policing]] event. Source: gov.uk [JSaRC](https://www.gov.uk/government/groups/joint-security-and-resilience-centre-jsarc) (undated page; check jsarc.org for current programmes).
 
 ## Related
 

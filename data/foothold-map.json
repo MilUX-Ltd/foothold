@@ -7185,7 +7185,25 @@
   {
    "from": "Intelligence/defence-landscape/Programmes/Taskforce RAID",
    "origin": "body",
+   "to": "CRM/organisations/mod/Cyber and Specialist Operations Command",
+   "type": "mentions"
+  },
+  {
+   "from": "Intelligence/defence-landscape/Programmes/Taskforce RAID",
+   "origin": "body",
    "to": "CRM/organisations/mod/Defence AI Centre (DAIC)",
+   "type": "mentions"
+  },
+  {
+   "from": "Intelligence/defence-landscape/Programmes/Taskforce RAID",
+   "origin": "body",
+   "to": "CRM/organisations/mod/Defence Science and Technology Laboratory (Dstl)",
+   "type": "mentions"
+  },
+  {
+   "from": "Intelligence/defence-landscape/Programmes/Taskforce RAID",
+   "origin": "body",
+   "to": "CRM/organisations/mod/UK Defence Innovation (UKDI)",
    "type": "mentions"
   },
   {

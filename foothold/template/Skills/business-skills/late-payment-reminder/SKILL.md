@@ -7,6 +7,7 @@ audited_with: skill-safety-audit v3
 origin: built
 maintainer: MilUX
 license: MIT
+last_reviewed: 2026-11-28
 reads: []
 writes: []
 ---
@@ -16,6 +17,8 @@ writes: []
 Drafts a late-payment reminder against a specific invoice, applying UK statutory interest (8% + Bank of England base rate) and the fixed debt-recovery fee tier for the debt size, in line with [gov.uk: Late commercial payments — charging interest and debt recovery](https://www.gov.uk/late-commercial-payments-interest-debt-recovery).
 
 This skill is for UK B2B invoicing. Public-sector and international debts may require different language; ask the user to confirm if either applies.
+
+The rules behind the drafts, including the Commercial Payments Bill now in Parliament, are in `references/late-payment-rules.md`.
 
 ## Trigger
 

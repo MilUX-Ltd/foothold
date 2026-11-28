@@ -3,10 +3,11 @@ type: guide
 category: defence-landscape
 status: active
 created: 2026-10-15
-last_reviewed: 2026-10-15
+last_reviewed: 2026-11-28
 parent: "[[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]"
 source: The Defence Investment Plan, Ministry of Defence and HM Treasury, gov.uk (30 June 2026)
 source-url: https://www.gov.uk/government/publications/the-defence-investment-plan
+absorbs: [bid-0024, bid-0034]
 tags: [defence-landscape, uk-defence, defence-investment-plan, funding, demand-signal, sme]
 ---
 
@@ -19,6 +20,7 @@ The Defence Investment Plan (DIP) is the four-year spending plan that turns the 
 - **Published:** 30 June 2026 by the Ministry of Defence and HM Treasury. [gov.uk publication page](https://www.gov.uk/government/publications/the-defence-investment-plan), with the [full plan (PDF, 81 pages)](https://assets.publishing.service.gov.uk/media/6a44e989167a99cf0018da38/The_Defence_Investment_Plan.pdf), a four-page summary and a funding explainer.
 - **Money:** £298bn over the four financial years FY26/27 to FY29/30 (£297.7bn in Table 1), backed by a £15bn increase in the MOD's spending power above the 2025 Spending Review.
 - **Scope:** a summary of the major investment choices, not the whole defence budget. Sensitive capabilities are left out.
+- **Status of the figures:** the plan calls its figures indicative, not binding, and subject to the Government's approvals, affordability and contracting. Any programme in it may be deferred, re-scoped or cancelled, and the MOD will commit to each investment only when the capability is shown to be affordable and deliverable. A line in the plan is permission to spend and a place in the queue. The order comes later, through the MOD's approvals and contracting.
 - **Beyond 2030:** spending from 2030 to 2035 is deliberately left largely unallocated, so the MOD can buy technology that does not exist yet.
 - **Spending commitments:** 3.5% of GDP on defence by 2035, with NATO allies; 3% of GDP "in the next Parliament", with plans to be set at the next spending review. NATO-qualifying spending is projected at 2.7% of GDP in 2027/28.
 - **Novel technology:** at least 10% of the annual Equipment Programme budget goes on novel technology (AI, autonomy, quantum, directed energy). The plan shows 12% in FY26/27, rising to 16% (£3.2bn) in FY29/30.
@@ -26,12 +28,15 @@ The Defence Investment Plan (DIP) is the four-year spending plan that turns the 
 
 ## Read it as an SME demand signal
 
-Where the plan puts new money, new buyers follow. Four things stand out for small firms.
+Where the plan puts new money, new buyers follow. Seven things stand out for small firms.
 
 1. **Uncrewed systems and drones are the biggest new market.** Over £5bn on autonomous systems by 2030, spread across many programmes rather than one prime contract.
 2. **AI and software have named budgets and front doors.** Taskforce RAID, Project FRONTIER, the Digital Targeting Web and UK Defence Innovation all have named budgets, and several take ideas directly from industry. The plan ring-fences Taskforce RAID's and UKDI's budgets; Project FRONTIER sits within a protected AI Investment Fund.
 3. **Innovation money is protected.** UKDI's £400m a year is ring-fenced, and the novel-technology floor of 10% of the Equipment Programme is a commitment, not an aspiration.
 4. **SME spend has a target.** The MOD will spend an additional £2.5bn with SMEs by 2028, a 50% increase in direct SME spend, led by the [[CRM/organisations/government/Defence Office for Small Business Growth|Defence Office for Small Business Growth]].
+5. **A buy-British default is coming.** The plan promises a package of "backing British" measures: procurement decisions weighted towards British companies with a genuine, substantive UK presence and supply chain, a published definition of a British company, and a "buy British by default" approach in priority sub-sectors (1.5). No date is given and the definition is not yet published.
+6. **Big capability is bought with allies.** Several major lines are joint: the Type 26 combined fleet of at least 13 frigates with Norway (2.4), autonomous mine hunting with France (2.4), Deep Precision Strike with Germany, £770m initially, and the Stratus missile with France and Italy, £1.4bn (2.9), and the Netherlands-led Amphibious Transport Ship programme in place of MRSS (2.4).
+7. **The way the MOD buys is changing.** A Segmented Acquisition Model, launched in April 2026, matches the procurement route to the type of capability being bought, and six Commercial Pathways have been published (paragraph 27). Several new lines can be reached directly by a small firm: the [[Intelligence/defence-landscape/Programmes/Taskforce RAID|Taskforce RAID]] industry front door; the Uncrewed Systems Centre, which is to set common standards, open architectures, data frameworks and assurance models for uncrewed systems; and the Defence "Unicorns" accelerated contracts for British tech firms with little or no MOD business.
 
 ## Line items worth knowing (FY26/27 to FY29/30)
 
@@ -124,9 +129,12 @@ The plan also points to finance routes that matter to founders raising money (se
 
 ## How to use this page
 
-- Match your technology to a line above, then find who spends it: most of it flows through the [[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]], the innovation money through [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)|UKDI in NA-Innov]], and the AI money through the [[CRM/organisations/mod/Defence AI Centre (DAIC)|Defence AI Centre]] and Taskforce RAID.
-- Check UKDI's [live funding opportunities](https://www.gov.uk/government/collections/live-funding-opportunities) and the [[Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline|MOD Acquisition Pipeline]] to see the money turn into competitions and tenders.
-- Watch for the annual delivery update (first due by July 2027): it will show what moved.
+- **Find your line.** Match your product to a named line above, and to the paragraph of the plan that describes it. If you cannot, the product either sits inside a larger programme, whose buyer you then need to find, or is not funded this period. It is better to learn that now than after a year of selling.
+- **Find who spends it:** most of it flows through the [[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]], the innovation money through [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)|UKDI in NA-Innov]], and the AI money through the [[CRM/organisations/mod/Defence AI Centre (DAIC)|Defence AI Centre]] and Taskforce RAID.
+- **Cite the line** in pitches and bids, so the buyer can see which budget your offer serves.
+- **Watch the line convert.** Check UKDI's [live funding opportunities](https://www.gov.uk/government/collections/live-funding-opportunities), and search [[Intelligence/defence-landscape/Portals/Find a Tender Service|Find a Tender]] for MOD pipeline notices (UK01). The MOD Acquisition Pipeline publication on GOV.UK was withdrawn on 14 October 2026, and the MOD now publishes its pipeline information as UK01 notices on Find a Tender. The gap between a plan line and a notice is the approvals process at work.
+- **Read a cancellation as a signal.** A stopped programme is as firm a signal as a funded one: move the pitch to whatever replaced it.
+- **Watch for the annual delivery update** (first due by July 2027): it will show what moved. A plan read once in June 2026 goes out of date without telling you.
 
 ## Sources
 

@@ -1,7 +1,8 @@
 ---
 type: map
 status: active
-last_reviewed: 2026-10-15
+last_reviewed: 2026-11-28
+absorbs: [bid-0016]
 tags: [calendar, events, defence, reference]
 ---
 
@@ -66,7 +67,7 @@ Dates checked on 15 October 2026 against the organisers' sites and gov.uk. Items
 
 ## Regional cluster events
 
-The [[CRM/networks/Regional Defence and Security Clusters/Regional Defence and Security Clusters|Regional Defence and Security Clusters]] each run a calendar of regional events through their RFCA-convened steering groups. The closest event programme to a defence-tech founder is typically their home cluster (SCRDSC, SWRDSC, London RDSC, etc.).
+The [[CRM/networks/Regional Defence and Security Clusters/Regional Defence and Security Clusters|Regional Defence and Security Clusters]] each run a calendar of regional events. Start with the cluster for your area; each cluster's page links to its website.
 
 ## How to use this calendar
 
