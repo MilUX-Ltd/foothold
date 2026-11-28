@@ -3,7 +3,7 @@ type: map
 category: defence-landscape
 status: active
 created: 2026-05-20
-last_reviewed: 2026-10-15
+last_reviewed: 2026-11-28
 parent: "[[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]"
 tags: [defence-landscape, accelerators, investors, venture-capital, sme, funding]
 ---
@@ -16,7 +16,7 @@ Organisations supporting the growth, funding, and scaling of defence technology 
 
 ## Government-backed accelerators and funds
 
-- **UK Defence Innovation (UKDI), formerly DASA.** The MOD's innovation funder and single front door; DASA became part of UKDI in February 2026. At least £400m a year. Runs the Open Call for Innovation (the Security Open Call is open; the Defence Open Call has not reopened), themed competitions and the Ideas Marketplace; Defence Innovation Loans are paused. See [[Intelligence/defence-landscape/UKDI - How to Engage|UKDI: How to Engage]] and [[Intelligence/defence-landscape/Innovation Organisations|Innovation Organisations]].
+- **UK Defence Innovation (UKDI), formerly DASA.** The MOD's innovation funder and single front door; DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025. At least £400m a year. Runs the Open Call for Innovation (the Security Open Call is closed to new entries until Cycle 2027-1 opens on 4 January 2027, subject to funding; the Defence Open Call has not reopened), themed competitions and the Ideas Marketplace; Defence Innovation Loans are paused. See [[Intelligence/defence-landscape/UKDI - How to Engage|UKDI: How to Engage]] and [[Intelligence/defence-landscape/Innovation Organisations|Innovation Organisations]].
 - **Commercial X and Defence Unicorns.** MOD contracts up to £50m and under two years; Defence Unicorns, up to £100m over four years, is aimed at firms with limited or no MOD business. See [[Intelligence/defence-landscape/Frameworks/Commercial X and Defence Unicorns|Commercial X and Defence Unicorns]].
 - **Uncrewed Systems Centre (DroneTEX, Swindon).** Defence's central authority for uncrewed systems, opened June 2026. See [[Intelligence/defence-landscape/Centres of Excellence|Centres of Excellence]].
 - **ARIA — Advanced Research and Invention Agency.** High-risk, high-reward R&D funding for breakthrough technologies. Independent of MOD; UK-government-funded.

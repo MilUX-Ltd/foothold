@@ -2,12 +2,12 @@
 type: organisation
 name: UK Defence Innovation
 acronym: UKDI
-former_name: "Defence and Security Accelerator (DASA), which became part of UKDI in February 2026"
+former_name: "Defence and Security Accelerator (DASA), which became part of UK Defence Innovation when UKDI launched on 1 July 2025"
 status: active
 parent: "[[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)|National Armaments Innovation (NA-Innov)]]"
 website: https://www.gov.uk/government/organisations/uk-defence-innovation
 created: 2026-11-27
-last_reviewed: 2026-11-27
+last_reviewed: 2026-11-28
 tags:
   - mod
   - innovation
@@ -20,7 +20,7 @@ tags:
 
 # UK Defence Innovation (UKDI)
 
-UKDI is the Ministry of Defence's central innovation body, and the front door for companies that want to bring new technology to defence and security. DASA (the Defence and Security Accelerator) became part of UKDI in February 2026. Some gov.uk web addresses still carry the DASA name.
+UKDI is the Ministry of Defence's central innovation body, and the front door for companies that want to bring new technology to defence and security. DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025. Some gov.uk web addresses still carry the DASA name.
 
 This page says what UKDI is. For what is open now and how to start a conversation, read [[Intelligence/defence-landscape/UKDI - How to Engage|UKDI: How to Engage]].
 
@@ -76,7 +76,7 @@ The step-by-step is in [[Intelligence/defence-landscape/UKDI - How to Engage|UKD
 ## Sources
 
 - GOV.UK: [UK Defence Innovation organisation page](https://www.gov.uk/government/organisations/uk-defence-innovation).
-- GOV.UK: [Defence and Security Accelerator organisation page](https://www.gov.uk/government/organisations/defence-and-security-accelerator) (DASA became part of UKDI in February 2026).
+- GOV.UK: [Defence and Security Accelerator organisation page](https://www.gov.uk/government/organisations/defence-and-security-accelerator) (marked as part of UKDI in February 2026; DASA joined UKDI at its launch on 1 July 2025).
 - GOV.UK: [Launch of new body to harness innovative tech for the UK's Armed Forces](https://www.gov.uk/government/news/launch-of-new-body-to-harness-innovative-tech-for-the-uks-armed-forces) (1 July 2025).
 - GOV.UK: [A new era for Defence Innovation: DASA, DIU and DE&S FCI unite under UKDI](https://www.gov.uk/guidance/a-new-era-for-defence-innovation-dasa-diu-and-des-fci-unite-under-uk-defence-innovation-ukdi) (1 July 2025).
 - GOV.UK: [UKDI unifies innovation to accelerate frontline capabilities](https://www.gov.uk/government/news/ukdi-unifies-innovation-to-accelerate-frontline-capabilities-and-drive-national-growth) (15 July 2026).

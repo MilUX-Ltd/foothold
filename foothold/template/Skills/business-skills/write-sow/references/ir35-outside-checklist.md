@@ -2,11 +2,15 @@
 
 What the SOW must show, factor by factor, to support an outside-IR35 position, plus the language that quietly puts an engagement inside. A drafting aid, not a status determination. Apply it in Step 4. UK limited-company contractors only.
 
-## The governing reality, stated plainly
+This checklist is a guide to HMRC's published rules as at 28 November 2026. It is not tax advice. Where it and HMRC's guidance disagree, HMRC's guidance wins.
+
+## Who decides, and what the SOW can and cannot do
 
 - **Status is a question of fact, not of wording alone.** A clean SOW helps; a contract that says one thing while the working relationship does another counts for little. Where the facts point inside, flag it for the risk register rather than papering over it with words.
-- **For medium and large clients the end client decides.** Under the off-payroll working rules, a medium or large client (most defence primes and the MOD) makes the status determination and issues a Status Determination Statement (SDS). Your company, as the supplier, does not get to declare the engagement outside. The SOW shapes the facts the client assesses; it does not replace the SDS.
-- **For small clients you decide.** Where the end client is a small company, the original IR35 rules apply and your own company is responsible for the status assessment. Either way the same factors decide it.
+- **The client decides for public-sector clients of any size, and for medium and large private-sector clients.** HMRC: "The rules apply to all public sector clients and medium and large-sized private and voluntary sector clients." The client makes the status determination and must give you a Status Determination Statement (SDS) with its reasons. The MOD is a public-sector client; most defence primes are medium or large. Your company, as the supplier, does not get to declare the engagement outside. The SOW shapes the facts the client assesses; it does not replace the SDS. ([HMRC: off-payroll working for clients](https://www.gov.uk/guidance/off-payroll-working-for-clients))
+- **Your own company decides in two cases.** Where the client is a small private or voluntary sector organisation, your company (the "intermediary") is responsible for deciding status. The same applies where the client is wholly overseas: HMRC says "If your organisation is based wholly overseas the off-payroll working rules do not apply." A client has a UK connection if it is UK-resident or has a permanent establishment in the UK. ([HMRC: off-payroll working for clients](https://www.gov.uk/guidance/off-payroll-working-for-clients); [HMRC: understanding off-payroll working](https://www.gov.uk/guidance/understanding-off-payroll-working-ir35))
+- **What "small" means, and a change coming.** A private-sector company is medium or large if it meets two or more of: turnover above £10.2 million, balance sheet total above £5.1 million, more than 50 employees ([HMRC: off-payroll working for clients](https://www.gov.uk/guidance/off-payroll-working-for-clients)). For financial years beginning on or after 6 April 2025 the turnover and balance sheet tests rise to £15 million and £7.5 million; the 50-employee test is unchanged. Because the test looks back at filed accounts, HMRC's manual says the earliest tax year affected, for a usual 12-month financial year, is 2027 to 2028. A size change does not bite at once: HMRC's manual says "A corporate entity will be medium or large-sized if it meets the criteria for two consecutive financial years." A client that is medium today may become small later, which moves the decision to your company. ([HMRC Employment Status Manual ESM10006a](https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm10006a)) Size is judged across a group: HMRC says "If the parent of a group is medium or large-sized, their subsidiaries will also have to apply the off-payroll working rules", so a small subsidiary of a large company is not a small client. A client that is not a company, a limited liability partnership, an unregistered company or an overseas company is tested on turnover alone, above £10.2 million for the last calendar year. If unsure, ask: a client "must confirm your size if asked by the person or organisation you contract with, or the worker". ([HMRC: off-payroll working for clients](https://www.gov.uk/guidance/off-payroll-working-for-clients))
+- **You can disagree with a determination.** HMRC: "A worker or deemed employer may disagree with the employment status determination you have reached." The client must respond within 45 days, and keeps applying its determination meanwhile. If the client fails to give reasons in the SDS, or fails to respond to a disagreement in time, the tax and National Insurance become the client's liability. Where you contract directly with the client, the client is the deemed employer. ([HMRC: off-payroll working for clients](https://www.gov.uk/guidance/off-payroll-working-for-clients))
 - **HMRC weighs the whole picture.** There is no pass-mark of "two out of three". Control and personal service / substitution carry the most weight, with financial risk and being in business on your own account close behind.
 
 ## Factor 1: Control (heaviest factor)
@@ -27,7 +31,7 @@ Red-flag language: "[your name] will personally perform", "the named individual"
 
 ## Factor 3: Mutuality of obligation (MOO)
 
-Whether the client must offer ongoing work and you must accept it. Note the current HMRC position: where work is done for payment, HMRC argues a contract exists and so a baseline MOO is always present. MOO is therefore the weakest lever; do not rely on it. What still helps is showing the engagement is one defined piece of work, not a standing arrangement.
+Whether the client must offer ongoing work and you must accept it. HMRC's manual says that where a worker does work and is paid for it, "there will be sufficient mutuality of obligation for a contract to exist", and that this on its own does not decide whether the contract is employment ([HMRC ESM0543](https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0543)). MOO is therefore the weakest lever; do not rely on it. What still helps is showing the engagement is one defined piece of work, not a standing arrangement.
 
 SOW must show: a defined scope with a start and an end tied to deliverables, not a rolling commitment; no obligation on the client to provide further work after the deliverables, and no obligation on you to accept further work without a new SOW; no notice-period-as-employment, no guaranteed minimum hours or income.
 
@@ -59,12 +63,14 @@ For higher-value or borderline engagements, run the engagement through HMRC's Ch
 
 ## Disclaimer text to carry into the SOW
 
-> This Statement of Work has been drafted to reflect an outcome-based, supplier engagement consistent with an outside-IR35 position. It is not a determination of employment status for tax. Where the end client is a medium or large organisation, the client is responsible for determining status under the off-payroll working rules and issuing a Status Determination Statement. Status is ultimately a question of fact about the working relationship. The parties should ensure the actual working practices match the terms set out here.
+> This Statement of Work has been drafted to reflect an outcome-based, supplier engagement consistent with an outside-IR35 position. It is not a determination of employment status for tax. Where the end client is a public authority, or a medium or large organisation with a UK connection, the client is responsible for determining status under the off-payroll working rules and issuing a Status Determination Statement. Status is ultimately a question of fact about the working relationship. The parties should ensure the actual working practices match the terms set out here.
 
 ## Sources
 
-- [gov.uk: Understanding off-payroll working (IR35)](https://www.gov.uk/guidance/understanding-off-payroll-working-ir35)
-- [gov.uk: Off-payroll working rules for clients, workers and intermediaries](https://www.gov.uk/guidance/april-2021-changes-to-off-payroll-working-for-clients)
+- [HMRC: Off-payroll working rules for clients](https://www.gov.uk/guidance/off-payroll-working-for-clients)
+- [HMRC: Understanding off-payroll working (IR35)](https://www.gov.uk/guidance/understanding-off-payroll-working-ir35)
+- [HMRC Employment Status Manual: ESM10006a (size thresholds from April 2025)](https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm10006a)
+- [HMRC Employment Status Manual: ESM0543 (mutuality of obligation)](https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0543)
 - [gov.uk: Check Employment Status for Tax (CEST)](https://www.gov.uk/guidance/check-employment-status-for-tax)
 - [HMRC Employment Status Manual: ESM0500 (the status factors)](https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0500)
 - [gov.uk: Tax when you employ a substitute / personal service](https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm0534)

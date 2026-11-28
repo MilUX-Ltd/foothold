@@ -10,14 +10,14 @@ description: |
   "build a DPIA", "create a DPIA", "data protection impact assessment", "do I need
   a DPIA", "DPIA for my business", "GDPR impact assessment", or when the founder
   asks to assess the data-protection risk of how they process personal data.
-version: 1.0.0
+version: 1.0.1
 framework: "ICO DPIA template (UK GDPR Article 35)"
-last_reviewed: 2026-06-27
+last_reviewed: 2026-11-28
 maintainer: MilUX
 license: Foothold pack, MIT
-audited: 2026-06-27
-audit_verdict: pass
-audited_with: skill-safety-audit v3
+audited: 2026-11-28
+audit_verdict: pass with cautions
+audited_with: skill-safety-audit (independent)
 origin: built
 reads:
   - Context
@@ -44,7 +44,7 @@ A DPIA is a documented assessment of how a project or business processes persona
 
 1. **Vault first, questions second.** Read what the vault already knows before asking the founder anything. Only ask about genuine gaps. See Step 2.
 2. **Ask, do not invent.** If a fact is not in the vault and the founder has not told you, ask. Never fabricate a tool, a data type, a retention period, or a lawful basis.
-3. **One basis per processing activity.** Lawful basis is recorded per activity, and per contact in the CRM. Use the four in `references/lawful-basis-and-screening.md`.
+3. **The basis, or bases, for each processing activity.** Lawful basis is recorded per activity, and per contact in the CRM. More than one may apply; record each. Use `references/lawful-basis-and-screening.md`, which sets out the seven in law and the four that do most of the work.
 4. **Consent before writing or scheduling.** Show the founder the DPIA before you save it. Ask before you register any scheduled task. Ask before you generate a PDF.
 5. **Plain English. British English. No em dashes. No jargon without a definition.**
 6. **Not legal advice.** Say so. Flag high residual risk for professional or ICO review.
@@ -89,7 +89,7 @@ Cover, at minimum:
 - **Data subjects.** Clients, prospects, suppliers, partners, employees or associates, research or study participants, and anyone whose data is gathered from public sources.
 - **International transfers.** Any tool or party that processes personal data outside the UK, and the safeguard relied on.
 - **Retention.** How long each kind of data is kept, and why.
-- **Lawful basis.** Per processing activity, using the four bases in the reference. Note that the CRM already records a basis per contact.
+- **Lawful basis.** The basis, or bases, for each processing activity, from the reference. Note that the CRM already records a basis per contact.
 - **Existing controls.** Access control, credential storage, device security, backups, who can see what.
 
 ### Step 6. Build the DPIA
@@ -139,4 +139,4 @@ Tell the founder, in plain English, where everything is: the DPIA markdown, the 
 
 ## Consent and audit footer
 
-This skill is maintained by MilUX as part of the Foothold pack. It does not phone home, send telemetry, or collect any data about the founder or their business. It reads the founder's own vault to draft the DPIA, writes only to the founder's `Operations/` folder (and, with consent, registers a scheduled task), and makes no external calls except, if the founder asks, fetching public ICO guidance. Every write and every schedule is made with the founder's explicit consent.
+This skill is maintained by MilUX as part of the Foothold pack. It does not phone home, send telemetry, or collect any data about the founder or their business. It reads the founder's own vault to draft the DPIA, writes only to the founder's `Operations/` folder (and, with consent, registers a scheduled task), and makes no external calls except, if the founder asks, fetching public guidance from the ICO and legislation.gov.uk. Every write and every schedule is made with the founder's explicit consent.

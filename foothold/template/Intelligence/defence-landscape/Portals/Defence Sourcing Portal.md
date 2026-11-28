@@ -6,12 +6,12 @@ status: active
 operator: "[[CRM/organisations/mod/UK Ministry of Defence|UK Ministry of Defence]]"
 operator_note: "UK MoD (e-sourcing platform delivered by Jaggaer; AWARD® supplied by Commerce Decisions)"
 audience: "Defence supplier community"
-opportunity_threshold: c.£10,000 and above
+opportunity_threshold: "Mandated for MOD procurements up to OFFICIAL-SENSITIVE over £10,000"
 helpdesk: 24-hour
 cost: free
 gov_uk_page: https://www.gov.uk/government/publications/mod-contracting-purchasing-and-finance-e-procurement-system/further-information-on-the-defence-sourcing-portal-dsp
 user_guide: https://contracts.mod.uk/web/user-guide.html
-last_updated: 2026-05-20
+last_updated: 2026-11-28
 tags:
   - portal
   - defence-sourcing
@@ -35,7 +35,7 @@ GOV.UK: [Further information on the Defence Sourcing Portal (DSP)](https://www.g
 - **Single front door.** All MOD opportunities and tenders are advertised and run via the DSP.
 - **Supplier registration.** Suppliers register using the "Register now" button on the DSP homepage. The online form is described as quick and easy.
 - **Categorisation.** Suppliers associate categories against their profile to receive alerts when the MOD publishes opportunities in those categories.
-- **Opportunity threshold.** Tender and contract opportunities valued at over £10,000 are advertised on the DSP.
+- **Opportunity threshold.** MOD guidance says use of the DSP is mandated for all MOD procurements up to OFFICIAL-SENSITIVE valued over £10,000 (GOV.UK DSP page, updated 28 April 2026). The MOD's procurement page says all its advertised contracts are published on the DSP. Smaller or more highly classified requirements may be run in other ways, so do not treat the DSP as the only place MOD work appears.
 - **Audit trail.** The system supports secure online document exchange and a clear audit trail, removing inefficient email and paper-based practices.
 - **Helpdesk.** Users are supported by a 24-hour Helpdesk.
 - **Cost.** Access and registration to bid for MOD opportunities is free.

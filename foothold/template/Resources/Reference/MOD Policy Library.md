@@ -1,7 +1,7 @@
 ---
 type: reference
 status: active
-last_reviewed: 2026-05-20
+last_reviewed: 2026-11-28
 tags: [reference, mod, policy, jsp, def-stan, doctrine]
 ---
 
@@ -16,20 +16,19 @@ JSPs are the MOD's policy publications. The whole library is at [gov.uk: Joint S
 | JSP | Policy area | Owner |
 |-----|-------------|-------|
 | **JSP 440** | Defence Manual of Security | MOD (Defence Security) |
-| **JSP 441** | Defence policy for records management | MOD |
+| **JSP 441** | [Defence information, knowledge, digital and data policy commitments](https://www.gov.uk/government/publications/jsp-441-defence-records-management-policy-and-procedures--2) | MOD |
 | **JSP 462** | Financial Management Policy Manual | MOD |
 | **JSP 528** | Defence Procurement Policy | MOD Commercial |
 | **JSP 800** | Defence Logistics and Movement | NA-L&S |
-| **JSP 815** | Defence Health, Safety and Environmental Protection | DSA |
-| **JSP 822** | Governance and Management of Defence Individual Training and Education | Defence Academy |
+| **JSP 815** | [Defence Safety Management System](https://www.gov.uk/government/publications/defence-safety-management-system-jsp-815) | DSA |
+| **JSP 822** | [Defence direction and guidance for training and education](https://www.gov.uk/government/publications/jsp-822-governance-and-management-of-defence-individual-training-education-and-skills) | Defence Academy |
 | **JSP 886** | Defence Logistic Support Chain Manual | NA-L&S |
 | **JSP 891** | Defence Standardisation | DStan |
-| **JSP 905** | Policy and Direction for Capability Development | MOD Capability |
 | **JSP 909** | Defence policy for the protection of information | MOD |
 | **JSP 920** | Defence Standardisation Policy | DStan |
-| **JSP 936** | Defence Direction and Guidance for Training and Education | Defence Academy |
+| **JSP 936** | [Dependable Artificial Intelligence (AI) in defence (part 1: directive)](https://www.gov.uk/government/publications/jsp-936-dependable-artificial-intelligence-ai-in-defence-part-1-directive), published 13 November 2024 | Ministry of Defence |
 | **JSP 939** | Defence Policy for Modelling and Simulation | DMSO |
-| **JSP 940** | Defence safety case policy | DSA |
+| **JSP 940** | [MOD policy for quality](https://www.gov.uk/government/publications/mod-policy-for-quality-jsp-940) | DSA |
 
 Full JSP collection: [gov.uk JSPs](https://www.gov.uk/government/collections/joint-service-publications-jsps).
 
@@ -48,7 +47,7 @@ Adjacent: NATO **STANAGs** (Standardization Agreements) — DStan represents the
 The doctrine library is published by [[CRM/organisations/mod/Defence Futures|Defence Futures and Force Design (F&FD)]] and its predecessor DCDC.
 
 - [Joint Doctrine Publications collection](https://www.gov.uk/government/collections/joint-doctrine-publication-jdp).
-- [Joint Concept Notes collection](https://www.gov.uk/government/collections/joint-concept-note-jcn).
+- [Strategic and Joint Capability Concepts collection](https://www.gov.uk/government/collections/joint-concept-note-jcn) (concept notes).
 - [Joint Doctrine group](https://www.gov.uk/government/groups/joint-doctrine) — the central index.
 
 Useful starting points:
@@ -56,14 +55,14 @@ Useful starting points:
 | Publication | Domain |
 |---|---|
 | **JDP 0-01** | UK Defence Doctrine — the cap-stone doctrine document |
-| **JDP 0-30** | UK Air and Space Power |
-| **JDP 0-40** | Maritime Operations |
+| **JDP 0-30** | UK Air Power |
+| **JDP 0-40** | UK Space Power |
 | **JDP 1** | Land Operations |
 | **JDP 2-00** | Intelligence, Counter-Intelligence and Security |
 | **JDP 3-00** | Joint Operations |
-| **JDP 4-00** | Defence Logistics |
+| **JDP 4-00** | Logistics for Joint Operations |
 | **JDP 5-00** | Campaign Planning |
-| **JCN 1/25** | Developing Command and Control |
+| **JCCN 1/25** | Developing Command and Control: Now and into the Future (September 2025) |
 
 ## Defence-Innovation guidance
 

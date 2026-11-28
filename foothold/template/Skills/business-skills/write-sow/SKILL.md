@@ -2,15 +2,15 @@
 name: write-sow
 description: |
   Turn a client conversation into an outcome-based, outside-IR35-shaped Statement of Work, with clearly defined deliverables, measurable acceptance criteria, a risk register, and a pricing recommendation. Use this skill whenever the user says any of: "write a SOW", "draft a statement of work", "turn this into a SOW", "SOW for X", "scope of work for X", "make a statement of work from this transcript / job spec / statement of requirement", "scope this engagement", or names a client and asks for a statement of work, scope, or engagement document. The input can be a meeting transcript, a job specification, a statement of requirement (SoR), or a few bullet points. The skill classifies the input, interviews the user to fill the gaps the SOW needs, drafts an outcome-based SOW that supports an outside-IR35 position, builds a risk register scored by severity and likelihood with a pricing recommendation against it (fixed-price, day-rate capped, or milestone), and produces a branded PDF in the founder's own brand plus a markdown working draft. It does not execute the contract or send anything; signature goes through the user's e-signature tool and sending through the user's email.
-version: 1.0.0
-audited: 2026-06-19
+version: 1.0.1
+audited: 2026-11-28
 audit_verdict: pass
-audited_with: skill-safety-audit v3
+audited_with: skill-safety-audit (independent)
 origin: built
 maintainer: MilUX
 maintainer_url: https://milux.co.uk
 license: MIT
-last_reviewed: 2026-06-19
+last_reviewed: 2026-11-28
 category: comms-crm-ops
 reads:
   - Context
@@ -39,7 +39,7 @@ This skill makes all three deliberate steps, in order, every time.
 
 - **British English. Avoid em dashes** unless your own brand voice uses them; use commas, full stops, or semicolons. Check `Context/Brand.md` for your voice.
 - **Outcome-led, not time-led.** Deliverables are defined by the result and its acceptance criteria, never by hours or days present. A day rate may appear in the pricing section as a basis of estimate; it must not define the scope.
-- **The SOW supports an outside-IR35 position; it does not guarantee one.** Never tell yourself or the client the engagement "is outside IR35". Status is a question of fact about the real working relationship, and for medium and large clients (most defence primes and the MOD) the end client makes the determination under the off-payroll rules and issues a Status Determination Statement. This skill removes inside-IR35 language from the contract and flags remaining risk; it does not certify status. Carry the disclaimer in `references/ir35-outside-checklist.md` into the SOW.
+- **The SOW supports an outside-IR35 position; it does not guarantee one.** Never tell yourself or the client the engagement "is outside IR35". Status is a question of fact about the real working relationship, and for public-sector clients of any size (the MOD is one) and medium and large private-sector clients (most defence primes) the end client makes the determination under the off-payroll rules and issues a Status Determination Statement. This skill removes inside-IR35 language from the contract and flags remaining risk; it does not certify status. Carry the disclaimer in `references/ir35-outside-checklist.md` into the SOW.
 - **Use your own brand.** The PDF reads brand cues (primary colour, typeface) from `Context/Brand.md`. If that page is still placeholder hint text, the PDF falls back to a neutral professional palette. Do not invent a brand.
 - **Never invent commercial terms.** Price, payment schedule, dates, named client contacts, IP position, and the liability cap are yours to set. If the input does not carry them, ask. A placeholder ("To be confirmed") is acceptable only if you choose it.
 - **You own the send and the signature.** This skill drafts. It does not email the SOW and it does not create the executable contract. Stop at the branded PDF and hand back. Send it from your own email; execute it through your own e-signature tool.

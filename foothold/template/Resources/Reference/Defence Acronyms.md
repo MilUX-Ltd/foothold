@@ -1,7 +1,7 @@
 ---
 type: reference
 status: active
-last_reviewed: 2026-10-15
+last_reviewed: 2026-11-28
 tags: [reference, glossary, defence, acronyms]
 ---
 
@@ -58,7 +58,7 @@ UK defence runs on acronyms. This glossary is the most useful ones for a defence
 | Acronym | Full name | What it is |
 |---------|-----------|------------|
 | Dstl | Defence Science and Technology Laboratory | MOD's executive-agency science and technology arm; inside NA-Innov |
-| DASA | Defence and Security Accelerator | Former MOD innovation funder. Became part of UKDI in February 2026; the name is no longer used, though some web addresses keep it |
+| DASA | Defence and Security Accelerator | Former MOD innovation funder. Became part of UK Defence Innovation when UKDI launched on 1 July 2025; the name is no longer used, though some web addresses keep it |
 | UKDI | UK Defence Innovation | The MOD's single innovation front door, in NA-Innov (absorbed DASA, DIU, FCI and the Command Innovation Hubs). Launched 1 July 2025; at least £400m a year |
 | TF RAID | Taskforce RAID (Rapid AI Delivery) | MOD AI taskforce set up June 2026, reporting to CDS; £100m; industry front door |
 | USC | Uncrewed Systems Centre | Defence's central authority for uncrewed systems standards and assurance; includes DroneTEX, Swindon |

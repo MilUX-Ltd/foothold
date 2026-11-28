@@ -8226,7 +8226,8 @@
    "name": "North West Regional Defence and Security Cluster",
    "path": "CRM/networks/Regional Defence and Security Clusters/clusters/North West Regional Defence and Security Cluster.md",
    "region": "North West England",
-   "status": "active"
+   "status": "active",
+   "website": "https://northwestrdsc.co.uk/"
   },
   {
    "abbreviation": "NIDSC",
@@ -8342,7 +8343,7 @@
    "name": "Yorkshire Regional Defence and Security Cluster",
    "path": "CRM/networks/Regional Defence and Security Clusters/clusters/Yorkshire Regional Defence and Security Cluster.md",
    "region": "Yorkshire",
-   "status": "pre-launch",
+   "status": "active",
    "website": "https://www.yorkshirerdsc.co.uk/"
   },
   {

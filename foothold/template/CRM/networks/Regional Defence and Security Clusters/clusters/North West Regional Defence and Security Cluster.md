@@ -3,8 +3,9 @@ type: cluster
 status: active
 abbreviation: NWRDSC
 region: North West England
+website: https://northwestrdsc.co.uk/
 created: 2026-05-20
-last_reviewed: 2026-05-20
+last_reviewed: 2026-11-28
 tags: [defence, cluster, RDSC, north-west]
 ---
 
@@ -14,7 +15,7 @@ tags: [defence, cluster, RDSC, north-west]
 
 - **Abbreviation:** NWRDSC
 - **Region:** North West England
-- **Website:** *Public website yet to be confirmed; LinkedIn presence active.*
+- **Website:** [northwestrdsc.co.uk](https://northwestrdsc.co.uk/), with membership and events pages.
 
 ## Description
 

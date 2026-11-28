@@ -32,6 +32,16 @@ Foothold now comes as a release you can download, and updates ask before they ch
 - **`build-dpia` and `cyber-essentials-ready` no longer check for updates over the internet.** Each tells you its version and when it was last reviewed.
 - **Five more pages are protected from updates:** `Getting Started - Your First Week.md`, the two `write-sow` assets that carry your name, `Knowledge/domains/brand.md` and the organisation page setup writes in `Context/`.
 
+**Corrected**
+
+- **`write-sow`, the IR35 checklist.** Public-sector clients decide status at any size, and your own company decides when the client is wholly overseas. The checklist adds the size thresholds that apply from April 2025, the rule that size is judged across a group and over two financial years, and how to disagree with a determination. The disclaimer now names public-authority clients everywhere it appears.
+- **`build-dpia`, lawful basis.** There are seven lawful bases, not six, and more than one may apply. The DPIA screen is set out as the ICO states it.
+- **The Defence and Security Accelerator.** DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025, not in February 2026. Corrected on eight pages.
+- **Make UK.** Removes the claim that it offers a route to self-sponsored SC clearance. Clearance cannot be self-sponsored.
+- **Defence Sourcing Portal.** The £10,000 threshold is stated as GOV.UK states it.
+- **MOD Policy Library.** JSP 936 is the Dependable AI directive. Other titles are corrected from GOV.UK.
+- **Regional clusters.** The North West cluster's website is added, and the Yorkshire cluster is shown as live.
+
 **For vaults set up before 2.5.0**
 
 - Until you run `/foothold-update` once, your vault keeps the old update skill. The old skill reads `main` of the repository, not a release, and adds new files and applies changes without asking about each one, including when it runs on a schedule. Run the update yourself once, and accept the change to the update skill, to move to the new behaviour. If you set up a scheduled update, cancel it before then.
