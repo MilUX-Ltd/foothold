@@ -50,7 +50,7 @@ Ask only what the vault cannot tell you. One wall at a time, in this order, beca
 
 ### Wall 1: the cyber floor
 
-Since 3 December 2025, new MOD cyber risk assessments under DEFCON 658 use version 4 of the Cyber Security Model, with controls set by Def Stan 05-138 Issue 4 at Levels 0 to 3. Establish: what cyber risk level does this contract carry (it is stated in the tender documents; if absent, say the user must ask the buyer)? Then: does the user hold Cyber Essentials, CE Plus, or DCC certification to match? Separately from any one contract, the MOD has asked all its industry partners to reach Level 0 of Defence Cyber Certification by 31 December 2026; Level 0 includes Cyber Essentials for the business-critical systems in scope. If the user has neither, say so whatever the tender asks. A gap here is not always fatal, certification can be in flight at bid time for some buyers, but it must be a plan with dates, not a hope. Point at the `cyber-essentials-ready` skill if the answer is no and the floor is CE.
+Position as at 28 November 2026. Since 3 December 2025, new MOD cyber risk assessments under DEFCON 658 use version 4 of the Cyber Security Model, with controls set by Def Stan 05-138 Issue 4 at Levels 0 to 3. Establish: what cyber risk level does this contract carry (it is stated in the tender documents; if absent, say the user must ask the buyer)? Then: does the user hold Cyber Essentials, CE Plus, or DCC certification to match? Separately from any one contract, the MOD has asked all its industry partners to reach Level 0 of Defence Cyber Certification by 31 December 2026; Level 0 includes Cyber Essentials for the business-critical systems in scope. If the user has neither, say so whatever the tender asks. A gap here is not always fatal, certification can be in flight at bid time for some buyers, but it must be a plan with dates, not a hope. Point at the `cyber-essentials-ready` skill if the answer is no and the floor is CE.
 
 ### Wall 2: the clearance floor
 
@@ -63,7 +63,7 @@ Run the orientation page's screening checklist against the opportunity: controll
 ### Wall 4: commercial basics
 
 - Registered where this opportunity requires (DSP, the framework, JOSCAR/Helios for prime work)?
-- Registered on the [[Intelligence/defence-landscape/Portals/Central Digital Platform|Central Digital Platform]]? Larger contracts under the Procurement Act 2023 need it (the platform's page sets out what), and since 1 April 2026 so does a notifiable below-threshold contract, from £12,000 for central government buyers such as the MOD: the buyer must confirm registration and get the supplier's unique identifier before publishing the contract details notice. Registration is free but takes time to complete; if the user has not registered, it is an action with a date, not a reason to stop.
+- Registered on the [[Intelligence/defence-landscape/Portals/Central Digital Platform|Central Digital Platform]]? Larger contracts under the Procurement Act 2023 need it (the vault's Central Digital Platform page sets out what), and since 1 April 2026 so does a notifiable below-threshold contract, from £12,000 for central government buyers such as the MOD: the buyer must confirm registration and get the supplier's unique identifier before publishing the contract details notice. Registration is free; if the user has not registered, it is an action with a date, not a reason to stop.
 - Financial standing, insurance and turnover thresholds in the tender versus the user's reality?
 - Past-performance evidence the user can actually cite, with a name attached?
 - An incumbent? A budget line the user can see? If neither is knowable, note it as a risk, not a wall.
@@ -82,5 +82,5 @@ Keep the whole check under thirty minutes of the user's time. British English, n
 ## What this skill does not do
 
 - It does not write bid content; that comes after a GO.
-- It does not fetch or crawl beyond what the user provides and the gov.uk references linked from the two compliance pages.
+- It does not fetch or crawl beyond what the user provides and the gov.uk references linked from the vault pages this skill names: the Security Clearance Primer, Export Controls Orientation and the Central Digital Platform page.
 - It does not soften a NO-GO to be agreeable. The gate only has value if it can say no.

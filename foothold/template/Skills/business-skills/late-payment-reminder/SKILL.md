@@ -18,7 +18,7 @@ Drafts a late-payment reminder against a specific invoice, applying UK statutory
 
 This skill is for UK B2B invoicing. Public-sector and international debts may require different language; ask the user to confirm if either applies.
 
-The rules behind the drafts, including the Commercial Payments Bill now in Parliament, are in `references/late-payment-rules.md`.
+The rules behind the drafts, including the Commercial Payments Bill, in Parliament as at 28 November 2026, are in `references/late-payment-rules.md`.
 
 ## Trigger
 
@@ -83,7 +83,7 @@ Tone: assumes oversight, not refusal. Does not lead with the statutory machinery
 >
 > For reference, under the [Late Payment of Commercial Debts (Interest) Act](https://www.gov.uk/late-commercial-payments-interest-debt-recovery), we would be entitled to add the following to our next invoice if this remains unpaid:
 >
-> 1. [Statutory interest](https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt) — a fee of **£{daily_interest}** (+VAT) per day. This is 8% plus the current Bank of England base rate of **{base_rate}%**.
+> 1. [Statutory interest](https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt) — a fee of **£{daily_interest}** per day. This is 8% plus the current Bank of England base rate of **{base_rate}%**.
 > 2. [Debt recovery cost](https://www.gov.uk/late-commercial-payments-interest-debt-recovery/claim-debt-recovery-costs) — a one-off fee of **£{recovery_fee}** (+VAT). This is the statutory tier for a debt of this size.
 >
 > We would much prefer not to invoice for either; a payment date in the next few days resolves it.
@@ -103,7 +103,7 @@ Tone: still professional, but cites the statute by name and signals that charges
 >
 > Under the [Late Payment of Commercial Debts (Interest) Act 1998](https://www.gov.uk/late-commercial-payments-interest-debt-recovery), I will be adding the following to our next invoice unless payment is received:
 >
-> 1. [Statutory interest](https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt) — a fee of **£{daily_interest}** (+VAT) per day. This is 8% plus the current Bank of England base rate of **{base_rate}%**.
+> 1. [Statutory interest](https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt) — a fee of **£{daily_interest}** per day. This is 8% plus the current Bank of England base rate of **{base_rate}%**.
 > 2. [Debt recovery cost](https://www.gov.uk/late-commercial-payments-interest-debt-recovery/claim-debt-recovery-costs) — a one-off fee of **£{recovery_fee}** (+VAT). This is the statutory tier for a debt of this size.
 >
 > If payment has crossed in the post, please send confirmation to {{pack_owner_email}}. Otherwise, please confirm a payment date by return.
@@ -123,7 +123,7 @@ Tone: clear, unemotional, names the next step (court claim, debt recovery). Use 
 >
 > This is a final notice. If full payment is not received within 7 days of this email, we will issue a follow-up invoice that includes:
 >
-> 1. [Statutory interest](https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt) under the Late Payment of Commercial Debts (Interest) Act 1998 — a fee of **£{daily_interest}** (+VAT) per day, accrued from the original due date. This is 8% plus the current Bank of England base rate of **{base_rate}%**.
+> 1. [Statutory interest](https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt) under the Late Payment of Commercial Debts (Interest) Act 1998 — a fee of **£{daily_interest}** per day, accrued from the original due date. This is 8% plus the current Bank of England base rate of **{base_rate}%**.
 > 2. [Debt recovery cost](https://www.gov.uk/late-commercial-payments-interest-debt-recovery/claim-debt-recovery-costs) — a one-off fee of **£{recovery_fee}** (+VAT). This is the statutory tier for a debt of this size.
 >
 > If that follow-up invoice is not settled, we will refer the debt to recovery, which may include a [court claim for money](https://www.gov.uk/make-court-claim-for-money). Reasonable additional recovery costs will also be added at that point, as permitted by the same legislation.
@@ -144,7 +144,7 @@ Don't create a file. Don't send the email unless the user explicitly asks. Draft
 
 ## Out of scope
 
-- VAT calculations on the principal. The originating invoice already handled VAT; the daily-interest and recovery-fee figures are quoted as ex-VAT throughout the drafts.
+- VAT calculations on the principal. The originating invoice already handled VAT; no VAT is added to the daily interest, which HMRC treats as compensation outside the scope of VAT ([VATSC06810](https://www.gov.uk/hmrc-internal-manuals/vat-supply-and-consideration/vatsc06810)).
 - Multi-invoice reminders. If the user wants to chase several invoices in one email, ask whether to combine or send separate drafts.
 - Public-sector invoicing nuance. The drafts above are for B2B contracts; ask before drafting if the debtor is a public body.
 
