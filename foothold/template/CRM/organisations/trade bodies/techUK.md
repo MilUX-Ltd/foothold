@@ -5,7 +5,8 @@ website: https://www.techuk.org
 status: active
 category: trade-association
 created: 2026-05-20
-last_reviewed: 2026-10-15
+last_reviewed: 2026-11-28
+absorbs: [bid-0009]
 tags: [trade-association, technology, defence, cyber-security, national-security]
 ---
 
@@ -16,16 +17,16 @@ tags: [trade-association, technology, defence, cyber-security, national-security
 - **Full name:** techUK (UK technology trade association)
 - **Website:** [techuk.org](https://www.techuk.org)
 - **Registered office:** 10 St Bride Street, London EC4A 4AD
-- **Membership:** 1,000+ companies including 660+ SMEs and start-ups
+- **Membership:** over 1,100 organisations, more than 65% of them SMEs. Three membership types: SME, large enterprise and affiliate. Fees are not published; techUK's business development team discusses options on enquiry ([techUK: become a member](https://www.techuk.org/who-we-are/become-a-member.html)).
 - **Drop-in workspace:** Ludgate Circus, London (members)
 
-techUK is the trade association representing the UK technology industry. It runs policy, innovation, and market-focused programmes across defence, cyber security, national security, and broader tech sectors. Membership provides access to private MOD briefings, early market engagement, events, policy input, and meeting space in central London.
+techUK is the trade association representing the UK technology industry. It runs policy, innovation, and market-focused programmes across defence, cyber security, national security, and broader tech sectors. Membership provides access to strategic briefings, early market engagement, events, policy input, and meeting space in central London.
 
 ## Defence and security programme
 
 The core programme for defence-sector technology companies. Activities include:
 
-- **Private briefings** with MOD, Defence Digital, and Front-Line Commands.
+- **Strategic briefings**, as techUK describes them.
 - **Early market engagement** for MOD programmes.
 - **Policy engagement** on the Strategic Defence Review and other major policy moments.
 - **Vulcan** — technology scouting platform for defence.
@@ -34,9 +35,9 @@ The core programme for defence-sector technology companies. Activities include:
 
 Programme link: [techUK Defence and Security](https://www.techuk.org/developing-markets/defence-and-security.html).
 
-## Defence and security SME forum
+## Defence and security forums
 
-Sub-group representing SME members to wider industry and government, including ministers. Particularly relevant for SMEs looking to engage with MOD policy and procurement.
+The defence and security programme runs specialist forums for members, including one on commercial business and SMEs. The programme works with the National Armaments Directorate Group, UK Defence Innovation and the Front-Line Commands to help members understand emerging requirements and future procurement activity ([techUK: defence and security](https://www.techuk.org/developing-markets/defence-and-security.html)).
 
 ## Other relevant programmes
 

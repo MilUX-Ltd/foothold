@@ -5,7 +5,7 @@ status: active
 created: 2026-07-02
 last_reviewed: 2026-11-28
 parent: "[[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]"
-absorbs: [bid-0001, bid-0006, bid-0019]
+absorbs: [bid-0001, bid-0006, bid-0019, bid-0031]
 tags: [defence-landscape, defence-procurement, uk-defence, playbook]
 ---
 
@@ -90,6 +90,7 @@ Skip the innovation funnel entirely. [[Intelligence/defence-landscape/Frameworks
 - **Treating a UKDI (formerly DASA) win as a sale.** It funds a phase; nothing pulls a funded phase into a programme automatically. Exploitation needs a named programme, framework or prime pull, planned from the start of the phase rather than discovered at the end of it.
 - **Single-threading.** One route, one buyer, one champion. Run at least two routes in parallel; champions post out every two years. Treat the organisation, not the individual, as the customer.
 - **Bidding everything.** A tender you cannot evidence is a donation of your week to the eventual winner. Qualify hard: incumbent? budget? do we meet the cyber and clearance floor? can we name the evidence for every claim we would make? The `eligibility-check` skill in this pack runs that gate.
+- **Pricing as if work starts on the day of award.** A sponsor must confirm that a role needs clearance before anyone can be vetted for it ([UKSV: applicant guidance](https://www.gov.uk/guidance/united-kingdom-security-vetting-applicant)), so an uncleared person cannot start cleared work on day one. Build the clearance lead time into the plan and the price, and tell the customer when work can really start. See [[Intelligence/defence-landscape/Security Clearance Primer|Security Clearance Primer]].
 - **Ignoring the pipeline.** The MOD's UK01 pipeline notices on [[Intelligence/defence-landscape/Portals/Find a Tender Service|Find a Tender]] tell you what is coming. Positioning starts twelve months before the tender drops.
 
 ## Related

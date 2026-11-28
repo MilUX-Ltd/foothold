@@ -30,6 +30,9 @@ Each map covers one functional view over the landscape. Entities are wikilinked 
 - [[Intelligence/defence-landscape/UKDI - How to Engage|UKDI: How to Engage]]. What UK Defence Innovation has open, paused and coming, and how to reach an Innovation Partner.
 - [[Intelligence/defence-landscape/Single-Source Contract Rules|Single-Source Contract Rules]]. The 2026 profit-incentive change and what is still to come.
 - [[Intelligence/defence-landscape/The Supplier Base|The Supplier Base]]. Who else sells to the MOD, in the MOD's own numbers, and what that means for a new entrant.
+- [[Intelligence/defence-landscape/Supplier Tiers|Supplier Tiers]]. How much MOD spending with SMEs runs through the supply chain, how to find a company to subcontract to, and the investment rule for defence suppliers.
+- [[Intelligence/defence-landscape/Bidding as a Consortium|Bidding as a Consortium]]. What the Procurement Act 2023 allows when small firms bid together, and what to agree first.
+- [[Intelligence/defence-landscape/The High-Low Mix|The High-Low Mix]]. The SDR's shift to cheaper uncrewed systems and consumables alongside crewed platforms, and what the Defence Investment Plan funds.
 - [[Intelligence/defence-landscape/Business Readiness Ladder|Business Readiness Ladder]]. The business side of becoming ready for MOD work, stage by stage from before founding.
 - [[Intelligence/defence-landscape/Security Readiness Ladder|Security Readiness Ladder]]. Cyber, certification, people and premises, stage by stage from before founding.
 - [[Intelligence/defence-landscape/Cyber Essentials|Cyber Essentials]]. What the five controls ask, what they do not cover, and the April 2026 automatic fails.

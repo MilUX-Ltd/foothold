@@ -2,7 +2,7 @@
 type: reference
 status: active
 last_reviewed: 2026-11-28
-absorbs: [bid-0028]
+absorbs: [bid-0028, bid-0029]
 tags: [reference, reading-list, defence, strategy, doctrine, sme]
 ---
 
@@ -142,6 +142,24 @@ Dstl's "biscuit books" are accessible, defence-relevant primers — useful for a
 | [Commons Library: Cost of the UK's strategic nuclear deterrent](https://commonslibrary.parliament.uk/research-briefings/cbp-8166/) | Annual public update on nuclear deterrent cost. |
 | [Public Accounts Committee Defence reports](https://committees.parliament.uk/committee/127/public-accounts-committee/publications/) | NAO-derived scrutiny of MOD spending. |
 | [MOD oversight of Reserve Forces' and Cadets' Associations](https://committees.parliament.uk/work/9106/mods-oversight-of-reserve-forces-and-cadets-associations/publications/) | Recent PAC inquiry; framing for cluster-level engagement. |
+
+## Staying current: free official alerts
+
+Defence moves on announcements. These free alerts tell you when the official sources change. Each is set up from its own page.
+
+| Alert | What it sends | How to subscribe |
+|---|---|---|
+| [GOV.UK: Ministry of Defence](https://www.gov.uk/government/organisations/ministry-of-defence) | Email updates about the MOD's GOV.UK organisation page | Under "Subscriptions" on the MOD's organisation page, select **Get emails** and follow the steps. Each email has links to change how often you get them or to unsubscribe ([GOV.UK: update email notifications](https://www.gov.uk/help/update-email-notifications)). |
+| [UKDI live funding opportunities](https://www.gov.uk/government/collections/live-funding-opportunities) | Changes to UK Defence Innovation's list of open competitions | Select **Get emails about this page** on the collection page. |
+| [UKDI mailing list](https://cloud.dasa.mod.gov.uk/1383) | UK Defence Innovation's updates on new competitions, events and news | Linked as "Sign up to the UKDI Mailing List" from [How to work with UKDI](https://www.gov.uk/guidance/how-to-work-with-uk-defence-innovation-ukdi). DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025 ([GOV.UK](https://www.gov.uk/guidance/a-new-era-for-defence-innovation-dasa-diu-and-des-fci-unite-under-uk-defence-innovation-ukdi)); the sign-up address still carries the DASA name. |
+| [Find a Tender](https://www.find-tender.service.gov.uk/) | New notices that match a search you save, including the MOD's UK01 pipeline notices | Sign in with a GOV.UK One Login (create one if you need to), run a search (for example, the Ministry of Defence as contracting authority), save the search criteria and sign up for notifications by email. |
+| [Industry Security Notices](https://www.gov.uk/government/publications/industry-security-notices-isns) | New and changed MOD security instructions to industry | Select **Get emails about this page** on the ISN page. Worth it once you hold or seek clearance or handle MOD material. |
+
+**Read them weekly, not on arrival.** Let the emails gather and sweep them once a week with one question in hand: what do this week's announcements have in common? Read that way, the alerts show you where demand is moving rather than interrupting you.
+
+**Route names the same day.** When an announcement names a company or buyer you might meet, add it to your records in `CRM/organisations/` straight away.
+
+**Prune once a year.** An alert that has not changed a decision in a year is noise. Unsubscribe.
 
 ## How to use this list
 

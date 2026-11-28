@@ -30,7 +30,7 @@ These figures are from the 2026 edition of the statistics, published on 1 Octobe
 
 - **You join the crowded part of the market.** Being a capable five-person firm is normal, not a selling point. Set yourself apart by your niche, your evidence and your credentials.
 - **Direct spend with small firms is a small share.** At 4 to 5% of MOD spending with UK industry, plan for work as a subcontractor as well as direct contracts: see [[Intelligence/defence-landscape/Founders Procurement Playbook|Founder's Procurement Playbook]].
-- **Policy is moving towards small firms, slowly.** The [[Intelligence/defence-landscape/Defence Investment Plan 2026|Defence Investment Plan 2026]] commits an additional £2.5bn with SMEs by 2028, a 50% rise in direct SME spend, led by the [[CRM/organisations/government/Defence Office for Small Business Growth|Defence Office for Small Business Growth]] (launched January 2026). The [MOD SME Action Plan](https://www.gov.uk/government/publications/mod-small-and-medium-sized-enterprise-sme-action-plan) (21 July 2026) sets out how the MOD means to reduce barriers. Plan for the market as it is now, and watch the annual delivery update to Parliament (first due by July 2027) for progress.
+- **Policy is moving towards small firms, slowly.** The [[Intelligence/defence-landscape/Defence Investment Plan 2026|Defence Investment Plan 2026]] commits an additional £2.5bn with SMEs by summer 2028, led by the [[CRM/organisations/government/Defence Office for Small Business Growth|Defence Office for Small Business Growth]] (launched January 2026). The [MOD SME Action Plan](https://www.gov.uk/government/publications/mod-small-and-medium-sized-enterprise-sme-action-plan) (21 July 2026) sets out how the MOD means to reduce barriers. Plan for the market as it is now, and watch the annual delivery update to Parliament (first due by July 2027) for progress.
 
 ## Find the companies
 
@@ -48,5 +48,6 @@ Tally lists UK defence companies, clusters and defence sites, and is free to sea
 
 - [[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]: parent
 - [[Intelligence/defence-landscape/Founders Procurement Playbook|Founder's Procurement Playbook]]
+- [[Intelligence/defence-landscape/Supplier Tiers|Supplier Tiers]]. How much SME money runs through the supply chain, and how to find a company to subcontract to.
 - [[Intelligence/defence-landscape/Defence Investment Plan 2026|Defence Investment Plan 2026]]
 - [[CRM/organisations/government/Defence Office for Small Business Growth|Defence Office for Small Business Growth]]

@@ -2,7 +2,8 @@
 type: policy
 status: active
 created: 2026-05-20
-last_reviewed: 2026-05-20
+last_reviewed: 2026-11-28
+absorbs: [kna-0005]
 ---
 
 # Tagging Policy
@@ -12,6 +13,8 @@ The vault tag taxonomy. Foothold ships a small starter set; expand as patterns e
 ## Why tags
 
 Tags supplement folder structure and frontmatter `type` for queries that cross folder boundaries. They are not a primary navigation mechanism; wikilinks and Dataview queries against frontmatter usually serve better. Use tags for thematic cross-cuts, not for things a frontmatter field could capture.
+
+A good tag answers a question the folders cannot: `#confidential` finds every page that must not leave your organisation, wherever it is filed. A tag that records a judgement which will age, such as `#important` or `#urgent`, does not: a few months on, nobody can say what it meant or whether it still holds. Record a date or a status on the page instead.
 
 ## Starter taxonomy
 
@@ -44,6 +47,10 @@ Sector-specific. Adapt to your domain. Defence-sector starter set:
 - `#sme` — SME-relevant content (capability programmes, accreditations).
 - `#procurement` — procurement and commercial-route content.
 
+### Topic tags on the shipped reference pages
+
+The defence reference pages that come with the pack (organisations, networks, programmes, frameworks, portals and events) carry topic tags so that related pages can be pulled together across folders: for example `mod`, `dual-use`, `investor`, `cyber` and `ukdi`. Use them in your own queries. When you come to rely on one, add it to this page with a one-line definition; the rest you can leave alone.
+
 ### Data protection tags
 
 Every contact in `CRM/contacts/` carries the UK GDPR Article 6 lawful basis on which you process their personal data. A contact has exactly one basis, recorded two ways: a canonical `lawful_basis:` frontmatter property (the source of truth) and a mirrored `lb-*` tag for filtering. Keeping the lawful basis on every contact is good practice and supports a data protection impact assessment if you need one.
@@ -60,9 +67,10 @@ The `/add-contact` skill asks which basis applies and proposes the most likely o
 - Tags are lower-case with hyphens, no spaces (`#chatham-house-rule`, not `#Chatham House Rule`).
 - Apply tags in frontmatter under `tags:`, not as inline `#tag` mentions in body text. Inline tags work in Obsidian but are harder to query against and easier to mistype.
 - Add a tag when you'd want to find every page with that property across the vault. If you'd only ever look for it from one folder, the folder structure is doing the work; you don't need the tag.
+- Prune as you go. A tag that no longer answers a question you ask is noise, and noise makes the tags that matter harder to trust. Remove it when you notice it, and check what carries it first (see below).
 
 ## Adding new tags
 
-When a tag earns its place, add it to this file with a one-line definition. Tags without a definition here are drift; either define them or rename to fit an existing tag.
+When a tag of your own earns its place, add it to this file with a one-line definition. A tag you add without a definition here is drift; either define it or rename it to fit an existing tag. The topic tags on the shipped reference pages are the exception described above.
 
 Tag changes affect the whole vault. Check what's already tagged with anything you're renaming before you commit.

@@ -3,6 +3,7 @@ type: guide
 created: {{install_date}}
 last_reviewed: {{install_date}}
 tags: [getting-started, ways-of-working]
+absorbs: [agd-0006]
 ---
 
 # How to Use This Vault
@@ -27,13 +28,17 @@ So take the time to explore what you are actually trying to achieve and how you 
 
 Some automation is planned; most is noticed. The habit that finds it: when you catch yourself asking for the same shape of thing a second or third time, stop and ask whether it should be a skill or a schedule. Ask Claude directly: "we've done this three times now, should this be a skill?" The `/process-map` skill exists for exactly this moment: it gets the process out of your head and onto a page before anything gets built. And anything that arrives from outside goes through `/skill-safety-audit` first, no exceptions.
 
+Add structure the same way. The pack already gives you its folders, their Guides and the frontmatter each page carries, and that is enough to start. Add a folder, a field or a tag of your own when you go looking for something and cannot find it, not in case you might need it one day. The [[Knowledge/tagging-policy|Tagging Policy]] sets the test a tag has to pass.
+
 The same watchfulness works in reverse: tell Claude to flag repetition to you. An assistant that says "this is the third Tuesday running you've asked for this, want it scheduled?" is doing its job.
 
 ## 4. Review the work, and review the working
 
-Two review habits, one small and constant, one weekly.
+Three review habits: one small and constant, one each morning, one weekly.
 
 **Self-review before completion.** Before any piece of work is finished, ask Claude to review it against what you actually asked for and offer improvements: "before we call this done, check it against the brief and tell me what you'd improve." It routinely catches what the first pass missed, and it costs one sentence. For anything going to a customer or the public, you are the final gate; nothing external should ship without your eyes on it.
+
+**A morning check.** Each morning the vault should help you answer three questions: what has changed since you last looked, what matters today, and what you are missing. That is the job of `/daily-brief`. It reads your last daily note, your active engagements and initiatives and the events coming up, rolls forward anything still open, and flags anything that has not moved in two weeks. When the brief cannot answer one of the three questions, look at what it could not see: a page that was never written, or a date that was never recorded. Fix that, rather than adding more structure.
 
 **Retrospectives.** Once a week or so, look back with Claude: what went well, what did not, and what one improvement follows. The output is never just a feeling; it is a change somewhere permanent: a new rule in `Knowledge/rules.md`, an amended skill, a schedule adjusted, a Context page corrected. The Weekly Review template in `Templates/` gives the review a shape. An improvement that is neither made nor written down is lost, and the next retrospective finds the same problem waiting.
 
