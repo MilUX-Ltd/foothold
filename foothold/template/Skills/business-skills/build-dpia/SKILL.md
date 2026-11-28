@@ -15,9 +15,9 @@ framework: "ICO DPIA template (UK GDPR Article 35)"
 last_reviewed: 2026-11-28
 maintainer: MilUX
 license: Foothold pack, MIT
-audited: 2026-06-27
-audit_verdict: pass
-audited_with: skill-safety-audit v3
+audited: 2026-11-28
+audit_verdict: pass with cautions
+audited_with: skill-safety-audit (independent)
 origin: built
 reads:
   - Context
