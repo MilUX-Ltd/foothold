@@ -6,7 +6,7 @@ The skill now uses the base rate the law fixes for the debt, and asks for the du
 
 - Statutory interest is 8% over the Bank of England base rate in force on the 30 June or 31 December before interest starts to run ([the Rate of Interest Order 2002, article 4](https://www.legislation.gov.uk/uksi/2002/1675/article/4/made)), not today's rate. The skill asks for the due date, works out that reference date, reads the rate in force on it from the Bank of England's table of changes, and names the date in each draft. Earlier versions used the rate on the day of drafting.
 - The due date replaces "days overdue" as the fourth input, and the skill asks for it if it is missing.
-- The skill asks whether the contract sets its own late payment rate, which replaces statutory interest.
+- The skill asks whether the contract sets its own late payment rate. A contract rate that is a substantial remedy replaces statutory interest (sections 8 and 9 of the 1998 Act); the drafts then show interest under the contract, do not cite the Act, and leave out the statutory recovery costs unless the contract provides for them. A very low rate can be void, so the skill tells the user to take advice.
 - It drafts first even when asked to "send a reminder", and sends only after the user has seen the final text, confirmed the recipient and said to send it.
 - It says it is not legal or tax advice.
 - On VAT and the fixed recovery sum it now says that we found no HMRC guidance, and to confirm with an accountant before adding VAT to it.

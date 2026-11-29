@@ -5,7 +5,9 @@
 Tightens the scheduled review and the PDF step, and brings the footer into line with what the skill does. Changes from an independent safety audit.
 
 - The scheduled review's prompt must also tell the task to read and write only inside the vault, to use no connector, web fetch, shell command or message, and to note in the review any contact file whose text asks it to do something. The founder is shown the full prompt before it is registered, and it is registered only from a session in the default permission mode.
-- The review can be written only to a folder inside `Operations/`.
+- The review can be written only to a folder inside `Operations/`, and the task's prompt lets it write nothing but the dated review.
+- If the session is in Auto or Bypass mode, or the mode cannot be told, the skill asks the founder to switch first, or writes a reminder note instead of registering the task.
+- A calendar reminder holds only the date and a title, and no personal data.
 - Making the PDF uses brand files on the founder's machine only; any image or stylesheet with a web address is removed before rendering.
 - If the founder has WeasyPrint in a virtual environment, the skill asks which Python to use.
 - The footer now mentions the calendar reminder the skill can offer.
