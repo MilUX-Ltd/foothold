@@ -26,16 +26,10 @@ JSPs are the MOD's policy publications. GOV.UK publishes a selection in the [Joi
 |-----|-----------------|
 | **JSP 376** | [Defence Acquisition Safety Policy](https://www.gov.uk/government/publications/defence-acquisition-safety-policy-jsp-376) |
 | **JSP 441** | [Defence information, knowledge, digital and data policy commitments](https://www.gov.uk/government/publications/jsp-441-defence-records-management-policy-and-procedures--2) |
-| **JSP 462** | Financial Management Policy Manual (not found on GOV.UK; title unconfirmed) |
 | **JSP 507** | [MOD guide to investment appraisal and evaluation](https://www.gov.uk/government/publications/jsp-507-mod-guide-to-investment-appraisal-and-evaluation) |
-| **JSP 528** | Defence Procurement Policy (not found on GOV.UK; title unconfirmed) |
 | **JSP 740** | [Acceptable Use Policy for Information and Communications Technology and Services](https://www.gov.uk/government/publications/acceptable-use-policy-jsp-740) |
-| **JSP 800** | Defence Logistics and Movement (not found on GOV.UK; title unconfirmed) |
 | **JSP 815** | [Defence Safety Management System](https://www.gov.uk/government/publications/defence-safety-management-system-jsp-815) |
 | **JSP 822** | [Defence direction and guidance for training and education](https://www.gov.uk/government/publications/jsp-822-governance-and-management-of-defence-individual-training-education-and-skills) |
-| **JSP 886** | Defence Logistic Support Chain Manual (not found on GOV.UK; title unconfirmed) |
-| **JSP 891** | Defence Standardisation (not found on GOV.UK; title unconfirmed) |
-| **JSP 909** | Defence policy for the protection of information (not found on GOV.UK; title unconfirmed) |
 | **JSP 912** | [Human Factors Integration in defence systems](https://www.gov.uk/government/publications/human-factors-integration-in-defence-systems-jsp-912) |
 | **JSP 936** | [Dependable Artificial Intelligence (AI) in defence (part 1: directive)](https://www.gov.uk/government/publications/jsp-936-dependable-artificial-intelligence-ai-in-defence-part-1-directive), published 13 November 2024 |
 | **JSP 939** | [Defence policy for modelling and simulation](https://www.gov.uk/government/publications/defence-policy-for-modelling-and-simulation-jsp-939) |
