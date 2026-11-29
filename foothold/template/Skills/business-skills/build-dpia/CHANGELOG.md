@@ -1,5 +1,16 @@
 # build-dpia changelog
 
+## 1.0.4, 2026-11-29
+
+Tightens the scheduled review and the PDF step, and brings the footer into line with what the skill does. Changes from an independent safety audit.
+
+- The scheduled review's prompt must also tell the task to read and write only inside the vault, to use no connector, web fetch, shell command or message, and to note in the review any contact file whose text asks it to do something. The founder is shown the full prompt before it is registered, and it is registered only from a session in the default permission mode.
+- The review can be written only to a folder inside `Operations/`.
+- Making the PDF uses brand files on the founder's machine only; any image or stylesheet with a web address is removed before rendering.
+- If the founder has WeasyPrint in a virtual environment, the skill asks which Python to use.
+- The footer now mentions the calendar reminder the skill can offer.
+- Wording: three phrases changed, and the dashes removed from the template's seven part headings.
+
 ## 1.0.3, 2026-11-28
 
 The skill no longer installs anything.

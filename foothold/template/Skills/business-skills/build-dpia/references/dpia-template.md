@@ -16,7 +16,7 @@ This is a Data Protection Impact Assessment for { business }, following the ICO 
 
 **Controller:** { legal entity }. **Contact:** { data-protection contact, email }. **DPO:** { none appointed, below threshold / named DPO }.
 
-## Part 1 — Identify the need for a DPIA
+## Part 1: Identify the need for a DPIA
 
 A DPIA is mandatory under Article 35 UK GDPR for high-risk processing, and good practice otherwise. Screening result:
 
@@ -26,7 +26,7 @@ A DPIA is mandatory under Article 35 UK GDPR for high-risk processing, and good 
 
 Conclusion: { which triggers apply, and that the DPIA proceeds }.
 
-## Part 2 — Describe the processing
+## Part 2: Describe the processing
 
 **Nature.** { what data, collected how, used how, stored where, deleted when }.
 
@@ -55,13 +55,13 @@ Conclusion: { which triggers apply, and that the DPIA proceeds }.
 
 **Purposes.** { the outcomes the processing serves }.
 
-## Part 3 — Consultation
+## Part 3: Consultation
 
 | Stakeholder | How their views are considered |
 |---|---|
 | { founder, co-director, processors, data subjects } | { } |
 
-## Part 4 — Necessity and proportionality
+## Part 4: Necessity and proportionality
 
 **Lawful basis** (the basis, or bases, for each activity; see `references/lawful-basis-and-screening.md`).
 
@@ -76,7 +76,7 @@ Conclusion: { which triggers apply, and that the DPIA proceeds }.
 
 **Individual rights.** { how access, rectification, erasure, restriction, objection, and portability are supported; whether any solely automated decision-making with significant effect occurs }.
 
-## Part 5 — Identify and assess risks
+## Part 5: Identify and assess risks
 
 Score each on likelihood (remote / possible / probable) by severity (minimal / significant / severe), giving low / medium / high.
 
@@ -84,13 +84,13 @@ Score each on likelihood (remote / possible / probable) by severity (minimal / s
 |---|---|---|---|---|
 | 1 | { } | { } | { } | { } |
 
-## Part 6 — Measures to reduce risk
+## Part 6: Measures to reduce risk
 
 | # | Measure(s) | Residual |
 |---|---|---|
 | 1 | { control mapped to the risk } | { } |
 
-## Part 7 — Sign off and outcomes
+## Part 7: Sign off and outcomes
 
 **Residual risk.** { overall level after measures; whether any high residual risk remains and so whether ICO consultation is needed }.
 
