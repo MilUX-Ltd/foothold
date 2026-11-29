@@ -10,7 +10,7 @@ description: |
   opportunity worth bidding", "pre-bid check", or when the user pastes or
   links a tender, DASA competition, or framework call-off and asks whether
   to go for it.
-version: 1.0.1
+version: 1.1.0
 last_reviewed: 2026-11-28
 maintainer: MilUX
 license: Foothold pack, MIT
@@ -50,7 +50,7 @@ Ask only what the vault cannot tell you. One wall at a time, in this order, beca
 
 ### Wall 1: the cyber floor
 
-Position as at 28 November 2026. Since 3 December 2025, new MOD cyber risk assessments under DEFCON 658 use version 4 of the Cyber Security Model, with controls set by Def Stan 05-138 Issue 4 at Levels 0 to 3. Establish: what cyber risk level does this contract carry (it is stated in the tender documents; if absent, say the user must ask the buyer)? Then: does the user hold Cyber Essentials, CE Plus, or DCC certification to match? Separately from any one contract, the MOD has asked all its industry partners to reach Level 0 of Defence Cyber Certification by 31 December 2026; Level 0 includes Cyber Essentials for the business-critical systems in scope. If the user has neither, say so whatever the tender asks. A gap here is not always fatal, certification can be in flight at bid time for some buyers, but it must be a plan with dates, not a hope. Point at the `cyber-essentials-ready` skill if the answer is no and the floor is CE.
+Position as at 28 November 2026. Since 3 December 2025, new MOD cyber risk assessments under DEFCON 658 use version 4 of the Cyber Security Model, with controls set by Def Stan 05-138 Issue 4 at Levels 0 to 3. Establish: what cyber risk level does this contract carry (it is stated in the tender documents; if absent, say the user must ask the buyer)? Then: does the user hold Cyber Essentials, CE Plus, or DCC certification to match? Separately from any one contract, the MOD has asked all its industry partners to reach Level 0 of Defence Cyber Certification by 31 December 2026; Level 0 includes Cyber Essentials for the business-critical systems in scope. If the user has neither, say so whatever the tender asks. A gap here is not always fatal, certification can be in flight at bid time for some buyers, but it must be a plan with dates, not a hope. Point at the `cyber-essentials-ready` skill if the answer is no and the floor is CE. For background the user can read for themselves, give this address and do not fetch it: https://alexandria.milux.co.uk/item/dst-0004/ (Secure by Design and the cyber floor, in Alexandria, MilUX's free library).
 
 ### Wall 2: the clearance floor
 

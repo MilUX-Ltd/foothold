@@ -9,7 +9,7 @@ description: |
   readiness check", "where should we start with AI", "assess our AI
   readiness", "what should we automate first", or when the user asks where AI
   fits their business.
-version: 1.0.0
+version: 1.1.0
 last_reviewed: 2026-07-02
 maintainer: MilUX
 license: Foothold pack, MIT
@@ -43,7 +43,7 @@ Work through them in conversation, one at a time. The bullets are what to establ
 1. **Data.** Where does the organisation's knowledge actually live: systems, inboxes, spreadsheets, heads? If a new starter asked "where do I find X", how often is the answer a person rather than a place? What could be found in five minutes versus five days?
 2. **Processes.** How many of the organisation's regular processes are described anywhere? Which three eat the most time per week? Which are rule-based enough that a careful newcomer could run them from instructions?
 3. **People.** Who would use AI tools tomorrow, who would tolerate them, who would resist? Is there an owner for making this work, with time actually allocated? What has already been tried, and what happened?
-4. **Governance.** What rules exist, written or assumed, about what AI may touch: customer data, financials, anything regulated? Who decides? If the answer is "nobody has thought about it", that is the finding, recorded without alarm.
+4. **Governance.** What rules exist, written or assumed, about what AI may touch: customer data, financials, anything regulated? Who decides? If the answer is "nobody has thought about it", that is the finding, recorded without alarm. If governance is the gap, give the user this address to read and do not fetch it: https://alexandria.milux.co.uk/item/cas-0013/ (the AI-use rules that already bind a defence supplier, in Alexandria, MilUX's free library).
 
 ## The output
 
