@@ -3,7 +3,7 @@ type: guide
 category: defence-landscape
 status: active
 created: 2026-07-02
-last_reviewed: 2026-11-28
+last_reviewed: 2026-11-29
 parent: "[[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]"
 absorbs: [bid-0001, bid-0006, bid-0019, bid-0031]
 tags: [defence-landscape, defence-procurement, uk-defence, playbook]
@@ -103,3 +103,4 @@ Skip the innovation funnel entirely. [[Intelligence/defence-landscape/Frameworks
 - [[Intelligence/defence-landscape/Funding Routes|Funding Routes]]
 - [[Intelligence/defence-landscape/Security Clearance Primer|Security Clearance Primer]]
 - [[Intelligence/defence-landscape/Export Controls Orientation|Export Controls Orientation]]
+- In Alexandria, MilUX's free library: [performance on contracts above £5m is now published under the Procurement Act 2023](https://alexandria.milux.co.uk/item/dfp-0005/).

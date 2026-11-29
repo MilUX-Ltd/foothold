@@ -1,7 +1,7 @@
 ---
 type: reference
 status: active
-last_reviewed: 2026-11-28
+last_reviewed: 2026-11-29
 tags: [reference, mod, policy, jsp, def-stan, doctrine]
 absorbs: [dst-0006]
 ---
@@ -93,6 +93,7 @@ DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025. The
 - [Integrated Procurement Model: minister's statement (Feb 2024)](https://www.gov.uk/government/speeches/defence-procurement-minister-oral-statement-on-the-integrated-procurement-model-28-february-2024).
 - [DE&S transition milestone documents](https://des.mod.uk/des-transition-milestone-puts-operational-excellence-at-its-core/) — the post-March-2025 Operating Model.
 - [DE&S framework documents](https://www.gov.uk/government/publications?keywords=&publication_filter_option=all&organisations[]=defence-equipment-and-support) — formal governance.
+- [The acquisition operating model and portfolio flow](https://alexandria.milux.co.uk/item/dfp-0032/): a note in Alexandria, MilUX's free library.
 
 ## Cyber and digital policy
 
@@ -114,6 +115,21 @@ DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025. The
 - [DIO technical guidance](https://www.gov.uk/government/collections/dio-technical-guidance) — the DIO Specifications, Standards, and Design Guides for the MOD estate.
 - [DIO practitioner guides](https://www.gov.uk/government/collections/dio-practitioner-guides).
 - [Defence Standards: airfield specifications and design guides](https://www.gov.uk/government/collections/airfield-specifications-and-design-guides).
+
+## Working to these standards
+
+This page says what each document is and where to find it. For what a standard asks of a supplier in practice, see Alexandria, MilUX's free library on doing defence work: [alexandria.milux.co.uk](https://alexandria.milux.co.uk). Its notes on these standards and on others you will meet:
+
+- [Human Factors Integration](https://alexandria.milux.co.uk/item/dst-0001/) (JSP 912, Def Stan 00-251)
+- [The safety case](https://alexandria.milux.co.uk/item/dst-0002/) (Def Stan 00-056)
+- [Software the safety case depends on](https://alexandria.milux.co.uk/item/dst-0010/) (Def Stan 00-055)
+- [Training and the systems approach](https://alexandria.milux.co.uk/item/dst-0003/) (JSP 822)
+- [Secure by Design and the cyber floor](https://alexandria.milux.co.uk/item/dst-0004/) (DEFCON 658, Def Stan 05-138)
+- [Secure by Design inside a delivery pipeline](https://alexandria.milux.co.uk/item/dst-0007/)
+- [Defence quality](https://alexandria.milux.co.uk/item/dst-0005/) (JSP 940, AQAP 2110)
+- [Logistic support and reliability](https://alexandria.milux.co.uk/item/dst-0009/) (Def Stan 00-600, Def Stan 00-040)
+- [Models and simulation](https://alexandria.milux.co.uk/item/dst-0011/) (JSP 939)
+- [Government guidance on software built with AI](https://alexandria.milux.co.uk/item/dst-0015/) (includes JSP 936 on declaring AI use)
 
 ## How to use this library
 
