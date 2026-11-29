@@ -54,8 +54,15 @@ they catch a problem before the commit as well as in CI:
     target and not directly before .md. Text that names the person's or the organisation's page
     uses {{pack_owner_file}} or {{pack_org_file}}, the file-name forms the page is saved under;
     the names themselves are for what a reader sees (seventh safety audit, X4).
+
+Repo-side tools:
+
+16. The Vault Viewer's content security policy carries the hash of its one script, and the
+    script holds no raw control characters. A stale hash stops the viewer running at all.
 """
 
+import base64
+import hashlib
 import importlib.util
 import json
 import re
@@ -466,6 +473,29 @@ def check_map_data():
         fail(f"{build_map.OUTPUT}: missing; run python3 tools/build_map.py --write")
     elif current != build_map.render(data):
         fail(f"{build_map.OUTPUT}: out of date; run python3 tools/build_map.py --write")
+VIEWER = "tools/vault-viewer/vault-viewer.html"
+VIEWER_SCRIPT = re.compile(r"<script\b[^>]*>(.*?)</script\b[^>]*>", re.S | re.I)
+VIEWER_SCRIPT_OPEN = re.compile(r"<script\b", re.I)
+VIEWER_HASH = re.compile(r"script-src 'sha256-([A-Za-z0-9+/=]+)'")
+
+
+def check_viewer_policy():
+    text = read_text(VIEWER)
+    if text is None:
+        return
+    scripts = VIEWER_SCRIPT.findall(text)
+    if len(scripts) != 1 or len(VIEWER_SCRIPT_OPEN.findall(text)) != 1:
+        fail(f"{VIEWER}: expected exactly one inline script")
+        return
+    script = scripts[0]
+    if re.search(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", script) or "\r" in text:
+        fail(f"{VIEWER}: the script holds a raw control character; write it as an escape")
+    declared = VIEWER_HASH.search(text)
+    actual = base64.b64encode(hashlib.sha256(script.encode("utf-8")).digest()).decode()
+    if not declared:
+        fail(f"{VIEWER}: no script hash in the content security policy")
+    elif declared.group(1) != actual:
+        fail(f"{VIEWER}: the script changed; set the policy's hash to sha256-{actual}")
 
 
 def main():
@@ -488,6 +518,7 @@ def main():
     check_readme_prompt(ROOT, version, fail)
     check_setup_placeholders(ROOT, every, fail)
     check_page_links(ROOT, every, fail)
+    check_viewer_policy()
     if failures:
         print(f"check.py: {len(failures)} problem(s)")
         for message in failures:
