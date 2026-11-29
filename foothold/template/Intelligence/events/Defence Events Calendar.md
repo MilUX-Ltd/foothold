@@ -1,7 +1,8 @@
 ---
 type: map
 status: active
-last_reviewed: 2026-10-15
+last_reviewed: 2026-11-28
+absorbs: [bid-0016]
 tags: [calendar, events, defence, reference]
 ---
 
@@ -11,12 +12,12 @@ The recurring UK and international defence events worth tracking. Each series wi
 
 ## UK exhibitions and trade shows
 
-Dates checked on 15 October 2026 against the organisers' sites and gov.uk. Items marked *press* come from a trade-body or press listing rather than the organiser's own page; confirm before you book.
+Dates checked on 15 October 2026 against the organisers' sites and gov.uk. On 28 November 2026 one regional summit that had passed was removed; the other dates were not checked again. Items marked *press* come from a trade-body or press listing rather than the organiser's own page; confirm before you book.
 
 | Event | Cadence | Venue | Next edition | What it is |
 |---|---|---|---|---|
 | [[Intelligence/events/DSEI/About DSEI\|DSEI UK]] | Biennial (odd years) | ExCeL London | **7 to 10 September 2027** | The UK's largest defence and security trade show. End-user demonstrations, supplier exhibition, conference programme. |
-| [[Intelligence/events/DPRTE/About DPRTE\|DPRTE]] | Annual, plus regional summits | **Farnborough** | **DPRTE Expo 23 to 24 March 2027**. Regional: Manchester 22 October 2026; Glasgow 26 May 2027; Birmingham 8 June 2027 | Defence Procurement, Research, Technology, Exportability. MOD-engaged conference focused on SMEs and supply-chain entry. |
+| [[Intelligence/events/DPRTE/About DPRTE\|DPRTE]] | Annual, plus regional summits | **Farnborough** | **DPRTE Expo 23 to 24 March 2027**. Regional: Glasgow 26 May 2027; Birmingham 8 June 2027 | Defence Procurement, Research, Technology, Exportability. MOD-engaged conference focused on SMEs and supply-chain entry. |
 | [[Intelligence/events/Security and Policing/About Security and Policing\|Security and Policing]] | Annual | Farnborough, Hampshire | 16 to 18 March 2027 (*press*: ADS listing) | The Home Office's security-and-policing-only trade event. Attendance restricted to visitors approved against Home Office criteria; the homeland-security counterpart to DSEI. |
 | [[Intelligence/events/Farnborough International Airshow/About Farnborough International Airshow\|Farnborough International Airshow]] | Biennial (even years) | Farnborough, Hampshire | 2028 (2026 edition held 20 to 24 July) | Largest UK aerospace and defence airshow. Trade days plus public days; major defence procurement announcements typical. |
 | [[Intelligence/events/DVD/About DVD\|DVD (Defence Vehicle Dynamics)]] | Biennial (even years) | UTAC Millbrook, Bedfordshire | 2028 (2026 edition held 16 to 17 September) | The UK's land-equipment exhibition. NAD Group and Army-facing, with live vehicle demonstrations on the proving ground. The land-domain counterpart to DSEI. |
@@ -66,7 +67,7 @@ Dates checked on 15 October 2026 against the organisers' sites and gov.uk. Items
 
 ## Regional cluster events
 
-The [[CRM/networks/Regional Defence and Security Clusters/Regional Defence and Security Clusters|Regional Defence and Security Clusters]] each run a calendar of regional events through their RFCA-convened steering groups. The closest event programme to a defence-tech founder is typically their home cluster (SCRDSC, SWRDSC, London RDSC, etc.).
+The [[CRM/networks/Regional Defence and Security Clusters/Regional Defence and Security Clusters|Regional Defence and Security Clusters]] each run a calendar of regional events. Start with the cluster for your area; each cluster's page links to its website.
 
 ## How to use this calendar
 

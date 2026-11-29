@@ -1,0 +1,13 @@
+{
+  "skill": "late-payment-reminder",
+  "version": "1.2.0",
+  "last_reviewed": "2026-11-29",
+  "maintainer": "MilUX",
+  "maintainer_url": "https://milux.co.uk",
+  "license": "MIT",
+  "release_notes_url": "https://github.com/MilUX-Ltd/foothold/releases",
+  "scope": {
+    "in": ["UK business-to-business late payment", "statutory interest at 8% plus the Bank of England base rate", "fixed debt recovery costs", "three escalating reminder drafts"],
+    "out": ["legal advice", "VAT on the principal", "public-sector and international debts without the user's confirmation", "sending an email without the user's explicit request"]
+  }
+}

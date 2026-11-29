@@ -4,7 +4,7 @@ category: defence-landscape
 parent: "[[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]"
 status: active
 created: 2026-05-20
-last_reviewed: 2026-10-15
+last_reviewed: 2026-11-28
 tags:
   - defence-procurement
   - resources
@@ -25,7 +25,7 @@ Useful resources, portals, networks, and guidance for defence technology start-u
 - [[Intelligence/defence-landscape/Portals/Helios SME Portal|Helios SME Portal]] — essential SME registration.
 - [[Intelligence/defence-landscape/Portals/Contracts Finder|Contracts Finder]] — central live-opportunity index.
 - [[Intelligence/defence-landscape/Portals/Defence Sourcing Portal|Defence Sourcing Portal]] — MOD-specific supplier portal.
-- [[Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline|MOD Acquisition Pipeline]] — forward-look publication.
+- [[Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline|MOD Acquisition Pipeline]] — forward-look publication, withdrawn on 14 October 2026; the MOD now publishes pipeline information as UK01 pipeline notices on [[Intelligence/defence-landscape/Portals/Find a Tender Service|Find a Tender]].
 - [[Intelligence/defence-landscape/Portals/Central Digital Platform|Central Digital Platform]] — Procurement Act 2023 platform.
 - [[Intelligence/defence-landscape/Portals/DefTechLink|DefTechLink]] — paid private aggregator across ~29 allied countries. Free trial; $35/month after.
 - [[Intelligence/defence-landscape/Portals/RAINCLOUD DEFENSE|RAINCLOUD DEFENSE]] — free invitation-only international defence-tech community and editorial platform. 6,600+ members in 100+ countries.
@@ -77,7 +77,7 @@ A paid option, worth a focused month on the free trial:
 ## Things to Monitor
 
 - UKDI [live funding opportunities](https://www.gov.uk/government/collections/live-funding-opportunities).
-- MOD Acquisition Pipeline updates.
+- MOD pipeline notices (UK01) on [[Intelligence/defence-landscape/Portals/Find a Tender Service|Find a Tender]].
 - Defence Committee reports.
 - SDR implementation announcements and the Defence Investment Plan's annual delivery update (the first is due by July 2027).
 - NATO DIANA challenge cycles.

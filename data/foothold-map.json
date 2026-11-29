@@ -6081,6 +6081,12 @@
   {
    "from": "Intelligence/defence-landscape/Portals/DefTechLink",
    "origin": "body",
+   "to": "Intelligence/defence-landscape/Portals/Find a Tender Service",
+   "type": "mentions"
+  },
+  {
+   "from": "Intelligence/defence-landscape/Portals/DefTechLink",
+   "origin": "body",
    "to": "Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline",
    "type": "mentions"
   },
@@ -6220,6 +6226,12 @@
    "from": "Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline",
    "origin": "body",
    "to": "Intelligence/defence-landscape/Portals/Defence Sourcing Portal",
+   "type": "mentions"
+  },
+  {
+   "from": "Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline",
+   "origin": "body",
+   "to": "Intelligence/defence-landscape/Portals/Find a Tender Service",
    "type": "mentions"
   },
   {
@@ -7185,7 +7197,25 @@
   {
    "from": "Intelligence/defence-landscape/Programmes/Taskforce RAID",
    "origin": "body",
+   "to": "CRM/organisations/mod/Cyber and Specialist Operations Command",
+   "type": "mentions"
+  },
+  {
+   "from": "Intelligence/defence-landscape/Programmes/Taskforce RAID",
+   "origin": "body",
    "to": "CRM/organisations/mod/Defence AI Centre (DAIC)",
+   "type": "mentions"
+  },
+  {
+   "from": "Intelligence/defence-landscape/Programmes/Taskforce RAID",
+   "origin": "body",
+   "to": "CRM/organisations/mod/Defence Science and Technology Laboratory (Dstl)",
+   "type": "mentions"
+  },
+  {
+   "from": "Intelligence/defence-landscape/Programmes/Taskforce RAID",
+   "origin": "body",
+   "to": "CRM/organisations/mod/UK Defence Innovation (UKDI)",
    "type": "mentions"
   },
   {
@@ -11144,7 +11174,7 @@
    "layer": "defence",
    "name": "MOD Acquisition Pipeline",
    "path": "Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline.md",
-   "status": "active",
+   "status": "retired",
    "website": "https://www.gov.uk/government/publications/mod-acquisition-pipeline"
   },
   {
@@ -12438,7 +12468,7 @@
    "status": "active"
   }
  ],
- "pack_version": "2.5.0",
+ "pack_version": "2.6.0",
  "routes": [
   {
    "id": "Skills/Routes/A customer asks about your data handling",

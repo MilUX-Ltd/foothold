@@ -56,7 +56,8 @@ class Test10Guard(unittest.TestCase):
     def test_the_real_records_agree_with_each_other(self):
         records = release_guard.read_records(ROOT)
         self.assertEqual(len(set(records.values())), 1, records)
-        self.assertEqual(records["CHANGELOG.md"], "2.5.0")
+        # The number itself moves with every release, so only its shape is pinned here.
+        self.assertRegex(records["CHANGELOG.md"], r"^\d+\.\d+\.\d+$")
 
 
 if __name__ == "__main__":

@@ -57,6 +57,10 @@ Red-flag language: "will manage the client's team", "will hold the role of", "en
 
 You provide your own equipment and software where practical (client-owned secure environments for classified work are a legitimate exception; note it as a security necessity, not a control concession). You can work for other clients during the engagement (no exclusivity unless commercially justified and time-boxed). You correct substandard work at your own expense.
 
+## Keep checking the facts during the engagement
+
+A determination reflects the facts the client assessed. Defence engagements can change shape for sound operational reasons: a long run inside one programme, a client-issued laptop, on-site days required for security. Each of these is a fact the status test looks at. When the working pattern changes, compare it with the facts the SDS rested on, and if they no longer match, ask the client to review the determination, and reprice or restructure the work if it has moved inside.
+
 ## CEST and professional review
 
 For higher-value or borderline engagements, run the engagement through HMRC's Check Employment Status for Tax (CEST) tool against the real working terms, not just the SOW wording. HMRC stands by a CEST result where the inputs reflect the actual relationship, though CEST returns "undetermined" in a meaningful minority of cases. Take professional review (accountant or IR35 specialist) where the engagement is high value, long, or shows mixed indicators.

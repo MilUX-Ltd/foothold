@@ -59,6 +59,13 @@ Repo-side tools:
 
 16. The Vault Viewer's content security policy carries the hash of its one script, and the
     script holds no raw control characters. A stale hash stops the viewer running at all.
+
+The template again:
+
+17. A template page may carry an absorbs field listing the Alexandria notes it absorbs, on any
+    page type (decision X1). It must be a list of one or more note ids, each three lower-case
+    letters, a hyphen and four digits, such as bid-0001. The gate does not otherwise read fields
+    it does not know.
 """
 
 import base64
@@ -72,7 +79,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from schema_check import check_schema  # noqa: E402
+from schema_check import FRONTMATTER, ITEM, KEY, _unquote, check_schema  # noqa: E402
 import build_map  # noqa: E402
 import build_release  # noqa: E402
 
@@ -452,6 +459,50 @@ def check_page_links(root, files, fail):
                      "file-name form")
 
 
+NOTE_ID = re.compile(r"^[a-z]{3}-[0-9]{4}$")
+
+
+def absorbs_field(text):
+    """The absorbs field in a page's frontmatter: (present, list of ids, or None if not a list)."""
+    match = FRONTMATTER.match(text)
+    if not match:
+        return False, None
+    lines = match.group(1).split("\n")
+    for index, line in enumerate(lines):
+        found = KEY.match(line)
+        if not found or found.group(1) != "absorbs":
+            continue
+        raw = found.group(2).strip()
+        if raw.startswith("[") and raw.endswith("]"):
+            return True, [_unquote(v) for v in raw[1:-1].split(",") if v.strip()]
+        if raw:
+            return True, None
+        items = []
+        for following in lines[index + 1:]:
+            item = ITEM.match(following)
+            if not item:
+                break
+            items.append(_unquote(item.group(1)))
+        return True, items
+    return False, None
+
+
+def check_absorbs(root, files, fail):
+    for path in files:
+        if not (path.startswith("foothold/template/") and path.endswith(".md")):
+            continue
+        present, ids = absorbs_field(read_text(path, root) or "")
+        if not present:
+            continue
+        if ids is None:
+            fail(f"{path}: absorbs must be a list of note ids, such as [bid-0001, bid-0006]")
+        elif not ids:
+            fail(f"{path}: absorbs lists no note ids; remove it or name the notes")
+        for value in ids or []:
+            if not NOTE_ID.match(value):
+                fail(f"{path}: absorbs holds {value!r}, not a note id such as bid-0001")
+
+
 def check_readme_prompt(root, version, fail):
     text = read_text("README.md", root)
     if text is None:
@@ -519,6 +570,7 @@ def main():
     check_setup_placeholders(ROOT, every, fail)
     check_page_links(ROOT, every, fail)
     check_viewer_policy()
+    check_absorbs(ROOT, every, fail)
     if failures:
         print(f"check.py: {len(failures)} problem(s)")
         for message in failures:

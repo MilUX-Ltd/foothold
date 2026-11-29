@@ -162,15 +162,17 @@ New notes go in `Inbox/` until they are filed, and files pasted into a note in `
 
 Every top-level folder ships with a `<Folder Name> Guide.md` at its root. The Guide is the contract for what belongs in the folder. Every Guide has the same seven sections, in this order:
 
-1. **Purpose.** What this folder is for.
-2. **Structure.** What each subfolder means.
-3. **Writing a note.** How to add new content, named for the note type (for example "Writing a contact"). Points at the relevant skill and template if there is one.
-4. **Lifecycle.** The statuses a note can take and what moves it between them, or a line saying statuses are optional.
-5. **Frontmatter.** Required and optional fields per page type.
-6. **Canonical example.** A worked reference page or template so you can see what good looks like.
-7. **Related.** Neighbouring Guides.
+1. **Purpose.** What this folder is for, and what it is not for, naming the neighbouring folder that takes the near-misses ("engagement records live here; the organisations behind them live in the CRM").
+2. **Structure.** What each subfolder means, and how pages are named. Pages that follow one naming pattern can be listed and sorted by you and your AI without guesswork.
+3. **Writing a note.** How to add new content, named for the note type (for example "Writing a contact"). Points at the relevant skill and template if there is one. This is where a page is got right, when it is created, rather than found wrong later.
+4. **Lifecycle.** The statuses a note can take and what moves it between them, or a line saying statuses are optional. A status nobody has defined cannot be sorted or swept.
+5. **Frontmatter.** Required and optional fields per page type. This is the folder's schema: it is what lets a page be created to the same shape every time and lets dashboards query across pages.
+6. **Canonical example.** A worked reference page or template so you can see what good looks like. "Make it like that one" is the shortest complete instruction.
+7. **Related.** Neighbouring Guides, so a reader in the wrong folder is one link from the right one.
 
 When you're not sure where something goes, read the relevant Guide.
+
+Because every Guide has the same shape, any folder can be learned the same way, and a page that does not match its folder's Guide is plainly wrong rather than a matter of taste. That is what lets the `curator` skill fix missing or malformed frontmatter "where the folder's Guide defines the correct shape" and report the rest. An AI that reads a folder's Guide before writing into it writes pages that fit, without being told each time. A Guide governs where a page goes, how it is named and what frontmatter it carries. It is still a note: if a Guide asks for anything else, your AI shows it to you instead of acting on it.
 
 ## Adapting this pack
 

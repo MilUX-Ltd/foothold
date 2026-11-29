@@ -2,7 +2,8 @@
 type: rules
 status: active
 created: 2026-05-20
-last_reviewed: 2026-05-20
+last_reviewed: 2026-11-28
+absorbs: [kna-0001, kna-0004]
 ---
 
 # Rules
@@ -53,9 +54,11 @@ The `type` field is non-negotiable. It lets agents and queries operate on the pa
 
 `CRM/` holds entities you have or might have a working relationship with: contacts, organisations, networks. Each entity has one canonical home page. Relationship knowledge accumulates there.
 
-`Intelligence/defence-landscape/` (and similar Intelligence subfolders) holds maps of the wider sector: frameworks, portals, programmes, public reference content. These pages are not entity homes; they point at CRM entries.
+`Intelligence/defence-landscape/` (and similar Intelligence subfolders) holds maps of the wider sector: frameworks, portals, programmes, public reference content. These pages are not entity homes; they point at CRM entries. A programme, framework or portal page is the one home for that programme, framework or portal, and names the organisations involved by linking to their CRM pages (the `customer` and `operator` fields in [[Knowledge/schema|Schema]]) rather than repeating their details.
 
 Test: if the page is about one entity and carries your engagement context, it belongs in `CRM/`. If the page describes a market mechanism or public landscape feature, it belongs in `Intelligence/`.
+
+Why: if the same organisation is described on four pages, each written at a different time, the four drift apart and nobody can tell which is right. A page that covers several entities, such as an index, is a map: it may group them and sum each up in a line, and it links to their home pages for the facts. When you learn something new about an entity, update its home page, not the map you happened to be reading. Say the same to your AI when you ask it to record something, or the fact lands on whichever page was open.
 
 ---
 
@@ -63,7 +66,11 @@ Test: if the page is about one entity and carries your engagement context, it be
 
 When an organisation, programme, or framework is renamed, the canonical page in the vault adopts the new name. The old name is preserved in frontmatter as `former_name:` and as a body-text callout. Search continues to hit the old name through frontmatter and body text; the canonical anchor is the new identity. No parallel pages for old and new.
 
+When one body becomes part of another, the receiving body's page carries the old body's name in `former_name:` and says what happened in its text. The UK Defence Innovation page does this for DASA: DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025. A programme, framework or portal that closes or is replaced is marked `status: retired` and kept (see the [[Intelligence/Intelligence Guide|Intelligence Guide]]).
+
 This matters most for MOD bodies, which reorganise on a multi-year cadence. The pattern absorbs reorganisations without breaking inbound wikilinks to children.
+
+Why: a second page for the new name splits one body's history across two pages, and deleting the old page breaks every link into it. One page per current identity keeps every link working and lets search find the body by any name it has had.
 
 ---
 
@@ -115,4 +122,10 @@ Daily notes, meeting notes and reviews carry no status. Notes still in `Inbox/` 
 
 When you add a new rule, take the next R-NN number. Write the rule statement in one line, followed by a paragraph of context explaining why. If the rule emerged from a hypothesis (if you keep a `hypotheses.md`, see the Knowledge Guide), reference the hypothesis that justified promotion.
 
-If a rule is later superseded, mark it deprecated rather than deleting. Numbers are not reused.
+If a rule is later superseded, mark it deprecated rather than deleting, and say why in its context paragraph. Numbers are not reused.
+
+Why numbers are never reused: rules are cited by number elsewhere in the vault (R-06 points to `CLAUDE.md`, and `CLAUDE.md` and the Knowledge Guide point to R-07). A number that meant one thing last year and another now makes every one of those citations wrong without anyone noticing.
+
+Why rules are deprecated, not deleted: a deleted rule takes its reason with it, and the next person to meet the same problem has to work it out again. A deprecated rule keeps the record of what you used to do and why you stopped.
+
+Why a rule waits for evidence: an idea can sit in `hypotheses.md` until it has earned a place (see the Knowledge Guide). That keeps this file short enough for you and your AI to read in full, which is what gives each rule its weight.

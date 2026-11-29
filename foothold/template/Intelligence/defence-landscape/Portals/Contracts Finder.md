@@ -11,7 +11,7 @@ sub_central_threshold: c.£25,000 (wider public sector and NHS)
 website: https://www.gov.uk/contracts-finder
 search_service: https://www.contractsfinder.service.gov.uk/Search
 sister_service: Find a Tender Service (higher-value notices)
-last_updated: 2026-05-20
+last_updated: 2026-11-28
 tags:
   - portal
   - contracts-finder
@@ -54,7 +54,7 @@ For MOD-specific procurement, the [[Intelligence/defence-landscape/Portals/Defen
 - [[Intelligence/defence-landscape/Frameworks/Frameworks Index|Frameworks Index]]: master index.
 - [[Intelligence/defence-landscape/Portals/Defence Sourcing Portal|Defence Sourcing Portal]]: MOD-specific equivalent.
 - [[Intelligence/defence-landscape/Portals/Central Digital Platform|Central Digital Platform]]: sibling central platform (Procurement Act 2023).
-- [[Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline|MOD Acquisition Pipeline]]: forward-look complement to live Contracts Finder notices.
+- [[Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline|MOD Acquisition Pipeline]]: forward-look publication, withdrawn on 14 October 2026; MOD pipeline notices (UK01) are now on Find a Tender.
 
 ### External
 

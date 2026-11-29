@@ -1,7 +1,7 @@
 ---
 type: portal
 name: MOD Acquisition Pipeline
-status: active
+status: retired
 operator: "[[CRM/organisations/mod/UK Ministry of Defence|UK Ministry of Defence]]"
 audience: "Defence supplier community, primes, investors"
 publication_cadence: refreshed and published every 6 months
@@ -9,7 +9,7 @@ forward_look_horizon: 12 to 18 months
 inclusion_threshold: procurement activity valued at £2 million or above
 exclusions: Foreign Military Sales (FMS); Government-to-Government (G2G) procurements
 website: https://www.gov.uk/government/publications/mod-acquisition-pipeline
-last_updated: 2026-05-20
+last_updated: 2026-11-28
 tags:
   - portal
   - mod-acquisition-pipeline
@@ -20,6 +20,9 @@ tags:
 ---
 
 # MOD Acquisition Pipeline
+
+> [!warning] Withdrawn on 14 October 2026
+> GOV.UK withdrew the MOD Acquisition Pipeline publication on 14 October 2026 because it was no longer current; its last update there was on 30 October 2024. In line with Cabinet Office policy, the MOD now publishes its pipeline information as UK01 pipeline notices on the [[Intelligence/defence-landscape/Portals/Find a Tender Service|Find a Tender Service]]: under Opportunities, search by contracting authority name for the Ministry of Defence or its associated organisations. Source: [GOV.UK: MOD Acquisition Pipeline](https://www.gov.uk/government/publications/mod-acquisition-pipeline). The rest of this page describes the publication as it was, and is kept for the record.
 
 ## Summary
 

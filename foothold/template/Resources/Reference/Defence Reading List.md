@@ -1,7 +1,8 @@
 ---
 type: reference
 status: active
-last_reviewed: 2026-10-15
+last_reviewed: 2026-11-28
+absorbs: [bid-0028, bid-0029]
 tags: [reference, reading-list, defence, strategy, doctrine, sme]
 ---
 
@@ -34,7 +35,7 @@ The publications that orient a new defence-sector founder fastest. Curated for f
 | Publication | Why it matters |
 |---|---|
 | [Procurement Act 2023 short guide for suppliers](https://www.gov.uk/government/publications/procurement-act-2023-short-guides/the-procurement-act-2023-a-short-guide-for-suppliers-html) | The new procurement regime in one page. |
-| [MOD Acquisition Pipeline](https://www.gov.uk/government/publications/mod-acquisition-pipeline) | Forward-look published every six months; the most useful single SME planning tool. |
+| [Find a Tender: MOD pipeline notices (UK01)](https://www.find-tender.service.gov.uk/Search) | The MOD's forward look of what is coming to market. Since 14 October 2026 the MOD publishes its pipeline as UK01 pipeline notices on Find a Tender; search for the Ministry of Defence as contracting authority. The old [MOD Acquisition Pipeline](https://www.gov.uk/government/publications/mod-acquisition-pipeline) publication is withdrawn and kept for history (last edition October 2024). |
 | [Find opportunities to become a supplier with the Ministry of Defence (Feb 2026 PDF)](https://assets.publishing.service.gov.uk/media/6989de4485bc7d6ba0fbc7e1/Information_for_suppliers_interested_in_working_with_Defence_5.2.26.pdf) | MOD's own current-state supplier engagement primer. The 2026 refresh of the SME-onboarding routes. |
 | [MOD Digital Commercial Strategic Roadmap (Sep 2025 PDF)](https://assets.publishing.service.gov.uk/media/68ca868e5e09a4a59af0bfc3/Digital_Commercial_Strategic_Roadmap.pdf) | NA-D&D's published roadmap for how digital and data work will be commercially routed. SME-facing planning surface. |
 | [Defence Digital (Commercial) The Shop Window for Innovation (PDF)](https://assets.publishing.service.gov.uk/media/6602d514a6c0f7699def9164/Defence_Digital_Commercial.pdf) | NA-D&D's commercial frontdoor brochure for innovation suppliers. |
@@ -42,7 +43,7 @@ The publications that orient a new defence-sector founder fastest. Curated for f
 | [Information and guidance for suppliers (gov.uk collection)](https://www.gov.uk/government/collections/information-and-guidance-for-suppliers) | The official supplier-guidance collection. The catch-all index for "how do I sell?" |
 | [SMEs: A guide to working with government (PDF)](https://assets.publishing.service.gov.uk/media/619fabe8e90e070448c51fb6/SME-Selling-to-Government-Guide.pdf) | Cabinet Office SME selling guide. Cross-government but the same buying authority concepts apply to Defence. |
 | [How to supply through the Government Commercial Agency](https://www.gca.gov.uk/how-to-supply) | Onboarding for suppliers from the Government Commercial Agency (formerly Crown Commercial Service); useful for understanding the wider HMG framework estate that Defence buys from. |
-| [What is a framework: procurement essentials (GCA)](https://www.gca.gov.uk/news/what-is-a-framework-procurement-essentials) | The plain-English explanation of framework agreements. |
+| [What is a framework: procurement essentials (GCA)](https://www.gca.gov.uk/news/what-is-a-framework-procurement-essentials) | A short explanation of framework agreements. |
 | [DSP Supplier Registration Guide (PDF)](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/956927/Defence_Sourcing_Portal_-_Supplier_Registration_Guide.pdf) | How to register on the MOD's e-sourcing portal. |
 | [MOD SME Action Plan (21 July 2026)](https://www.gov.uk/government/publications/mod-small-and-medium-sized-enterprise-sme-action-plan) | The current plan, led by the Defence Office for Small Business Growth: how the MOD will reduce barriers for SMEs. Replaces the 2019 plan. |
 | [MOD SME Action Plan 2019-2022 (PDF)](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/793101/20190405_SME_Action_Plan_2019.pdf) | Superseded by the 2026 plan; useful only for history. |
@@ -56,7 +57,7 @@ The publications that orient a new defence-sector founder fastest. Curated for f
 
 | Publication | Why it matters |
 |---|---|
-| [How to work with UK Defence Innovation (UKDI)](https://www.gov.uk/guidance/how-to-work-with-uk-defence-innovation-ukdi) | Current guidance (22 July 2026, updated 6 October 2026): routes, Innovation Partners, the submission service. UKDI is the former DASA. |
+| [How to work with UK Defence Innovation (UKDI)](https://www.gov.uk/guidance/how-to-work-with-uk-defence-innovation-ukdi) | Current guidance (22 July 2026, updated 15 October 2026): routes, Innovation Partners, the submission service. DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025. |
 | [UKDI live funding opportunities](https://www.gov.uk/government/collections/live-funding-opportunities) | What is open now. Check here rather than old competition lists. |
 | [A new era for Defence Innovation: DASA, DIU and DE&S FCI unite under UK Defence Innovation (UKDI)](https://www.gov.uk/guidance/a-new-era-for-defence-innovation-dasa-diu-and-des-fci-unite-under-uk-defence-innovation-ukdi) | The 1 July 2025 UKDI launch guidance; history of the merger. |
 | [Defence AI Playbook (PDF, January 2024)](https://assets.publishing.service.gov.uk/media/65bb75fa21f73f0014e0ba51/Defence_AI_Playbook.pdf) | DAIC's published guidance on how Defence approaches AI. |
@@ -142,15 +143,35 @@ Dstl's "biscuit books" are accessible, defence-relevant primers — useful for a
 | [Public Accounts Committee Defence reports](https://committees.parliament.uk/committee/127/public-accounts-committee/publications/) | NAO-derived scrutiny of MOD spending. |
 | [MOD oversight of Reserve Forces' and Cadets' Associations](https://committees.parliament.uk/work/9106/mods-oversight-of-reserve-forces-and-cadets-associations/publications/) | Recent PAC inquiry; framing for cluster-level engagement. |
 
+## Staying current: free official alerts
+
+Defence moves on announcements. These free alerts tell you when the official sources change. Each is set up from its own page.
+
+| Alert | What it sends | How to subscribe |
+|---|---|---|
+| [GOV.UK: Ministry of Defence](https://www.gov.uk/government/organisations/ministry-of-defence) | Email updates about the MOD's GOV.UK organisation page | Under "Subscriptions" on the MOD's organisation page, select **Get emails** and follow the steps. Each email has links to change how often you get them or to unsubscribe ([GOV.UK: update email notifications](https://www.gov.uk/help/update-email-notifications)). |
+| [UKDI live funding opportunities](https://www.gov.uk/government/collections/live-funding-opportunities) | Changes to UK Defence Innovation's list of open competitions | Select **Get emails about this page** on the collection page. |
+| [UKDI mailing list](https://cloud.dasa.mod.gov.uk/1383) | UK Defence Innovation's updates on new competitions, events and news | Linked as "Sign up to the UKDI Mailing List" from [How to work with UKDI](https://www.gov.uk/guidance/how-to-work-with-uk-defence-innovation-ukdi). DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025 ([GOV.UK](https://www.gov.uk/guidance/a-new-era-for-defence-innovation-dasa-diu-and-des-fci-unite-under-uk-defence-innovation-ukdi)); the sign-up address still carries the DASA name. |
+| [Find a Tender](https://www.find-tender.service.gov.uk/) | New notices that match a search you save, including the MOD's UK01 pipeline notices | Sign in with a GOV.UK One Login (create one if you need to), run a search (for example, the Ministry of Defence as contracting authority), save the search criteria and sign up for notifications by email. |
+| [Industry Security Notices](https://www.gov.uk/government/publications/industry-security-notices-isns) | New and changed MOD security instructions to industry | Select **Get emails about this page** on the ISN page. Worth it once you hold or seek clearance or handle MOD material. |
+
+**Read them weekly, not on arrival.** Let the emails gather and sweep them once a week with one question in hand: what do this week's announcements have in common? Read that way, the alerts show you where demand is moving rather than interrupting you.
+
+**Route names the same day.** When an announcement names a company or buyer you might meet, add it to your records in `CRM/organisations/` straight away.
+
+**Prune once a year.** An alert that has not changed a decision in a year is noise. Unsubscribe.
+
 ## How to use this list
 
-This is a reference index, not a curriculum. The faster route in:
+This is a reference index, not a curriculum. Reading the right dozen beats reading a hundred. The faster route in:
 
-1. **One strategic anchor**: read the SDR 2025, the Defence Industrial Strategy 2025 and the Defence Investment Plan (2026).
-2. **One acquisition primer**: skim the Procurement Act 2023 short guide and the MOD Acquisition Pipeline.
-3. **One innovation anchor**: read How to work with UKDI.
+1. **Start with three**: [How Defence Works](https://assets.publishing.service.gov.uk/media/5f6a2232e90e073fd9f7f466/20200922-How_Defence_Works_V6.0_Sep_2020.pdf) (the MOD's own primer on how the Department is structured and how decisions flow, version 6.0, September 2020; it predates the NAD Group, UKDI and CSOC, so read it alongside [[Intelligence/defence-landscape/MOD Structure|MOD Structure]]), the SDR 2025, and the Procurement Act 2023 short guide for suppliers.
+2. **Then the money and the direction**: the Defence Industrial Strategy 2025 and the Defence Investment Plan (2026), read as a demand signal in [[Intelligence/defence-landscape/Defence Investment Plan 2026|Defence Investment Plan 2026]].
+3. **One innovation anchor**: read How to work with UKDI, and the Defence AI Playbook before any AI pitch.
 4. **One doctrinal touch**: skim Global Strategic Trends.
 5. **One industry analyst**: subscribe to RUSI commentary and ADS / techUK bulletins.
+
+Read the strategy documents once, properly, when you start. After that, watch the MOD's pipeline notices on Find a Tender and let newer documents come to you. Strategies orient; notices sell.
 
 Build from there as topics surface in your engagement.
 

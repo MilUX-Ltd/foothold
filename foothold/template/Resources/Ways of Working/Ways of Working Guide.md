@@ -13,7 +13,7 @@ Distinct from `Resources/Methods/`, which holds methodology theory in general. M
 
 ## Structure
 
-A flat folder. One file per practice (`Meeting Agreements.md`, `Task Writing Guidelines.md`, `Retrospective Format.md`). The pack also ships two pages about handling the vault itself: `Sync and Backup.md` and `Where Your Data Lives.md`.
+A flat folder. One file per practice (`Meeting Agreements.md`, `Task Writing Guidelines.md`, `Retrospective Format.md`). The pack also ships three pages about handling the vault itself: `Sync and Backup.md`, `Where Your Data Lives.md` and `From One Person to a Team.md`.
 
 ## Writing a ways-of-working page
 

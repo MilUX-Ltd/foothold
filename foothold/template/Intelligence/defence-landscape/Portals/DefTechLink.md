@@ -9,7 +9,7 @@ eligibility: open registration
 website: https://deftechlink.com
 linkedin: https://www.linkedin.com/company/deftechlink/
 notifications_from: notifications@deftechlink.com
-last_updated: 2026-05-23
+last_updated: 2026-11-28
 tags:
   - portal
   - private-aggregator
@@ -24,7 +24,7 @@ tags:
 
 ## Summary
 
-DefTechLink is a paid private platform that aggregates defence and dual-use opportunities across roughly 29 allied countries into a single filterable feed. Unlike the UK government portals on this index (Helios, Contracts Finder, Defence Sourcing Portal, MOD Acquisition Pipeline, Central Digital Platform), DefTechLink is a commercial subscription service and goes multi-national rather than UK-only. It also pairs the opportunity feed with explainer content on procurement routes, contract types, and RDT&E funding for new entrants.
+DefTechLink is a paid private platform that aggregates defence and dual-use opportunities across roughly 29 allied countries into a single filterable feed. Unlike the UK government portals on this index (Helios, Contracts Finder, Defence Sourcing Portal, Find a Tender, Central Digital Platform), DefTechLink is a commercial subscription service and goes multi-national rather than UK-only. It also pairs the opportunity feed with explainer content on procurement routes, contract types, and RDT&E funding for new entrants.
 
 External: [deftechlink.com](https://deftechlink.com) (gated; public surface is a Subscription Required / Choose a Plan page). Public company description on the [DefTechLink LinkedIn page](https://www.linkedin.com/company/deftechlink/).
 
@@ -92,5 +92,5 @@ No private engagement history or subscriber-only observations are included on th
 
 - [[Intelligence/defence-landscape/Portals/Portals Index|Portals Index]]: master list of UK procurement portals.
 - [[Intelligence/defence-landscape/Portals/Contracts Finder|Contracts Finder]]: free UK government live-opportunity index, the natural UK counterpart.
-- [[Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline|MOD Acquisition Pipeline]]: free UK forward-look publication.
+- [[Intelligence/defence-landscape/Portals/MOD Acquisition Pipeline|MOD Acquisition Pipeline]]: free UK forward-look publication, withdrawn on 14 October 2026; MOD pipeline notices (UK01) are now on [[Intelligence/defence-landscape/Portals/Find a Tender Service|Find a Tender]].
 - [[Intelligence/defence-landscape/Frameworks/Frameworks Index|Frameworks Index]]: commercial routes that opportunities on DefTechLink may flow through.

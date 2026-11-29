@@ -1,6 +1,7 @@
 ---
 type: guide
 folder: Intelligence
+absorbs: [kna-0007]
 ---
 
 # Intelligence Guide
@@ -65,6 +66,8 @@ MOD bodies and other public organisations live as organisation pages under `CRM/
 ## Lifecycle
 
 Landscape entities carry `status: active` or `retired`; mark a page `retired` when the body, programme or framework it describes has been closed or replaced, and keep the page. Set `last_reviewed:` whenever you check that a page still matches the public source. Market and literature pages carry no status.
+
+`last_reviewed` is the date someone last checked the page against what it describes and found it still true. Editing is not reviewing: fixing a link, reformatting a table or moving the page leaves it alone. Do not rely on the file's modified date instead. That date records the last edit, not the last check, and tools can change it for many files at once; Git, for one, sets the current time on every file it modifies ([Git FAQ](https://archive.kernel.org/oldwiki/git.wiki.kernel.org/index.php/Git_FAQ.html)). A page that says when it was last checked lets you, and your AI, say how current an answer is; without the date, an old page reads as confidently as a new one.
 
 ## Frontmatter
 

@@ -3,18 +3,19 @@ type: guide
 category: defence-landscape
 status: active
 created: 2026-07-02
-last_reviewed: 2026-10-15
+last_reviewed: 2026-11-28
 parent: "[[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]"
 source: gov.uk published scheme guidance
 source-url: https://www.gov.uk/government/collections/live-funding-opportunities
 tags: [defence-landscape, uk-defence, funding, playbook, ukdi]
+absorbs: [bid-0003]
 ---
 
 # Funding Routes
 
 The [[Intelligence/defence-landscape/Founders Procurement Playbook|Procurement Playbook]] answers "how do I sell". This page answers "how do I stay alive long enough to sell". Award sizes, timelines and terms move; check the scheme's own gov.uk page before planning around a number here. For MOD innovation money, the single place to check is UK Defence Innovation's [live funding page](https://www.gov.uk/government/collections/live-funding-opportunities); this page deliberately does not list closing dates that will go stale.
 
-**What changed in 2026.** DASA is now part of **UK Defence Innovation (UKDI)**. The Defence Open Call has not reopened (a new "Innovating for Defence" route is being developed, no date), Defence Innovation Loans are **paused**, and the **Security Open Call** is open. See [[Intelligence/defence-landscape/UKDI - How to Engage|UKDI: How to Engage]].
+**What changed in 2026.** DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025, and its routes now run under **UK Defence Innovation (UKDI)**. The Defence Open Call has not reopened (a new "Innovating for Defence" route is being developed, no date), and Defence Innovation Loans are **paused** while UKDI works on a new service. The **Security Open Call** is closed to new entries: its 2026 Cycle 2 Stage 2 (1 December 2026 to 28 January 2027) is by invitation only, and Stage 1 of Cycle 2027-1 is due to open on 4 January 2027 and close on 28 January 2027, but will not run if stakeholder funding is not available. All of this is as shown on UKDI's live funding page on 23 November 2026; check it before you plan. See [[Intelligence/defence-landscape/UKDI - How to Engage|UKDI: How to Engage]].
 
 ## The routes compared
 
@@ -24,7 +25,7 @@ The [[Intelligence/defence-landscape/Founders Procurement Playbook|Procurement P
 | Defence Innovation Loans (**paused**) | £100k to £1m when running | Months | None (repayable, below-market rate) | Bridging commercialisation between grant phases; paused while UKDI builds a new service |
 | Commercial X and Defence Unicorns | Contracts up to £50m and under two years; first Unicorns round up to £4m each | Varies | None | Revenue, not a grant: accelerated contracts, with Defence Unicorns aimed at firms new to the MOD |
 | Innovate UK / SBRI contracts | £50k to £2m | 3 to 9 months | None | Dual-use R&D contracts; keeps you civil-market credible |
-| DTEP (launch to be confirmed) | Match-funded grants | Months | None | Collaborative projects with a higher-tier supplier; buys a prime relationship too |
+| DTEP (launch to be confirmed) | Up to 50% of project costs; grant up to £500k | Months | None | Collaborative projects with a higher-tier supplier, which buys a prime relationship too. DTEP's own guidance says it is closed to new applications; UKDI lists it in its pipeline |
 | NATO DIANA | €100k, then up to €300k more for top performers | Annual cycle | None | A six-month NATO accelerator for dual-use technology (typically TRL 4 to 7) |
 | UK Sovereign AI Fund | £1m to £10m equity | Rolling | Equity | AI start-ups in its priority sectors; comes with compute and visa help |
 | NSSIF | Investment rounds | 6 to 12 months | Equity | Patient state-aligned capital for national-security-relevant tech |
@@ -47,8 +48,8 @@ Public money for defence and dual-use firms widened in 2026. Most of it is not a
 
 Three questions cut the table down fast.
 
-1. **How many months of runway remain?** Under six: competitions and grants will not save you; the fastest cash is revenue (subcontract, services). Defence Innovation Loans are paused, so do not count on one. Six to eighteen: competitions, SBRI and DTEP are live options. Eighteen plus: you can afford the VC dance or an NSSIF conversation.
-2. **What does equity cost you later?** Non-dilutive first is the usual discipline: a UKDI competition phase, and an Innovation Loan when loans restart, can carry a company to TRL 6 without giving anything up. But non-dilutive money buys phases, not scale; if the plan needs a team of twenty, someone has to buy shares eventually.
+1. **How many months of runway remain?** Under six: competitions and grants will not save you; the fastest cash is revenue (subcontract, services). Defence Innovation Loans are paused, so do not count on one. Six to eighteen: competitions and SBRI are live options, and DTEP once UKDI relaunches it. Eighteen plus: you can afford the VC dance or an NSSIF conversation.
+2. **What does equity cost you later?** Non-dilutive first is the usual discipline: a UKDI competition phase, and an Innovation Loan when loans restart, can carry a company to TRL 6 without giving anything up. But non-dilutive money buys phases, not scale; if the plan needs a team of twenty, someone has to buy shares eventually. When they do, check the National Security and Investment Act before you sign. Subject to certain criteria, acquisitions of certain companies active in 17 sensitive areas of the economy must be notified to the government and approved before they complete, and completing one without approval is a criminal offence. Defence is the area most often named: it was cited in 58% of the notifications the government decided on in 2025-26, and in 47% of the 60 acquisitions it called in. Once a notification is accepted, the government has up to 30 working days to clear it or call it in. Build that time into the round, and have your lawyers test the stake against the Act's triggers; the government's [NSI Act annual report 2025-26](https://www.gov.uk/government/publications/national-security-and-investment-act-2021-annual-report-2025-26/national-security-and-investment-act-2021-annual-report-2025-26-html) shows how the regime works in practice.
 3. **Does the funder's clock match yours?** Grant assessment, contracting and payment cycles routinely add months. Whatever the scheme page says, plan cash assuming award-to-invoice-paid takes a quarter longer than advertised.
 
 ## Mixing routes

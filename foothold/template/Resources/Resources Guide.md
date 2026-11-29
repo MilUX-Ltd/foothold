@@ -1,6 +1,7 @@
 ---
 type: guide
 folder: Resources
+absorbs: [kna-0002]
 ---
 
 # Resources Guide
@@ -11,11 +12,18 @@ folder: Resources
 
 Three folders share adjacent territory; the distinction matters:
 
-- **Resources** (here): methodology and reference. The theory and templates you draw on.
-- **Knowledge** (`Knowledge/`): your operating policy. Rules, tagging policy, domain notes that agents read at runtime.
-- **Intelligence** (`Intelligence/`): external scanning. The market, the defence landscape, competitors, literature.
+- **Resources** (here): methodology and reference. The theory and templates you draw on. Ask: do I read this to decide how to do something?
+- **Knowledge** (`Knowledge/`): your operating policy. Rules, tagging policy, domain notes that agents read at runtime. Ask: should behaviour change every time this page changes?
+- **Intelligence** (`Intelligence/`): external scanning. The market, the defence landscape, competitors, literature. Ask: is this about them, not us?
 
 If it's a method or framework you apply to your work, it's in Resources. If it's a rule about how the vault or agents work, it's in Knowledge. If it's information about the outside world, it's in Intelligence.
+
+The three are kept apart because they go wrong in different ways. A rule in `Knowledge/` is followed every time, by you and by your AI, so a stale rule misleads every piece of work until someone fixes it; that is why rules are few and numbered. A page here informs rather than governs, so this folder can grow without that risk. Pages in `Intelligence/` go out of date without anyone touching them, because the outside world changes; that is why they carry `last_reviewed:` (see the [[Intelligence/Intelligence Guide|Intelligence Guide]]).
+
+Two cases fit two folders at once, and each splits:
+
+- **A method you have made compulsory.** "Always run `eligibility-check` before drafting a bid" is a rule: one numbered line in `Knowledge/rules.md`. The method it calls on stays where it lives (here, or in `Skills/`), and the rule links to it.
+- **An outside requirement you must meet.** A regulation, a MOD policy or a customer's standard is described where the pack keeps public reference (MOD policy and standards are listed in [[Resources/Reference/MOD Policy Library|MOD Policy Library]]). The duty it puts on your business is a numbered rule in `Knowledge/rules.md` that links to it. The two change at different times: the publisher revises the requirement, you revise how you meet it.
 
 ## Structure
 

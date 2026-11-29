@@ -3,7 +3,8 @@ type: network
 flavour: formal
 status: active
 created: 2026-05-20
-last_reviewed: 2026-05-22
+last_reviewed: 2026-11-28
+absorbs: [bid-0025]
 tags: [defence, cluster, RDSC, network]
 ---
 
@@ -11,11 +12,11 @@ tags: [defence, cluster, RDSC, network]
 
 The Regional Defence and Security Clusters (RDSCs) are industry-led networks across the UK that bring together defence and security companies, SMEs, academia, research institutions, and government to enable innovation, collaboration, and economic growth in the defence and security sectors.
 
-Each cluster is supported by the Ministry of Defence through UK Defence Innovation (UKDI, which absorbed DASA in 2026), and applies a "Team UK" approach to enable joined-up working between industry, academia, and government.
+Each cluster is supported by the Ministry of Defence through UK Defence Innovation (UKDI; DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025), and applies a "Team UK" approach to enable joined-up working between industry, academia, and government. UKDI's guidance lists 13 clusters (gov.uk [How to work with UKDI](https://www.gov.uk/guidance/how-to-work-with-uk-defence-innovation-ukdi), updated 15 October 2026).
 
 For a defence-sector founder, the cluster in your region is often the most useful single entry point. Membership is typically open and free, events are regular, and the people in the room are the ones building, buying, and shaping the sector locally.
 
-## UK Clusters — Live
+## UK clusters: live
 
 | Cluster | Region | Abbreviation | Launched |
 |---------|--------|--------------|----------|
@@ -31,22 +32,22 @@ For a defence-sector founder, the cluster in your region is often the most usefu
 | [[CRM/networks/Regional Defence and Security Clusters/clusters/Western Regional Defence and Security Cluster\|Western]] | Bristol, Gloucestershire, Bath & NE Somerset, Wiltshire, Swindon | WRDSC | 10 Sep 2025 |
 | [[CRM/networks/Regional Defence and Security Clusters/clusters/Wales Defence and Security Cluster\|Wales]] | Wales | Wales DSC | 9 Mar 2026 |
 | [[CRM/networks/Regional Defence and Security Clusters/clusters/West Midlands Regional Defence and Security Cluster\|West Midlands]] | West Midlands | WM RDSC | 14 May 2026 |
-
-## UK Clusters — Pre-Launch
-
-| Cluster | Region | Abbreviation | Launch Date |
-|---------|--------|--------------|-------------|
 | [[CRM/networks/Regional Defence and Security Clusters/clusters/Yorkshire Regional Defence and Security Cluster\|Yorkshire]] | Yorkshire | YRDSC | 10 Jun 2026 |
+
+## UK clusters: pre-launch
+
+| Cluster | Region | Abbreviation | Launch date |
+|---------|--------|--------------|-------------|
 | [[CRM/networks/Regional Defence and Security Clusters/clusters/Northern Ireland Defence and Security Cluster\|Northern Ireland]] | Northern Ireland | NIDSC | Jan 2027 |
 
-## UK Clusters — Under Consideration
+## UK clusters: under consideration
 
 | Cluster | Region | Abbreviation |
 |---------|--------|--------------|
 | [[CRM/networks/Regional Defence and Security Clusters/clusters/South East Regional Defence and Security Cluster\|South East]] | South East England (Kent / East Sussex) | SE RDSC |
 | [[CRM/networks/Regional Defence and Security Clusters/clusters/Scotland Defence and Security Cluster\|Scotland]] | Scotland | Scotland DSC |
 
-## UK Clusters — Ceased
+## UK clusters: ceased
 
 | Cluster | Region | Abbreviation | Notes |
 |---------|--------|--------------|-------|
@@ -63,7 +64,7 @@ All RDSCs share a common model:
 
 ## How to engage
 
-For each cluster, the public website is the canonical starting point. Membership is typically a sign-up form; some clusters have steering or working groups that may invite participation later.
+For each cluster, the public website is the canonical starting point. Membership is typically a sign-up form; some clusters have steering or working groups that may invite participation later. For a current list of every cluster with its status, website and upcoming public events, see Tally, MilUX's public directory of UK defence companies: [tally.milux.co.uk/events](https://tally.milux.co.uk/events/).
 
 Each cluster page in `clusters/` is the canonical entity home: public details, mission, contacts. When you join a cluster, add your engagement context to that page (events attended, conversations, follow-ups) so the relationship knowledge accumulates in one place.
 
