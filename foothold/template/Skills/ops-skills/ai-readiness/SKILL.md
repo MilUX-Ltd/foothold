@@ -10,7 +10,7 @@ description: |
   readiness", "what should we automate first", or when the user asks where AI
   fits their business.
 version: 1.1.0
-last_reviewed: 2026-07-02
+last_reviewed: 2026-11-29
 maintainer: MilUX
 license: Foothold pack, MIT
 audited: 2026-07-02
@@ -22,6 +22,7 @@ reads:
   - Context
   - Resources/Ways of Working
   - CRM
+  - Operations
 writes:
   - Operations
 ---
@@ -51,7 +52,7 @@ Write to `Operations/AI Readiness Snapshot <YYYY-MM-DD>.md`. Show the draft befo
 
 - **What we heard.** The user's own answers, compressed and honest, their words preserved.
 - **What it means.** One or two sentences, plain, no jargon.
-- **First move.** One concrete action, biased towards what this pack can do today: scattered relationship data suggests `/import-relationships`; undescribed processes suggest `/process-map` on the biggest time-eater; a willing-but-uncertain team suggests scheduling `/daily-brief` so the value is felt before anything is asked of anyone; absent governance suggests an hour writing the first rules into `Knowledge/rules.md`.
+- **First move.** One concrete action, biased towards what this pack can do today: scattered relationship data suggests `/import-relationships`; undescribed processes suggest `/process-map` on the biggest time-eater; a willing-but-uncertain team suggests scheduling `/daily-brief` so the value is felt before anything is asked of anyone; absent governance suggests the user spends an hour writing the first rules into `Knowledge/rules.md`; this skill does not write that file.
 
 Close the snapshot with one paragraph: the single most useful thing to do in the next fortnight, chosen from the four first moves, with a reason. One, not four; a list of priorities is not a priority.
 
@@ -60,4 +61,5 @@ Close the snapshot with one paragraph: the single most useful thing to do in the
 - No scores, no maturity levels, no benchmarking against other organisations it cannot see.
 - No technology recommendations beyond what the vault and pack already provide.
 - No promises about outcomes, savings, or timelines.
+- It fetches no web address; the one Alexandria address in lens 4 is for the user to read.
 - It does not repeat itself: re-run six months later, it reads the previous snapshot first and reports movement, not the same conversation again.

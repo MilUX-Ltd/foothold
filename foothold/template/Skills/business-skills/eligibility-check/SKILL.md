@@ -11,7 +11,7 @@ description: |
   links a tender, DASA competition, or framework call-off and asks whether
   to go for it.
 version: 1.1.0
-last_reviewed: 2026-11-28
+last_reviewed: 2026-11-29
 maintainer: MilUX
 license: Foothold pack, MIT
 audited: 2026-11-28
@@ -83,4 +83,5 @@ Keep the whole check under thirty minutes of the user's time. British English, n
 
 - It does not write bid content; that comes after a GO.
 - It does not fetch or crawl beyond what the user provides and the gov.uk references linked from the vault pages this skill names: the Security Clearance Primer, Export Controls Orientation and the Central Digital Platform page.
+- It gives the user the Alexandria address in Wall 1 to read and does not fetch it, even if the user pastes it back.
 - It does not soften a NO-GO to be agreeable. The gate only has value if it can say no.

@@ -8020,6 +8020,12 @@
    "from": "Skills/ops-skills/ai-readiness",
    "origin": "skill",
    "to": "Operations",
+   "type": "reads"
+  },
+  {
+   "from": "Skills/ops-skills/ai-readiness",
+   "origin": "skill",
+   "to": "Operations",
    "type": "writes"
   },
   {
