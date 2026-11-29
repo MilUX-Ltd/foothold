@@ -17,6 +17,8 @@ This page is a guide to published rules as at 28 November 2026. It is not legal 
 
 The companion to the [[Intelligence/defence-landscape/Security Readiness Ladder|Security Readiness Ladder]]: the business side of becoming ready for MOD work, in stages. Each stage exists to pass the next gate a customer will put in front of you. Buying maturity early is waste.
 
+The stages are MilUX's own suggested order, not an official timetable; the rules in each stage are the published ones cited.
+
 ## Before founding: learn the machinery
 
 - Study how MOD buys: competitions, frameworks, direct awards, and the standard conditions (DEFCONs) that recur in contracts. Start with the [[Intelligence/defence-landscape/Founders Procurement Playbook|Founder's Procurement Playbook]].

@@ -17,7 +17,7 @@ This page is a guide to published rules as at 28 November 2026. It is not legal 
 
 A small firm does not become ready for MOD work in one push. Security readiness stacks in stages, and knowing what belongs to which year stops you buying year-four controls in year one, or finding year-one gaps at bid time. This page covers cyber, certification, people and premises. The business side (paperwork, governance, money, bidding) is in [[Intelligence/defence-landscape/Business Readiness Ladder|Business Readiness Ladder]].
 
-The stages are a suggested order, not an MOD timetable: if you already supply MOD, the 31 December 2026 request for DCC Level 0 applies now, whatever your firm's age.
+The stages are MilUX's own suggested order, not an MOD timetable; the rules in each stage are the published ones cited. If you already supply MOD, the 31 December 2026 request for DCC Level 0 applies now, whatever your firm's age.
 
 ## Where MOD's security requirements for suppliers come from
 
