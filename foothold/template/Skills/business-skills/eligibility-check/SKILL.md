@@ -14,9 +14,9 @@ version: 1.1.0
 last_reviewed: 2026-11-29
 maintainer: MilUX
 license: Foothold pack, MIT
-audited: 2026-11-28
+audited: 2026-11-29
 audit_verdict: pass
-audited_with: skill-safety-audit (independent)
+audited_with: skill-safety-audit (independent), twelfth audit re-check of 1.1.0 at f703d85
 origin: built
 reads:
   - Context
