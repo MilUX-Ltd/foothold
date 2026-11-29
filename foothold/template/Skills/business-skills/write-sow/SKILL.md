@@ -5,7 +5,7 @@ description: |
 version: 1.0.2
 audited: 2026-11-28
 audit_verdict: pass
-audited_with: skill-safety-audit (independent)
+audited_with: skill-safety-audit (independent), tenth audit of 1.0.2 at e44f6b5
 origin: built
 maintainer: MilUX
 maintainer_url: https://milux.co.uk
