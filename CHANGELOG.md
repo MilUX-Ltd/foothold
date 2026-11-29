@@ -1,5 +1,25 @@
 # Foothold changelog
 
+## 2.7.0, 2026-11-29
+
+Four pages and two skills now point to notes in Alexandria, MilUX's free library on doing defence work, at alexandria.milux.co.uk. Run `/foothold-update` to bring this release in. The two changed pages under `Intelligence/` are listed and need one yes. The two skills, `How to Use This Vault.md` and the MOD Policy Library are shown file by file.
+
+**New**
+
+- **The MOD Policy Library has a section, "Working to these standards".** It links to ten Alexandria notes on what a standard asks of a supplier in practice: Human Factors Integration, the safety case, software the safety case depends on, training, Secure by Design (two notes), defence quality, logistic support and reliability, models and simulation, and government guidance on software built with AI. Under "Capability and acquisition" it links to a note on the acquisition operating model.
+- **Three pages gain one line each under "Related".** The Founders Procurement Playbook links to a note on published contract performance under the Procurement Act 2023. Innovation Organisations links to four notes on running innovation work. How to Use This Vault links to two notes on using a cited library inside your AI tool and on agents in a very small firm.
+
+**Changed**
+
+- **`eligibility-check` gives you an Alexandria address at the cyber floor**, for background on Secure by Design. The skill gives you the address to read and does not fetch it, even if you paste it back.
+- **`ai-readiness` gives you an Alexandria address when governance is the gap**, for the AI-use rules that already bind a defence supplier. The skill fetches no web address. It also now says that writing the first rules into `Knowledge/rules.md` is for you to do; the skill does not write that file.
+
+**For maintainers**
+
+- The Alexandria addresses have the form `https://alexandria.milux.co.uk/item/<note id>/`. All 19 answered on 29 November 2026. They are outside this repository and can change.
+- `ai-readiness` lists `Operations` under `reads`, because a re-run reads the previous snapshot there.
+- Skill versions in this release: `eligibility-check` 1.1.0, `ai-readiness` 1.1.0.
+
 ## 2.6.0, 2026-11-29
 
 Nine new reference pages, new material on 28 existing pages, changes to four skills, and corrections from public sources. Run `/foothold-update` to bring this release in. Changed pages under `Intelligence/` and `CRM/` are listed and need one yes. The four skills, the Guides, `How to Use This Vault.md` and the changed pages in `Knowledge/` and `Resources/` are shown file by file. Your vault's `CLAUDE.md` is protected, so the update leaves it as it is; see "Changed" for how to take its new wording.
