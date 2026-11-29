@@ -1,6 +1,6 @@
 # Start here
 
-This folder is Foothold 2.5.0: folders, notes and AI skills for a small UK defence business, ready to make your own.
+This folder is Foothold 2.6.0: folders, notes and AI skills for a small UK defence business, ready to make your own.
 
 ## If you are the person setting it up
 
@@ -26,4 +26,4 @@ Then read `setup/SKILL.md` and follow it, using `template` in this folder as the
 
 ## Checking the download
 
-This is release 2.5.0 of github.com/MilUX-Ltd/foothold. The release page lists a checksum for the zip you downloaded. If yours matches, the zip was not damaged on the way to you. It does not prove who made it.
+This is release 2.6.0 of github.com/MilUX-Ltd/foothold. The release page lists a checksum for the zip you downloaded. If yours matches, the zip was not damaged on the way to you. It does not prove who made it.
