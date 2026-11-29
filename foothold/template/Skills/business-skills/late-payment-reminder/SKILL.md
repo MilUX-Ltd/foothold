@@ -2,9 +2,9 @@
 name: late-payment-reminder
 description: "Draft a late-payment reminder email for an overdue invoice under UK statutory rules. Triggers when the user says things like 'invoice <number> is overdue, value £X', 'draft a late payment chase for <invoice>', 'chase <client> for invoice <number>', 'this invoice is late', or 'send a reminder for <invoice>'. Produces three escalating drafts (first reminder, second reminder, final notice before recovery action), each with the statutory daily interest and the fixed debt recovery fee calculated against the Bank of England base rate that the law fixes for the debt."
 version: 1.2.0
-audited: 2026-11-28
+audited: 2026-11-29
 audit_verdict: pass
-audited_with: skill-safety-audit (independent)
+audited_with: skill-safety-audit (independent), eleventh audit final re-check of 1.2.0 at 229b722
 origin: built
 maintainer: MilUX
 license: MIT
