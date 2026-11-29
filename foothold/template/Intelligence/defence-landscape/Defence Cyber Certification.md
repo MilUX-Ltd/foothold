@@ -20,7 +20,7 @@ This page is a guide to published rules. It is not legal advice. Your contract, 
 
 ## What MOD has asked
 
-On 8 May 2026 MOD's Director of Cyber Defence and Risk asked all industry partners to achieve Defence Cyber Certification at Level 0 by 31 December 2026, including Cyber Essentials for the relevant business-critical systems in scope ([Defence Digital blog, 8 May 2026](https://defencedigital.blog.gov.uk/2026/05/08/one-year-of-defence-cyber-certification-building-stronger-cyber-resilience-together/)).
+In a post published on 8 May 2026, MOD's Director of Cyber Defence and Risk said all industry partners had recently been asked to achieve Defence Cyber Certification at Level 0 by 31 December 2026, including Cyber Essentials for the relevant business-critical systems in scope ([Defence Digital blog, 8 May 2026](https://defencedigital.blog.gov.uk/2026/05/08/one-year-of-defence-cyber-certification-building-stronger-cyber-resilience-together/)).
 
 That is a request, not a contract term. What binds you is your contract. The direction is clear all the same:
 

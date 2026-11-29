@@ -12,7 +12,7 @@ The recurring UK and international defence events worth tracking. Each series wi
 
 ## UK exhibitions and trade shows
 
-Dates checked on 15 October 2026 against the organisers' sites and gov.uk. Items marked *press* come from a trade-body or press listing rather than the organiser's own page; confirm before you book.
+Dates checked on 15 October 2026 against the organisers' sites and gov.uk. On 28 November 2026 one regional summit that had passed was removed; the other dates were not checked again. Items marked *press* come from a trade-body or press listing rather than the organiser's own page; confirm before you book.
 
 | Event | Cadence | Venue | Next edition | What it is |
 |---|---|---|---|---|
