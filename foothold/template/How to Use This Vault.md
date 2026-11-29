@@ -52,3 +52,4 @@ Follow these four habits and the trajectory is predictable. In week one the vaul
 - `CLAUDE.md` at the vault root for the working conventions the agents follow.
 - The per-folder Guides for where everything lives and why.
 - `Inbox/` for quick capture, filed weekly, and `Templates/` for the note templates that keep each kind of page the same shape.
+- In Alexandria, MilUX's free library: [using a cited library inside your AI tool](https://alexandria.milux.co.uk/item/agd-0024/) and [agents and packaged skills in a very small firm](https://alexandria.milux.co.uk/item/agd-0025/).

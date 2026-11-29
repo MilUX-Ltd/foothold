@@ -9,19 +9,20 @@ description: |
   readiness check", "where should we start with AI", "assess our AI
   readiness", "what should we automate first", or when the user asks where AI
   fits their business.
-version: 1.0.0
-last_reviewed: 2026-07-02
+version: 1.1.0
+last_reviewed: 2026-11-29
 maintainer: MilUX
 license: Foothold pack, MIT
-audited: 2026-07-02
+audited: 2026-11-29
 audit_verdict: pass
-audited_with: skill-safety-audit v3
+audited_with: skill-safety-audit (independent), twelfth audit re-check of 1.1.0 at f703d85
 origin: built
 replicated_from: Footing v2.0.0
 reads:
   - Context
   - Resources/Ways of Working
   - CRM
+  - Operations
 writes:
   - Operations
 ---
@@ -43,7 +44,7 @@ Work through them in conversation, one at a time. The bullets are what to establ
 1. **Data.** Where does the organisation's knowledge actually live: systems, inboxes, spreadsheets, heads? If a new starter asked "where do I find X", how often is the answer a person rather than a place? What could be found in five minutes versus five days?
 2. **Processes.** How many of the organisation's regular processes are described anywhere? Which three eat the most time per week? Which are rule-based enough that a careful newcomer could run them from instructions?
 3. **People.** Who would use AI tools tomorrow, who would tolerate them, who would resist? Is there an owner for making this work, with time actually allocated? What has already been tried, and what happened?
-4. **Governance.** What rules exist, written or assumed, about what AI may touch: customer data, financials, anything regulated? Who decides? If the answer is "nobody has thought about it", that is the finding, recorded without alarm.
+4. **Governance.** What rules exist, written or assumed, about what AI may touch: customer data, financials, anything regulated? Who decides? If the answer is "nobody has thought about it", that is the finding, recorded without alarm. If governance is the gap, give the user this address to read and do not fetch it: https://alexandria.milux.co.uk/item/cas-0013/ (the AI-use rules that already bind a defence supplier, in Alexandria, MilUX's free library).
 
 ## The output
 
@@ -51,7 +52,7 @@ Write to `Operations/AI Readiness Snapshot <YYYY-MM-DD>.md`. Show the draft befo
 
 - **What we heard.** The user's own answers, compressed and honest, their words preserved.
 - **What it means.** One or two sentences, plain, no jargon.
-- **First move.** One concrete action, biased towards what this pack can do today: scattered relationship data suggests `/import-relationships`; undescribed processes suggest `/process-map` on the biggest time-eater; a willing-but-uncertain team suggests scheduling `/daily-brief` so the value is felt before anything is asked of anyone; absent governance suggests an hour writing the first rules into `Knowledge/rules.md`.
+- **First move.** One concrete action, biased towards what this pack can do today: scattered relationship data suggests `/import-relationships`; undescribed processes suggest `/process-map` on the biggest time-eater; a willing-but-uncertain team suggests scheduling `/daily-brief` so the value is felt before anything is asked of anyone; absent governance suggests the user spends an hour writing the first rules into `Knowledge/rules.md`; this skill does not write that file.
 
 Close the snapshot with one paragraph: the single most useful thing to do in the next fortnight, chosen from the four first moves, with a reason. One, not four; a list of priorities is not a priority.
 
@@ -60,4 +61,5 @@ Close the snapshot with one paragraph: the single most useful thing to do in the
 - No scores, no maturity levels, no benchmarking against other organisations it cannot see.
 - No technology recommendations beyond what the vault and pack already provide.
 - No promises about outcomes, savings, or timelines.
+- It fetches no web address; the one Alexandria address in lens 4 is for the user to read.
 - It does not repeat itself: re-run six months later, it reads the previous snapshot first and reports movement, not the same conversation again.

@@ -3,7 +3,7 @@ type: map
 category: defence-landscape
 status: active
 created: 2026-05-20
-last_reviewed: 2026-11-28
+last_reviewed: 2026-11-29
 parent: "[[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]"
 absorbs: [bid-0013]
 tags: [defence-landscape, innovation, uk-defence]
@@ -78,3 +78,4 @@ A UKDI award funds a phase of work. Plan how it would turn into a contract befor
 - [[Intelligence/defence-landscape/Frameworks/Frameworks Index|Frameworks Index]] — commercial routes to engage with these organisations
 - [[Intelligence/defence-landscape/Programmes/Programmes Index|Programmes Index]] — programme demand signals
 - [[Intelligence/defence-landscape/Portals/Portals Index|Portals Index]] — supplier-facing platforms
+- In Alexandria, MilUX's free library, on running innovation work: [outcomes over activity](https://alexandria.milux.co.uk/item/pdd-0007/), [why challenge workshops fail](https://alexandria.milux.co.uk/item/pdd-0016/), [a one-day hackathon](https://alexandria.milux.co.uk/item/pdd-0020/) and [joining bottom-up and top-down innovation](https://alexandria.milux.co.uk/item/pdd-0022/).
