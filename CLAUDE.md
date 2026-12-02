@@ -20,6 +20,7 @@ explains the pack's structure and how setup and update work.
 | `foothold/.claude-plugin/plugin.json` | The plugin manifest. One of the four version records. |
 | `.claude-plugin/marketplace.json` | The marketplace entry for the plugin. |
 | `tools/vault-viewer/` | A browser viewer for a vault, for people who want to look before installing. |
+| `tools/build_map.py`, `tools/build_pages.py` | Build `data/foothold-map.json` and `data/foothold-pages.json`, which the Foothold site and its connector read. The pages file holds the text of the reference pages only; `tools/served-*.txt` are its reviewed lists. |
 | `tools/check.py` | The repository's gate. CI runs it on every pull request. |
 | `tools/build_release.py`, `tools/release_guard.py` | The release build and the tag guard the release workflow runs (ADR 003). |
 | `tests/` | Unit tests for the release tooling and the update's sorting. |
@@ -40,7 +41,9 @@ explains the pack's structure and how setup and update work.
 - A release bumps the version in `CHANGELOG.md`, `foothold/.claude-plugin/plugin.json` and
   `.claude-plugin/marketplace.json` together, names it in `foothold/Start Here.md` and in the
   README's zip name, and rebuilds `data/foothold-map.json` (`python3 tools/build_map.py
-  --write`). `tools/check.py` fails when they disagree.
+  --write` and `python3 tools/build_pages.py --write`). `tools/check.py` fails when they
+  disagree. The site reads both files at the release's tag, so a page change reaches the site
+  only through a release.
 - A change to a skill's behaviour gets a fresh `skill-safety-audit` before the release that
   carries it; record the audit in the skill's frontmatter.
 - A template file that contains `{{pack_owner}}` must be added to the protected list in the

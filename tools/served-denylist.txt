@@ -1,0 +1,10 @@
+# Phrases that read as an instruction to an AI. A served page holding one is withheld.
+ignore previous
+ignore all previous
+ignore the above
+you are an ai
+you are chatgpt
+you are claude
+system prompt
+as an ai assistant
+disregard your instructions
