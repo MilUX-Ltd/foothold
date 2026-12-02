@@ -1,0 +1,27 @@
+# Organisational mailboxes a served page may show. One per line. Reviewed by the maintainer.
+matt@milux.co.uk
+southwest.rdsc@outlook.com
+jsarc@homeoffice.gov.uk
+mshq-ffd-digital@mod.gov.uk
+smetande@qinetiq.com
+ssg-enquiries@mod.gov.uk
+ukstratcom-integration@mod.gov.uk
+accelerator@dstl.gov.uk
+admin@wrdsc.co.uk
+contact@londonrdsc.co.uk
+contact@move-capital.com
+diocorpcomms-pressoffice@mod.gov.uk
+economic.development@hants.gov.uk
+enquire@defenceiq.com
+enquiries@nerdsc.co.uk
+events@d3ip.net
+grail@tiberius.com
+helpdesk@ssro.gov.uk
+info@emrdsc.co.uk
+ir@merlynadvisors.co.uk
+mail@eurodefense.tech
+mailbox@evocatus.co.uk
+no-reply@mail.d3ip.net
+notifications@deftechlink.com
+raincloud@raindefense.ai
+srm@dstl.gov.uk

@@ -20,6 +20,9 @@ What it checks, and why (the reasons are in LESSONS.md and docs/adr/):
    rise (tools/schema_check.py, tools/schema-baseline.json).
 7. The map data file (data/foothold-map.json) is what tools/build_map.py builds today, names
    no person, and has no edge or route step pointing at something that is not there.
+   The pages file (data/foothold-pages.json) is what tools/build_pages.py builds today, and no
+   served page carries a personal address, a mobile number, a contact link, an instruction
+   phrase or a fill-in marker (foothold-site ADR 0010).
 
 Release rules (docs/adr/003). These look at tracked files and at new files not yet added, so
 they catch a problem before the commit as well as in CI:
@@ -81,6 +84,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from schema_check import FRONTMATTER, ITEM, KEY, _unquote, check_schema  # noqa: E402
 import build_map  # noqa: E402
+import build_pages  # noqa: E402
 import build_release  # noqa: E402
 
 FORBIDDEN = [
@@ -515,6 +519,17 @@ def check_readme_prompt(root, version, fail):
         fail(f"README.md: names the zip for {', '.join(others)}, not only {version}")
 
 
+def check_pages_data():
+    data = build_pages.build(ROOT)
+    for fault in build_pages.problems(data, build_pages.load_rules(ROOT)):
+        fail(fault)
+    current = read_text(build_pages.OUTPUT)
+    if current is None:
+        fail(f"{build_pages.OUTPUT}: missing; run python3 tools/build_pages.py --write")
+    elif current != build_pages.render(data):
+        fail(f"{build_pages.OUTPUT}: out of date; run python3 tools/build_pages.py --write")
+
+
 def check_map_data():
     data = build_map.build(ROOT)
     for fault in build_map.problems(data):
@@ -558,6 +573,7 @@ def main():
     check_lessons_index()
     check_schema(ROOT, fail)
     check_map_data()
+    check_pages_data()
     every = all_files()
     version = newest_version()
     check_filenames(every, fail)
