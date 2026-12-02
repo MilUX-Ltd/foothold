@@ -49,9 +49,9 @@ Evocatus is active in the UK Modelling, Simulation and Training community, inclu
 
 ## Key Contacts
 
-| Name | Role | Email |
-|------|------|-------|
-| [[Ant Sharman\|Ant Sharman]] | Director and Founder | ant.sharman@evocatus.co.uk |
+| Name | Role |
+|------|------|
+| [[Ant Sharman\|Ant Sharman]] | Director and Founder |
 
 ## Related
 
