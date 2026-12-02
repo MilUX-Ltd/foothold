@@ -37,7 +37,7 @@ An association of defence and security SMEs in the Three Counties (Herefordshire
 
 No public source documents a formal territorial handover. Likely successors based on current cluster geographies:
 
-- **South West RDSC** — likely to cover Gloucestershire
+- **Western RDSC** covers Gloucestershire
 - **West Midlands RDSC** (launched 14 May 2026) — likely to cover Herefordshire and Worcestershire as part of WMCA's wider Midlands remit
 
 Note: **OBC RDSC did not absorb the Three Counties territory** — OBC covers Oxfordshire, Buckinghamshire and the Chilterns.
@@ -49,5 +49,5 @@ Note: **OBC RDSC did not absorb the Three Counties territory** — OBC covers Ox
 ## Related
 
 - [[CRM/networks/Regional Defence and Security Clusters/Regional Defence and Security Clusters|UK RDSC index]]
-- [[CRM/networks/Regional Defence and Security Clusters/clusters/South West Regional Defence and Security Cluster|South West RDSC]]
+- [[CRM/networks/Regional Defence and Security Clusters/clusters/Western Regional Defence and Security Cluster|Western RDSC]]
 - [[CRM/networks/Regional Defence and Security Clusters/clusters/West Midlands Regional Defence and Security Cluster|West Midlands RDSC]]

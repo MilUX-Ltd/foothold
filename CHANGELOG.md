@@ -1,5 +1,15 @@
 # Foothold changelog
 
+## 2.8.1, 2026-12-02
+
+Three pages under `CRM/` have been corrected. Run `/foothold-update` to bring this release in; the changed pages are shown file by file.
+
+**Changed**
+
+- **The MilUX page describes MilUX as it is now**: a small design and delivery consultancy for defence and security, with its four services, and a line pointing to milux.co.uk or a call. It no longer says an Accredited Kanban Trainer is on staff; certified Kanban training is delivered by an accredited trainer from MilUX's associates.
+- **Matt Odell's contact page** carries the same description and no longer calls him an Accredited Kanban Trainer.
+- **The Three Counties cluster page says the Western cluster covers Gloucestershire**, and links to it in place of the South West cluster. The cluster's status was already recorded as ceased.
+
 ## 2.8.0, 2026-12-02
 
 The reference pages in Foothold can now be read on the Foothold site, foothold.milux.co.uk, and through its connector, before you download anything. Nothing in your vault changes: this release adds a file to the pack's repository, not to the vault. Run `/foothold-update` if you want your copy to say 2.8.0.
