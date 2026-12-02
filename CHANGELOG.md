@@ -1,5 +1,13 @@
 # Foothold changelog
 
+## 2.7.1, 2026-12-02
+
+One person's email address has been taken out of the pack. Run `/foothold-update` to bring this release in. The two changed pages are under `CRM/` and are shown file by file.
+
+**Changed**
+
+- **Ant Sharman's contact page no longer holds his email address**, and the Key Contacts table on the Evocatus page no longer has an Email column. His name, role and public links are unchanged.
+
 ## 2.7.0, 2026-11-29
 
 Four pages and two skills now point to notes in Alexandria, MilUX's free library on doing defence work, at alexandria.milux.co.uk. Run `/foothold-update` to bring this release in. The two changed pages under `Intelligence/` are listed and need one yes. The two skills, `How to Use This Vault.md` and the MOD Policy Library are shown file by file.
