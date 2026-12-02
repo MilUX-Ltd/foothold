@@ -3,7 +3,6 @@ type: contact
 name: Ant Sharman
 organisation: Evocatus Consulting Ltd
 role: Director
-email: ant.sharman@evocatus.co.uk
 linkedin: https://www.linkedin.com/in/antsharman/
 website: https://www.evocatus.co.uk
 status: active
@@ -16,7 +15,6 @@ tags: [evocatus, wargaming, defence, army-reserve, lb-legitimate-interests]
 ## Contact Details
 
 - **Organisation:** [[CRM/organisations/defence companies/Evocatus|Evocatus Consulting Ltd]] — Director and Founder
-- **Email:** ant.sharman@evocatus.co.uk
 - **LinkedIn:** [antsharman](https://www.linkedin.com/in/antsharman/)
 - **Bluesky:** [zeroecho.uk](https://bsky.app/profile/zeroecho.uk)
 - **Website:** [evocatus.co.uk](https://www.evocatus.co.uk/)
