@@ -16,22 +16,23 @@ tags: [foothold-maintainer, defence, user-centred-design, consultancy]
 
 - **Strapline:** From Insight to Impact.
 - **Website:** [milux.co.uk](https://milux.co.uk)
-- **Sector:** Defence-focused user-centred design consultancy.
+- **Sector:** A small design and delivery consultancy for defence and security.
 - **Size:** Micro SME.
 - **Founder:** [[CRM/contacts/active contacts/Matt Odell|Matt Odell]].
 
 ## What MilUX does
 
-MilUX is a defence-focused user-centred design consultancy. It combines defence sector understanding, user-centred design, product and service thinking, delivery pragmatism, and training into a single practice. The focus is on bringing the human and operational reality of defence into the heart of capability development, procurement, and adoption.
-
-MilUX works across leadership, delivery, marketing, service development, training, community building, and defence-facing engagement, rather than staying inside a narrow functional lane. Clients are typically defence-sector SMEs, MOD bodies, and primes engaged in capability work where the end user's experience materially shapes the outcome.
+MilUX is a small design and delivery consultancy for defence and security, founded in 2019 by Matt Odell after 16 years in the regular army. It helps defence teams build the right thing and get it into the hands of the people who depend on it. The founder leads every piece of work and brings in named associates where a job needs another skill.
 
 ## Capabilities and services
 
-- **User-centred design applied to defence procurement and capability development.**
-- **Kanban-based delivery for distributed teams.** Kanban University Accredited Kanban Trainer (AKT) on staff.
-- **AI-assisted second-brain design and adoption.** Cowork plus Obsidian as the working substrate. Foothold is one of the outputs of this practice.
+- **Product design and development.** Designs and builds defence products with the people who will use them, from first research and problem framing through prototypes to a tested product.
+- **Delivery optimisation.** Helps a supplier deliver predictably, so the work does not rest on one or two people. Kanban-based delivery for distributed teams; certified Kanban training is delivered by an accredited trainer from our associates.
+- **AI enablement.** Helps put AI to safe, practical use in regulated defence and security, starting with the foundations it depends on. Foothold is one of the outputs of this practice.
+- **Training and coaching.** Trains and coaches a team on its own work, so the skills stay with the team.
 - **Defence-sector network access** across the UK regional defence and security clusters.
+
+To find out more, see [milux.co.uk](https://milux.co.uk) or [book a call with Matt](https://calendly.com/milux-matt).
 
 ## Key Contacts
 

@@ -72,11 +72,11 @@ The half-hour a week is the real cost. It is also how the vault learns your busi
 
 ### Step 1: Get the release
 
-**Download the zip.** Get `foothold-2.8.0.zip` from the [latest release](https://github.com/MilUX-Ltd/foothold/releases/latest), unzip it, and give your AI tool the Start Here file inside.
+**Download the zip.** Get `foothold-2.8.1.zip` from the [latest release](https://github.com/MilUX-Ltd/foothold/releases/latest), unzip it, and give your AI tool the Start Here file inside.
 
 **Or ask your AI tool to fetch it.** Paste this:
 
-    Download https://github.com/MilUX-Ltd/foothold/releases/download/v2.8.0/foothold-2.8.0.zip. Check that its SHA-256 checksum is <checksum>. If it is not, stop and tell me. If it is, unzip it and read Start Here.md inside.
+    Download https://github.com/MilUX-Ltd/foothold/releases/download/v2.8.1/foothold-2.8.1.zip. Check that its SHA-256 checksum is <checksum>. If it is not, stop and tell me. If it is, unzip it and read Start Here.md inside.
 
 The [latest release](https://github.com/MilUX-Ltd/foothold/releases/latest) page has this prompt with the real checksum in place of `<checksum>`. Copy it from there. The same page lists the checksum, so you can check a zip you downloaded yourself.
 

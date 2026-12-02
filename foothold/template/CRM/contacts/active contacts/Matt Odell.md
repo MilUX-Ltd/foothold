@@ -25,7 +25,7 @@ last-contact: 2026-05-20
 
 ## About
 
-Matt is the founder of MilUX, a defence-focused user-centred design consultancy ("From Insight to Impact"). He's a Major in the Army Reserve, a Kanban University Accredited Kanban Trainer, and a regular presence at the UK regional defence and security clusters.
+Matt is the founder of MilUX, a small design and delivery consultancy for defence and security ("From Insight to Impact"). He's a Major in the Army Reserve, has used Lean and Kanban in defence delivery for years, and is a regular presence at the UK regional defence and security clusters.
 
 He created Foothold to short-circuit the months that defence-sector founders typically lose to figuring out the procurement landscape and building a working knowledge system from scratch.
 
