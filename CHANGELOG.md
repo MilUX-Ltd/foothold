@@ -1,5 +1,13 @@
 # Foothold changelog
 
+## 2.8.0, 2026-12-02
+
+The reference pages in Foothold can now be read on the Foothold site, foothold.milux.co.uk, and through its connector, before you download anything. Nothing in your vault changes: this release adds a file to the pack's repository, not to the vault. Run `/foothold-update` if you want your copy to say 2.8.0.
+
+**New**
+
+- **The pack builds the text of its reference pages for the site.** Public bodies, networks, clusters, programmes, frameworks, portals, event series, investors and the worked example, 358 pages in all. Skills, contact pages, company pages and templates are never included. A page is kept back if it holds a personal email address, a mobile number, a link to a contact page, or wording that reads as an instruction to an AI.
+
 ## 2.7.1, 2026-12-02
 
 One person's email address has been taken out of the pack. Run `/foothold-update` to bring this release in. The two changed pages are under `CRM/` and are shown file by file.
