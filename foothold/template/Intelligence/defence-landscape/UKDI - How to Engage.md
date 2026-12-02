@@ -3,7 +3,7 @@ type: guide
 category: defence-landscape
 status: active
 created: 2026-10-15
-last_reviewed: 2026-11-28
+last_reviewed: 2026-12-01
 parent: "[[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]"
 source: gov.uk UK Defence Innovation guidance and live funding pages
 source-url: https://www.gov.uk/guidance/how-to-work-with-uk-defence-innovation-ukdi
@@ -31,7 +31,7 @@ tags: [defence-landscape, uk-defence, ukdi, dasa, innovation, funding, playbook]
 
 | Route | Status | What it is for |
 |---|---|---|
-| **Security Open Call** | **Open.** Cycle 2 Stage 1 closes at **midday on 29 October 2026**. 2027 Stage 1 windows: **4 to 28 January**, **1 to 31 March**, **4 to 28 May 2027**, each subject to stakeholder funding | Security-focused ideas. Up to **£350k**, prototype or demonstrator at **TRL 6 to 7**, up to 12 months (18 with an optional testing phase), with a route to operational impact within two years. Cycle 1 focused on Home Office and NPSA priorities; Cycle 2 adds Department for Transport focus areas (aviation and freight screening, sensors on autonomous platforms) |
+| **Security Open Call** | **Stage 2, by invitation only.** Cycle 2 Stage 1 has closed; Stage 2 runs from **1 December 2026 to 28 January 2027**, for invited applicants only, UK submissions only. 2027 Stage 1 windows: **4 to 28 January**, **1 to 31 March**, **4 to 28 May 2027**, each subject to stakeholder funding | Security-focused ideas. Up to **£350k**, prototype or demonstrator at **TRL 6 to 7**, up to 12 months (18 with an optional testing phase), with a route to operational impact within two years. Cycle 1 focused on Home Office and NPSA priorities; Cycle 2 adds Department for Transport focus areas (aviation and freight screening, sensors on autonomous platforms) |
 | **Defence Open Call** | **Not reopened.** UKDI is developing a new route, "Innovating for Defence", following the Defence Investment Plan. No date given | Until it opens, UKDI suggests checking whether your idea fits a Security Open Call focus area |
 | **Themed competitions** | **None open** on 1 October 2026. Pipeline: Tactical Power (expected October 2026), Rapid Detection of Toxic Gases and Generation After Next Electro-Optics (both expected November 2026) | Funding against a defined government challenge. Recent example: [[Intelligence/defence-landscape/Programmes/Counter-drone - PRESAGIUM and PANOPTES\|Project PANOPTES]] (counter-drone, up to £5m) |
 | **Defence Innovation Loans** | **Paused** while UKDI builds "a new, improved service" | Later-stage R&D and commercialisation. See [[Intelligence/defence-landscape/Programmes/Defence Innovation Loans\|Defence Innovation Loans]] |

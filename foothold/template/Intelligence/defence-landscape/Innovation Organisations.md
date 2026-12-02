@@ -3,7 +3,7 @@ type: map
 category: defence-landscape
 status: active
 created: 2026-05-20
-last_reviewed: 2026-11-29
+last_reviewed: 2026-12-01
 parent: "[[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]"
 absorbs: [bid-0013]
 tags: [defence-landscape, innovation, uk-defence]
@@ -65,6 +65,7 @@ A UKDI award funds a phase of work. Plan how it would turn into a contract befor
   - **Open Call:** no Stage 1 open for Defence ideas. UKDI says it is developing a new way to receive and assess them, with no date given.
   - **Security Open Call:** Cycle 2 Stage 1 has closed; Stage 2 is by invitation only, 1 December 2026 to 28 January 2027. Cycle 2027-1 Stage 1 is due to open on 4 January 2027, subject to stakeholder funding.
   - **Defence Innovation Loans:** paused while UKDI builds a new service.
+  - **Market exploration:** a request for information on a Strategic Air Transportable Isolator (ATI), added on 30 October 2026, closes 14 December.
 
   These dates move. Read the page again before you plan, and apply through the UKDI submission service.
 - **BattleLab.** Apply for experimentation slots, or attend public events (BattleLab runs hackathons and demonstrations several times a year).
