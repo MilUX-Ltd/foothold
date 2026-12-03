@@ -172,7 +172,7 @@ Standalone tools that ship with Foothold but install nothing live in [`tools/`](
 
 Foothold gets better the more it knows about the landscape. If you come across something useful that isn't in here (a new MOD body, a framework or programme nobody else has documented well, a portal that's just launched, a sharper definition for an acronym, a piece of doctrine worth surfacing in the Reading List), send it to Matt. A line of LinkedIn, an email, or a screenshot of the page will do. He'll integrate it into the next update so everyone else on the network gets the benefit.
 
-Email: matt@milux.co.uk. LinkedIn: [Matt Odell](https://www.linkedin.com/in/mattodell/).
+Email: matt@milux.co.uk. LinkedIn: [Matt Odell](https://www.linkedin.com/in/maodell/).
 
 ## Troubleshooting
 
@@ -197,8 +197,8 @@ Beyond the pack, a few things people ask for:
 
 - Email: matt@milux.co.uk
 - GitHub issues: https://github.com/MilUX-Ltd/foothold/issues
-- LinkedIn: [Matt Odell](https://www.linkedin.com/in/mattodell/)
+- LinkedIn: [Matt Odell](https://www.linkedin.com/in/maodell/)
 
 ## Provenance
 
-Foothold is built by [Matt Odell](https://www.linkedin.com/in/mattodell/), founder of [MilUX](https://milux.co.uk), a defence-focused user-centred design consultancy, and a serving Army Reserve officer. The structure, conventions, and skills come from MilUX's own working vault: the system the company runs its business on, exported and made installable. Many of the associates in MilUX's Claude Partner Network run it too. When something in Foothold improves, it is usually because it broke or fell short in real use first. It also improves with contributions from the network; if you find something useful that isn't in here, see [Share back](#share-back).
+Foothold is built by [Matt Odell](https://www.linkedin.com/in/maodell/), founder of [MilUX](https://milux.co.uk), a defence-focused user-centred design consultancy, and a serving Army Reserve officer. The structure, conventions, and skills come from MilUX's own working vault: the system the company runs its business on, exported and made installable. Many of the associates in MilUX's Claude Partner Network run it too. When something in Foothold improves, it is usually because it broke or fell short in real use first. It also improves with contributions from the network; if you find something useful that isn't in here, see [Share back](#share-back).
