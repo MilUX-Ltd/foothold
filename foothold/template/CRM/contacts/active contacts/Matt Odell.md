@@ -4,7 +4,7 @@ name: Matt Odell
 organisation: MilUX
 role: Founder
 email: matt@milux.co.uk
-linkedin: https://www.linkedin.com/in/mattodell/
+linkedin: https://www.linkedin.com/in/maodell/
 status: active
 lawful_basis: legitimate-interests
 tags: [foothold-maintainer, milux, network, lb-legitimate-interests]
@@ -20,7 +20,7 @@ last-contact: 2026-05-20
 - **Organisation:** MilUX
 - **Role:** Founder
 - **Email:** matt@milux.co.uk
-- **LinkedIn:** [Matt Odell](https://www.linkedin.com/in/mattodell/)
+- **LinkedIn:** [Matt Odell](https://www.linkedin.com/in/maodell/)
 - **Website:** [milux.co.uk](https://milux.co.uk)
 
 ## About
