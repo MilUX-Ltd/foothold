@@ -1,5 +1,15 @@
 # Foothold changelog
 
+## 2.8.2, 2026-12-03
+
+Three pages have been brought up to date. Run `/foothold-update` to bring this release in; the changed pages are shown file by file.
+
+**Changed**
+
+- **Matt Odell's contact page gives the right LinkedIn address**, linkedin.com/in/maodell. The repository's README is corrected in the same way.
+- **UKDI - How to Engage shows the Security Open Call as it stands**: Cycle 2 Stage 1 has closed, and Stage 2 runs from 1 December 2026 to 28 January 2027 for invited applicants only.
+- **Innovation Organisations lists a new market exploration**: a request for information on a Strategic Air Transportable Isolator, closing 14 December 2026.
+
 ## 2.8.1, 2026-12-02
 
 Three pages under `CRM/` have been corrected. Run `/foothold-update` to bring this release in; the changed pages are shown file by file.
