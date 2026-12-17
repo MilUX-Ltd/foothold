@@ -1,5 +1,13 @@
 # Foothold changelog
 
+## 2.8.3, 2026-12-17
+
+One defence landscape page has been brought up to date from its public sources. Run `/foothold-update` to bring this release in; the changed pages are shown file by file.
+
+**Changed**
+
+- **Defence Digital Commercial** is brought up to date.
+
 ## 2.8.2, 2026-12-03
 
 Three pages have been brought up to date. Run `/foothold-update` to bring this release in; the changed pages are shown file by file.
