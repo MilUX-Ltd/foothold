@@ -8,10 +8,10 @@ customer:
   - "[[CRM/organisations/mod/NAD Group/National Armaments Digital & Data (NA-D&D)|National Armaments Digital & Data]]"
 customer_note: "UK MoD; NA-D&D (formerly Defence Digital)"
 nature: umbrella term for the commercial-routes portfolio inside Defence Digital, not a single framework
-notable_constituents: DDAD; R-Cloud; TacCIS; Defence Tech Scaler; Foundry; D2S (Defence Digital Service)
+notable_constituents: DDAD; R-Cloud; TacCIS; Defence Tech Scaler; Foundry; D2S (Defence Developer Services)
 operator: "[[CRM/organisations/mod/NAD Group/National Armaments Digital & Data (NA-D&D)|National Armaments Digital & Data]]"
 operator_note: "NA-D&D Commercial"
-last_updated: 2026-10-15
+last_updated: 2026-12-07
 tags:
   - framework
   - defence-procurement
@@ -42,7 +42,7 @@ The Defence Digital Commercial portfolio includes (non-exhaustive):
 - **Defence Tech Scaler**: a Defence Digital programme intended to give industry, particularly SMEs, a scaling route into MOD digital.
 - **MODCloud** (ACE/ICE): MOD's public cloud hosting platform on Azure and AWS up to OFFICIAL. See [GOV.UK: Use the Cloud First](https://www.digital.mod.uk/policy-rules-standards-and-guidance/service-manual/architecture/defence-technology-principles/use-the-cloud-first); [MOD Cloud Strategic Roadmap](https://www.techuk.org/resource/ministry-of-defence-publishes-cloud-strategic-roadmap.html).
 - **Foundry**: NA-D&D's digital delivery and experimentation function. Now hosts much of the AI build muscle inside Defence Digital. See [About Foundry](https://data-ai.service.mod.gov.uk/about-foundry/).
-- **D2S (Defence Digital Service)**: software and applications acceleration capability inside the Foundry. See [d2s.dev.service.mod.gov.uk](https://d2s.dev.service.mod.gov.uk/).
+- **D2S (Defence Developer Services)**: software and applications acceleration capability inside the Foundry. See [d2s.dev.service.mod.gov.uk](https://d2s.dev.service.mod.gov.uk/).
 
 ## Operating Model
 
