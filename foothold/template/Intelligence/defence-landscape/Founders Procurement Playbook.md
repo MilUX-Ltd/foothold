@@ -17,7 +17,7 @@ Everything here is sourceable from public material. Where the landscape shifts (
 
 ## The 2026 situation, in brief
 
-Defence Reform has consolidated who buys and who funds. The **NAD Group** owns capability delivery; see [[Intelligence/defence-landscape/MOD Structure|MOD Structure]] for how it is organised.
+Defence Reform has consolidated who buys and who funds. **National Armaments** owns capability delivery; see [[Intelligence/defence-landscape/MOD Structure|MOD Structure]] for how it is organised.
 
 - **Innovation has one front door: UK Defence Innovation (UKDI).** Launched on 1 July 2025, when DASA became part of it. It has a ringfenced budget of at least £400m a year (£1.6bn to 2030). At its 23 November 2026 update: no Open Call Stage 1 is open for Defence ideas, and UKDI is developing a new way to receive them, with no date; the **Security Open Call** is closed to new entries until Cycle 2027-1 opens on 4 January 2027, subject to funding; two themed competitions are open to new entrants and a third is at an invitation-only stage; **Defence Innovation Loans are paused.** See [[Intelligence/defence-landscape/UKDI - How to Engage|UKDI: How to Engage]].
 - **SMEs have their own office.** The **Defence Office for Small Business Growth (DOSBG)** has been open since January 2026 and leads the **MOD SME Action Plan** (21 July 2026): an additional **£2.5bn of MOD spend with SMEs by summer 2028**, a 50% increase, refreshed SME Champions with the primes, and a promised public guide to MOD entry points and portals.

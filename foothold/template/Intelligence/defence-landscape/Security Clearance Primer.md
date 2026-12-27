@@ -3,7 +3,7 @@ type: guide
 category: defence-landscape
 status: active
 created: 2026-07-02
-last_reviewed: 2026-11-28
+last_reviewed: 2026-12-27
 parent: "[[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]"
 source: UKSV national security vetting guidance and MOD FSC policy, gov.uk
 source-url: https://www.gov.uk/government/publications/united-kingdom-security-vetting-clearance-levels/national-security-vetting-clearance-levels
@@ -29,6 +29,8 @@ Full definitions: [UKSV clearance levels](https://www.gov.uk/government/publicat
 ## Person versus company
 
 Personnel clearance clears an individual. **Facility Security Clearance (FSC)** clears the company: needed when your organisation will hold or process classified material at your own site, rather than only supplying cleared people who work at the customer's. The [MOD FSC policy and guidance](https://assets.publishing.service.gov.uk/media/65f1c6789812278a47f613a6/20240313-MOD_Facility_Security_Clearance_Policy_and_Guidance_v1.4.pdf) is public and canonical. Many SMEs never need FSC; know which side of that line your delivery model sits on before you bid.
+
+**Who to ask.** The MOD's [Industry Security Assurance Centre (ISAC)](https://www.gov.uk/guidance/industry-security-assurance-centre) helps UK companies obtain FSC, or Industry Personnel Security Assurance (IPSA), when a contract requires them to hold classified material at SECRET or above. It also helps companies check the security status of overseas facilities and people, and handles visit clearances. Its page gives the contact address.
 
 ## Realistic timescales (2026)
 

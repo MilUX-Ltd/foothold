@@ -54,7 +54,7 @@ The Defence Digital Commercial portfolio includes (non-exhaustive):
 
 Across 2024 to 2026, NA-D&D has been moving from a portfolio of long-running large contracts toward a **portfolio-and-services operating model**, with implications for how suppliers contract and how UCD, product, and service-design disciplines plug into MOD delivery.
 
-The post-March-2025 DE&S Operating Model transition and the post-April-2026 NAD Group reorganisation place NA-D&D as one of the nine NAD Group pillars, with the DG Digital & Data also retaining the cross-MOD **Chief Digital Information Officer (CDIO)** role.
+The post-March-2025 DE&S Operating Model transition and the post-April-2026 NAD Group reorganisation place NA-D&D as one of the nine National Armaments pillars, with the DG Digital & Data also retaining the cross-MOD **Chief Digital Information Officer (CDIO)** role.
 
 ## Source Material
 

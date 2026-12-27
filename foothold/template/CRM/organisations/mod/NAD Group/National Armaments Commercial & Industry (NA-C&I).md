@@ -4,7 +4,7 @@ name: National Armaments Commercial & Industry
 acronym: NA-C&I
 former_name: Commercial & Industry
 led_by: DG Commercial & Industry (also Functional and Professional Head of Commercial across Defence)
-parent: "[[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]"
+parent: "[[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]"
 status: active
 category: mod-component
 renamed: 2026-04-13
@@ -31,7 +31,7 @@ tags:
 
 NA-C&I is Defence's strategic interface with industry: the function responsible for how Defence engages with industry and how public funds are committed through commercial activity, translating Defence strategy into legally binding agreements that deliver military capability. It owns and oversees delivery of the **Defence Industrial Strategy (DIS)**, embeds industrial considerations (resilience, capacity, innovation) in Defence decision-making, and is the only function authorised to contract on behalf of the MOD.
 
-A commercial workforce spanning the NAD Group and the wider Defence enterprise, including the Defence Nuclear Enterprise and Military Strategic Headquarters. NA-C&I implements key frameworks including the **Procurement Act 2023**, **Single Source Contract Regulations (SSCRs)**, **DEFCONs**, **Intellectual Property Rights policy**, and **pan-Defence Category Management**. It houses the **National Shipbuilding Office** and the **Defence Intellectual Property Rights Group**. Sponsored Public Bodies aligned to NA-C&I: **Octric Semiconductors** and **Ploughshare**.
+A commercial workforce spanning National Armaments and the wider Defence enterprise, including the Defence Nuclear Enterprise and Military Strategic Headquarters. NA-C&I implements key frameworks including the **Procurement Act 2023**, **Single Source Contract Regulations (SSCRs)**, **DEFCONs**, **Intellectual Property Rights policy**, and **pan-Defence Category Management**. It houses the **National Shipbuilding Office** and the **Defence Intellectual Property Rights Group**. Sponsored Public Bodies aligned to NA-C&I: **Octric Semiconductors** and **Ploughshare**.
 
 Led by **DG Commercial & Industry** (also Functional and Professional Head of Commercial across Defence). The mix of role titles below DG level ('Deputy Director', 'Head of', 'Lead') reflects current local nuances across the Group and will be standardised as the new operating conditions are confirmed.
 
@@ -71,9 +71,9 @@ The team is based in London and works in a hybrid model nationwide.
 
 ## Related
 
-### Inside NAD Group
+### Inside National Armaments
 
-- [[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]: parent organisation.
+- [[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]: parent organisation.
 - [[CRM/organisations/mod/NAD Group/National Armaments International (NA-Intl)|National Armaments International (NA-Intl)]]: peer pillar; international collaboration and exports.
 - [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)|National Armaments Innovation (NA-Innov)]]: peer pillar; innovation function.
 - [[CRM/organisations/mod/NAD Group/National Armaments Materiel (NA-M)|National Armaments Materiel (NA-M)]]: peer pillar; former DE&S Core Delivery.

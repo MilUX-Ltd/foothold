@@ -3,7 +3,7 @@ type: organisation
 name: Defence Infrastructure Organisation
 acronym: DIO
 led_by: DG Infrastructure
-parent: "[[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]"
+parent: "[[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]"
 status: active
 category: mod-component
 brand_status: retained through 13 April 2026 NAD reorganisation
@@ -23,13 +23,13 @@ tags:
 
 # Defence Infrastructure Organisation (DIO)
 
-> **Brand retained** through the 13 April 2026 NAD Group reorganisation. DIO sits as the ninth pillar of NAD Group alongside the eight National Armaments X pillars, keeping its existing name and identity.
+> **Brand retained** through the 13 April 2026 NAD Group reorganisation. DIO sits as the ninth pillar of National Armaments alongside the eight National Armaments X pillars, keeping its existing name and identity.
 
 ## Summary
 
 The MOD's estate expert. Plans, builds, maintains, and services the infrastructure that the armed forces depend on to operate. Manages around **1.8% of the UK's landmass**, including **over 200 Military Establishments** (Naval Bases, Air Stations, and Barracks), nearly **260,000 hectares of Defence Training Estate**, over **5,000 office buildings**, over **15,000 warehouses and storage facilities**, nearly **50,000 Service Family Properties**, **130 schools**, and nearly **1,000 sports facilities**. Also responsible for the MOD's overseas estate in Belize, Cyprus, the Falkland Islands, Kenya, and other locations.
 
-Under the new NAD Group operating model, Defence Infrastructure runs as a dedicated **Infrastructure Function**. Work splits between new capital projects and maintenance and sustainment of the existing estate.
+Under the new National Armaments operating model, Defence Infrastructure runs as a dedicated **Infrastructure Function**. Work splits between new capital projects and maintenance and sustainment of the existing estate.
 
 Led by the **DG Infrastructure**, who is also the DIO Chief Executive. The mix of role titles below DG level ('Deputy Director', 'Head of', 'Lead') reflects current local nuances across the Group and will be standardised as the new operating conditions are confirmed.
 
@@ -101,9 +101,9 @@ DIO also runs the [Sanctuary magazine](https://www.gov.uk/government/publication
 
 ## Related
 
-### Inside NAD Group
+### Inside National Armaments
 
-- [[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]: parent organisation.
+- [[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]: parent organisation.
 - [[CRM/organisations/mod/NAD Group/National Armaments Materiel (NA-M)|National Armaments Materiel (NA-M)]]: peer pillar; former DE&S Core Delivery.
 - [[CRM/organisations/mod/NAD Group/National Armaments Logistics & Support (NA-L&S)|National Armaments Logistics & Support (NA-L&S)]]: peer pillar; logistics and support.
 - [[CRM/organisations/mod/NAD Group/National Armaments Corporate (NA-C)|National Armaments Corporate (NA-C)]]: peer pillar; corporate and shared services (UKHO, OPA, SSRO).

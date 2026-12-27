@@ -17,25 +17,25 @@ UK defence runs on acronyms. This glossary is the most useful ones for a defence
 | MOD Main | MOD Main Building | Whitehall HQ |
 | MSHQ | Military Strategic Headquarters | Strategic-level military HQ within MOD |
 | FLC | Front Line Command | The operational commands (RN, BA, RAF, plus CSOC) |
-| NAD | National Armaments Director | Lead of the NAD Group |
-| NAD Group | National Armaments Director Group | Established March 2025. Brings former DE&S and adjacent functions together; gov.uk lists nine areas, including DIO as National Armaments Infrastructure |
-| DG | Director General | The senior-rank lead running each NAD pillar |
+| NAD | National Armaments Director | Lead of National Armaments |
+| NAD Group | National Armaments Director Group | Former name of **National Armaments**, changed on gov.uk in November 2026. Established March 2025. Brings former DE&S and adjacent functions together; gov.uk lists nine areas, including DIO as National Armaments Infrastructure |
+| DG | Director General | The senior-rank lead running each National Armaments area |
 
-## NAD Group pillars
+## National Armaments pillars
 
 | Acronym | Full name | What it is |
 |---------|-----------|------------|
-| NA-Intl | National Armaments International | NAD pillar; international collaboration and exports (incl. UKDSE). Formerly ICE |
-| NA-M | National Armaments Materiel | NAD pillar; delivery arm. Former DE&S core |
-| NA-Innov | National Armaments Innovation | NAD pillar; houses Dstl and UKDI |
-| NA-D&D | National Armaments Digital & Data | NAD pillar; former Defence Digital |
-| NA-C&I | National Armaments Commercial & Industry | NAD pillar; commercial and industry, includes NSO |
-| NA-C | National Armaments Corporate | NAD pillar; corporate functions, including Corporate Services Modernisation and Defence Business Services |
-| NA-L&S | National Armaments Logistics & Support | NAD pillar; former Defence Support |
-| NA-P&P | National Armaments Plans & Portfolios | NAD pillar; portfolio sequencing. Former O&C / DE&S Gateway |
-| DIO | Defence Infrastructure Organisation | NAD pillar (gov.uk: National Armaments Infrastructure); defence estate, training areas, accommodation. Brand retained |
-| NA Delivery Executive | National Armaments Delivery Executive | Executive agency carrying the freedoms and delegations transferred from the retired DE&S |
-| DE&S | Defence Equipment & Support | **Retired April 2026.** Functions absorbed into NA-M and the NA Delivery Executive |
+| NA-Intl | National Armaments International | National Armaments area; international collaboration and exports (incl. UKDSE). Formerly ICE |
+| NA-M | National Armaments Materiel | National Armaments area; delivery arm. Former DE&S core |
+| NA-Innov | National Armaments Innovation | National Armaments area; houses Dstl and UKDI |
+| NA-D&D | National Armaments Digital & Data | National Armaments area; former Defence Digital |
+| NA-C&I | National Armaments Commercial & Industry | National Armaments area; commercial and industry, includes NSO |
+| NA-C | National Armaments Corporate | National Armaments area; corporate functions, including Corporate Services Modernisation and Defence Business Services |
+| NA-L&S | National Armaments Logistics & Support | National Armaments area; former Defence Support |
+| NA-P&P | National Armaments Plans & Portfolios | National Armaments area; portfolio sequencing. Former O&C / DE&S Gateway |
+| DIO | Defence Infrastructure Organisation | National Armaments area (gov.uk: National Armaments Infrastructure); defence estate, training areas, accommodation. Brand retained |
+| NA Delivery Executive | National Armaments Delivery Executive | Reported new name of the DE&S executive agency; gov.uk does not use it. Carries the freedoms and delegations transferred from the retired DE&S |
+| DE&S | Defence Equipment & Support | **Closed.** gov.uk records it as merged into National Armaments on 31 March 2026; delivery functions are in NA-M |
 
 ## MOD components, services, commands
 
@@ -63,7 +63,7 @@ UK defence runs on acronyms. This glossary is the most useful ones for a defence
 | TF RAID | Taskforce RAID (Rapid AI Delivery) | MOD AI taskforce set up June 2026, reporting to CDS; £100m; industry front door |
 | USC | Uncrewed Systems Centre | Defence's central authority for uncrewed systems standards and assurance; includes DroneTEX, Swindon |
 | DIU | Defence Innovation Unit | Innovation delivery unit inside UKDI. **Acronym collision** with Defence Investment Unit |
-| DIU | Defence Investment Unit | Defence-tech investment arm within the NAD Group. **Acronym collision** with Defence Innovation Unit |
+| DIU | Defence Investment Unit | Defence-tech investment arm within National Armaments. **Acronym collision** with Defence Innovation Unit |
 | DIAG | Defence Investors' Advisory Group | Senior banking, VC, and strategic finance group advising on defence investment |
 | FCI | Future Capability Innovation | DE&S-rooted innovation function, now inside UKDI |
 | RIT | Rapid Innovation Team | Wartime-pace function inside UKDI |
@@ -427,7 +427,7 @@ If an acronym refers to a specific MOD body, framework, programme, or portal tha
 A few acronyms collide in UK defence. The ones worth knowing:
 
 - **AWE** — could mean **Atomic Weapons Establishment** (the warhead body, now AWE Nuclear Security Technologies) or **Army Warfighting Experiment** (the BA experimentation programme). Context will tell you which.
-- **DIU** — could mean **Defence Innovation Unit** (a constituent of UKDI) or **Defence Investment Unit** (the defence-tech investment arm within the NAD Group). Different bodies, same acronym.
+- **DIU** — could mean **Defence Innovation Unit** (a constituent of UKDI) or **Defence Investment Unit** (the defence-tech investment arm within National Armaments). Different bodies, same acronym.
 - **CDP** — could mean **Central Digital Platform** (the PA23 procurement platform) or **Commercial Delivery Partner** (the MOD framework). Always check which acronym the surrounding context is using.
 - **DSA** — UK is **Defence Safety Authority** (the regulator). Australian defence airworthiness uses **Defence Aviation Safety Authority**, same acronym.
 - **DASA**: in the UK, the former **Defence and Security Accelerator**, now part of UKDI. Australia's **Defence Aviation Safety Authority** shares the acronym in airworthiness contexts.

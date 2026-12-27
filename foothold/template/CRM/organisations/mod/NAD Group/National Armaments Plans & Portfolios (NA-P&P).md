@@ -5,7 +5,7 @@ acronym: NA-P&P
 former_name: Options & Commissioning (O&C)
 also_known_as_in_des: Gateway
 led_by: DG Plans & Portfolios
-parent: "[[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]"
+parent: "[[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]"
 status: active
 category: mod-component
 renamed: 2026-04-13
@@ -53,9 +53,9 @@ Inside DE&S the same function operated as "Gateway", which has been a key elemen
 
 ## Related
 
-### Inside NAD Group
+### Inside National Armaments
 
-- [[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]: parent organisation.
+- [[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]: parent organisation.
 - [[CRM/organisations/mod/NAD Group/National Armaments Materiel (NA-M)|National Armaments Materiel (NA-M)]]: downstream delivery beneficiary of NA-P&P sequencing.
 - [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)|National Armaments Innovation (NA-Innov)]]: peer pillar; new home of UKDI which was previously housed under O&C.
 
@@ -66,7 +66,7 @@ Inside DE&S the same function operated as "Gateway", which has been a key elemen
 
 ### External
 
-- GOV.UK: [National Armaments Director Group](https://www.gov.uk/government/groups/national-armaments-director-nad-group).
+- GOV.UK: [National Armaments](https://www.gov.uk/government/organisations/national-armaments).
 - DE&S: [Standing up the Gateway](https://des.mod.uk/standing-up-the-gateway/).
 - UK Defence Journal: [Defence shifts to 10-year plan and new procurement model](https://ukdefencejournal.org.uk/defence-shifts-to-10-year-plan-and-new-procurement-model/).
 - UK Defence Journal: [MOD outlines £4.7m for National Armaments Director Group](https://ukdefencejournal.org.uk/mod-outlines-4-7m-for-national-armaments-director-group/).

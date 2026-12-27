@@ -10404,17 +10404,16 @@
    "website": "https://www.gov.uk/government/organisations/defence-infrastructure-organisation"
   },
   {
-   "acronym": "NAD Group",
    "category": "mod-component",
    "id": "CRM/organisations/mod/NAD Group/NAD Group",
    "kind": "organisation",
    "layer": "defence",
-   "name": "National Armaments Director Group",
+   "name": "National Armaments",
    "path": "CRM/organisations/mod/NAD Group/NAD Group.md",
    "status": "active"
   },
   {
-   "acronym": "Finance (NAD Group)",
+   "acronym": "Finance (National Armaments)",
    "category": "mod-component",
    "id": "CRM/organisations/mod/NAD Group/NAD Group Finance",
    "kind": "organisation",

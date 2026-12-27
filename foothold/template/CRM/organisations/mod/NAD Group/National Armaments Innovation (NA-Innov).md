@@ -4,7 +4,7 @@ name: National Armaments Innovation
 acronym: NA-Innov
 former_name: (new pillar created 13 April 2026)
 led_by: DG Innovation (3* appointment pending)
-parent: "[[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]"
+parent: "[[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]"
 renamed: 2026-04-13
 status: active
 category: mod-component
@@ -34,7 +34,7 @@ Defence's innovation pillar. Houses two named constituent bodies:
 
 - **Defence Science and Technology Laboratory (Dstl)**, the MOD's executive-agency science and technology arm.
 - **UK Defence Innovation (UKDI)**, the consolidated central MOD innovation function announced under the 2025 Strategic Defence Review; DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025; UKDI also takes in **FCI (Future Capability Innovation)**, the **Rapid Innovation Team**, and the **Command Innovation Hubs**. UKDI has a ringfenced annual budget of at least £400 million.
-The **Defence Investment Unit** is covered below, but published sources place it only within the NAD Group, not in NA-Innov (see the Defence Investment Unit section).
+The **Defence Investment Unit** is covered below, but published sources place it only within National Armaments, not in NA-Innov (see the Defence Investment Unit section).
 
 Led by **DG Innovation** (3\* appointment pending). The mix of role titles below DG level ('Deputy Director', 'Head of', 'Lead') reflects current local nuances across the Group and will be standardised as the new operating conditions are confirmed.
 
@@ -134,7 +134,7 @@ DE&S-rooted function for novel, disruptive, complex, and cross-cutting technolog
 
 #### Innovate UK adjacency (via UKDI / FCI / RIT)
 
-UKDI's regional and dual-use orientation places several Innovate UK-funded programmes squarely adjacent to the NA-Innov funnel. Worth tracking even though these sit outside NAD Group:
+UKDI's regional and dual-use orientation places several Innovate UK-funded programmes squarely adjacent to the NA-Innov funnel. Worth tracking even though these sit outside National Armaments:
 
 - [[Intelligence/defence-landscape/Programmes/BridgeAI|BridgeAI]] (£100m Innovate UK programme to accelerate AI/ML adoption; consortium with Digital Catapult, Alan Turing Institute, STFC Hartree Centre, BSI).
 - [[Intelligence/defence-landscape/Programmes/Aerospace Technology Institute (ATI) Programme|ATI Programme]] (£2.3bn to 2035, joint DBT (now BIST) / Innovate UK / Aerospace Technology Institute; principal civil aerospace R&D funding route with SME-tailored stream).
@@ -152,7 +152,7 @@ UKDI established Regional Engagement Teams across the UK to identify and support
 
 ## Defence Investment Unit
 
-The MOD's defence-tech investment arm. The Defence Investment Plan (30 June 2026, paragraph 20) places it within the NAD Group as the MOD's centre of expertise for finance and investment, without naming an area; its notes are kept on this page so older links still resolve. **Acronym caution: "DIU" is also used for the Defence Innovation Unit inside UKDI.** The Defence Investment Unit (this entity) is the investment-facing function working with venture capital, banking, and strategic-finance partners. The Defence Innovation Unit (UKDI sub-component) is the consolidated innovation delivery function. Different bodies, same acronym.
+The MOD's defence-tech investment arm. The Defence Investment Plan (30 June 2026, paragraph 20) places it within National Armaments as the MOD's centre of expertise for finance and investment, without naming an area; its notes are kept on this page so older links still resolve. **Acronym caution: "DIU" is also used for the Defence Innovation Unit inside UKDI.** The Defence Investment Unit (this entity) is the investment-facing function working with venture capital, banking, and strategic-finance partners. The Defence Innovation Unit (UKDI sub-component) is the consolidated innovation delivery function. Different bodies, same acronym.
 
 ### Recent activity
 
@@ -164,9 +164,9 @@ The MOD's defence-tech investment arm. The Defence Investment Plan (30 June 2026
 
 ## Related
 
-### Inside NAD Group
+### Inside National Armaments
 
-- [[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]: parent organisation.
+- [[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]: parent organisation.
 - [[CRM/organisations/mod/NAD Group/National Armaments Materiel (NA-M)|National Armaments Materiel (NA-M)]]: peer pillar; former DE&S Core Delivery.
 - [[CRM/organisations/mod/NAD Group/National Armaments Digital & Data (NA-D&D)|National Armaments Digital & Data (NA-D&D)]]: peer pillar; former Defence Digital.
 - [[CRM/organisations/mod/NAD Group/National Armaments Plans & Portfolios (NA-P&P)|National Armaments Plans & Portfolios (NA-P&P)]]: peer pillar; previously housed UKDI before April 2026.

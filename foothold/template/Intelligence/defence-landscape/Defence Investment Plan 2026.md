@@ -124,13 +124,13 @@ The plan also points to finance routes that matter to founders raising money (se
 
 - The **National Wealth Fund** has made its first defence-sector investment.
 - The **British Business Bank** is working to improve access to capital for innovative defence and dual-use SMEs, "through the investment of hundreds of millions". No named scheme yet.
-- The **[[CRM/organisations/mod/Defence Investors Advisory Group|Defence Investors' Advisory Group]]** advises on making defence more investable, and a **Defence Investment Unit** in the NAD Group is the MOD's centre of expertise for finance and investment.
+- The **[[CRM/organisations/mod/Defence Investors Advisory Group|Defence Investors' Advisory Group]]** advises on making defence more investable, and a **Defence Investment Unit** in National Armaments is the MOD's centre of expertise for finance and investment.
 - Still to come: a **Defence Finance and Investment Strategy**, a **Defence Investment Summit** and a **Defence Investment Roadmap** (no dates given), and a **Multilateral Defence Mechanism**, an international lending institution being set up with allies including Finland and the Netherlands.
 
 ## How to use this page
 
 - **Find your line.** Match your product to a named line above, and to the paragraph of the plan that describes it. If you cannot, the product either sits inside a larger programme, whose buyer you then need to find, or is not funded this period. It is better to learn that now than after a year of selling.
-- **Find who spends it:** most of it flows through the [[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]], the innovation money through [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)|UKDI in NA-Innov]], and the AI money through the [[CRM/organisations/mod/Defence AI Centre (DAIC)|Defence AI Centre]] and Taskforce RAID.
+- **Find who spends it:** most of it flows through [[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]], the innovation money through [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)|UKDI in NA-Innov]], and the AI money through the [[CRM/organisations/mod/Defence AI Centre (DAIC)|Defence AI Centre]] and Taskforce RAID.
 - **Cite the line** in pitches and bids, so the buyer can see which budget your offer serves.
 - **Watch the line convert.** Check UKDI's [live funding opportunities](https://www.gov.uk/government/collections/live-funding-opportunities), and search [[Intelligence/defence-landscape/Portals/Find a Tender Service|Find a Tender]] for MOD pipeline notices (UK01). The MOD Acquisition Pipeline publication on GOV.UK was withdrawn on 14 October 2026, and the MOD now publishes its pipeline information as UK01 notices on Find a Tender. The gap between a plan line and a notice is the approvals process at work.
 - **Read a cancellation as a signal.** A stopped programme is as firm a signal as a funded one: move the pitch to whatever replaced it.

@@ -44,7 +44,7 @@ People you interact with. Three subfolders:
 Organisations split by sector. The default subfolders match the defence-sector founder lens:
 
 - **`defence companies/`** — commercial defence suppliers, primes, SMEs.
-- **`mod/`** — Ministry of Defence entities, NAD Group structure, executive agencies. Uses the parent-folder pattern for rebrands and reorganisations (see below).
+- **`mod/`** — Ministry of Defence entities, National Armaments structure, executive agencies. Uses the parent-folder pattern for rebrands and reorganisations (see below).
 - **`non-defence companies/`** — partners, customers, suppliers outside defence.
 - **`academic and research/`** — universities, research labs, think tanks.
 

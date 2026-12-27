@@ -14,7 +14,7 @@ tags: [programme, navy, hybrid-navy, uncrewed, autonomy, type-91, type-92, type-
 
 ## Summary
 
-The Hybrid Navy is the Royal Navy's move to a fleet of crewed ships networked with uncrewed surface and undersea vessels. The [[Intelligence/defence-landscape/Defence Investment Plan 2026|Defence Investment Plan 2026]] (30 June 2026) made it the centre of the maritime plan. It **replaces both the Type 83 destroyer and Type 32 frigate concepts** with a hybrid fleet of uncrewed and crewed vessels, driven by the Royal Navy with the NAD Group.
+The Hybrid Navy is the Royal Navy's move to a fleet of crewed ships networked with uncrewed surface and undersea vessels. The [[Intelligence/defence-landscape/Defence Investment Plan 2026|Defence Investment Plan 2026]] (30 June 2026) made it the centre of the maritime plan. It **replaces both the Type 83 destroyer and Type 32 frigate concepts** with a hybrid fleet of uncrewed and crewed vessels, driven by the Royal Navy with National Armaments.
 
 For a founder, this is a large new maritime opening for SMEs: autonomy, sensors, payloads, communications, AI and the data links that join uncrewed vessels to crewed ones.
 

@@ -1,7 +1,7 @@
 ---
 type: map
 status: active
-last_reviewed: 2026-11-28
+last_reviewed: 2026-12-27
 absorbs: [bid-0016]
 tags: [calendar, events, defence, reference]
 ---
@@ -12,16 +12,22 @@ The recurring UK and international defence events worth tracking. Each series wi
 
 ## UK exhibitions and trade shows
 
-Dates checked on 15 October 2026 against the organisers' sites and gov.uk. On 28 November 2026 one regional summit that had passed was removed; the other dates were not checked again. Items marked *press* come from a trade-body or press listing rather than the organiser's own page; confirm before you book.
+Dates checked on 15 October 2026 against the organisers' sites and gov.uk. On 28 November 2026 one regional summit that had passed was removed; the other dates were not checked again. On 27 December 2026 the DPRTE and Security and Policing dates were checked again, and SDSC-UK, UDT, ITEC, The Security Event, DroneX, International Security Expo, Future Soldier Technology and the Combined Naval Event date were added, all from the organisers' sites. Items marked *press* come from a trade-body or press listing rather than the organiser's own page; confirm before you book.
 
 | Event | Cadence | Venue | Next edition | What it is |
 |---|---|---|---|---|
 | [[Intelligence/events/DSEI/About DSEI\|DSEI UK]] | Biennial (odd years) | ExCeL London | **7 to 10 September 2027** | The UK's largest defence and security trade show. End-user demonstrations, supplier exhibition, conference programme. |
 | [[Intelligence/events/DPRTE/About DPRTE\|DPRTE]] | Annual, plus regional summits | **Farnborough** | **DPRTE Expo 23 to 24 March 2027**. Regional: Glasgow 26 May 2027; Birmingham 8 June 2027 | Defence Procurement, Research, Technology, Exportability. MOD-engaged conference focused on SMEs and supply-chain entry. |
-| [[Intelligence/events/Security and Policing/About Security and Policing\|Security and Policing]] | Annual | Farnborough, Hampshire | 16 to 18 March 2027 (*press*: ADS listing) | The Home Office's security-and-policing-only trade event. Attendance restricted to visitors approved against Home Office criteria; the homeland-security counterpart to DSEI. |
+| [[Intelligence/events/Security and Policing/About Security and Policing\|Security and Policing]] | Annual | Farnborough, Hampshire | 16 to 18 March 2027 | The Home Office's security-and-policing-only trade event. Attendance restricted to visitors approved against Home Office criteria; the homeland-security counterpart to DSEI. |
 | [[Intelligence/events/Farnborough International Airshow/About Farnborough International Airshow\|Farnborough International Airshow]] | Biennial (even years) | Farnborough, Hampshire | 2028 (2026 edition held 20 to 24 July) | Largest UK aerospace and defence airshow. Trade days plus public days; major defence procurement announcements typical. |
-| [[Intelligence/events/DVD/About DVD\|DVD (Defence Vehicle Dynamics)]] | Biennial (even years) | UTAC Millbrook, Bedfordshire | 2028 (2026 edition held 16 to 17 September) | The UK's land-equipment exhibition. NAD Group and Army-facing, with live vehicle demonstrations on the proving ground. The land-domain counterpart to DSEI. |
+| [[Intelligence/events/DVD/About DVD\|DVD (Defence Vehicle Dynamics)]] | Biennial (even years) | UTAC Millbrook, Bedfordshire | 2028 (2026 edition held 16 to 17 September) | The UK's land-equipment exhibition. National Armaments and Army-facing, with live vehicle demonstrations on the proving ground. The land-domain counterpart to DSEI. |
 | [[Intelligence/events/DSET/About DSET\|DSET]] | Annual | Varies | 2027, dates not yet published (2026 edition held 23 to 25 June) | Defence simulation, education and training conference. |
+| **[SDSC-UK](https://www.sdsc-uk.co.uk/)** | Annual | NEC, Birmingham | 9 to 10 February 2027 | Defence and security technology event, formerly 3CDSE. |
+| **[UDT](https://www.udt-europe.com/)** (Undersea Defence Technology) | Annual | Glasgow | 6 to 8 April 2027 | European event dedicated to undersea defence technology. |
+| **[The Security Event](https://www.thesecurityevent.co.uk/)** | Annual | NEC, Birmingham | 27 to 29 April 2027 | Commercial and enterprise security trade show. |
+| **[ITEC](https://www.itec.co.uk/)** | Annual | ExCeL London | 11 to 13 May 2027 | European defence training, education and simulation exhibition and conference. |
+| **[DroneX](https://www.dronexpo.co.uk/)** | Annual | ExCeL London | 28 to 29 September 2027 | Drone industry trade show. |
+| **[International Security Expo](https://www.internationalsecurityexpo.com/)** | Annual | Olympia, London | 24 to 25 November 2027 | Security exhibition linking government, industry, academia and end users. |
 
 ## UK conferences and senior-engagement events
 
@@ -40,7 +46,8 @@ Dates checked on 15 October 2026 against the organisers' sites and gov.uk. On 28
 | Event | Cadence | What it is |
 |---|---|---|
 | **AOC Europe** (Association of Old Crows) | Annual | Electronic warfare and electromagnetic operations conference. |
-| **Combined Naval Event (CNE)** | Annual | Naval programmes and capability decision-makers convene. |
+| **[Combined Naval Event](https://www.navyleaders.com/) (CNE)** | Annual | Naval programmes and capability decision-makers convene. Next: 25 to 27 May 2027, Farnborough. |
+| **[Future Soldier Technology](https://www.smgconferences.com/defence/uk/conference/future-soldier-technology)** | Annual | Dismounted soldier equipment and situational awareness. Next: 1 to 3 March 2027, London. |
 | **Defence Geospatial Intelligence (DGI)** | Annual | GEOINT-focused conference; relevant for any earth-observation, mapping, or geospatial-AI work. |
 | **AI in Defence Summit** | Annual | Defence-AI-focused summit; senior MOD, primes, and SMEs. |
 | **Multi-Domain Integration (MDI) Symposium** | Annual | Run alongside the [[CRM/organisations/mod/Integration Design Authority\|Integration Design Authority]] context; multi-domain capability integration. |

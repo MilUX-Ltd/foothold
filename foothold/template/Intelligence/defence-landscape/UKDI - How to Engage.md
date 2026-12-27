@@ -17,7 +17,7 @@ tags: [defence-landscape, uk-defence, ukdi, dasa, innovation, funding, playbook]
 ## What UKDI is
 
 - **Formerly DASA.** DASA became part of UK Defence Innovation when UKDI launched on 1 July 2025. GOV.UK's DASA organisation record was marked as part of UKDI in February 2026.
-- **Launched 1 July 2025**, following the Strategic Defence Review. It sits within the NAD Group; a Director General Innovation manages both UKDI and Dstl.
+- **Launched 1 July 2025**, following the Strategic Defence Review. It sits within National Armaments; a Director General Innovation manages both UKDI and Dstl.
 - **Money.** A ringfenced budget of **at least £400m a year**, totalling **£1.6bn** to 2030 in the [[Intelligence/defence-landscape/Defence Investment Plan 2026|Defence Investment Plan 2026]].
 - **Five themes** that set what it buys:
   1. **Autonomy**: trusted, independently operating systems across land, sea, air and space.

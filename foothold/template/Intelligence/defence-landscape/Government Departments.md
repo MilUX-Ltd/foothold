@@ -19,7 +19,7 @@ UK Government departments with roles in defence, security, and innovation procur
 
 ## Departments
 
-- **Ministry of Defence (MOD).** Central department for defence. Most internal MOD bodies sit under the NAD Group structure. See [[Intelligence/defence-landscape/MOD Structure|MOD Structure]] for the detail.
+- **Ministry of Defence (MOD).** Central department for defence. Most internal MOD bodies sit under the National Armaments structure. See [[Intelligence/defence-landscape/MOD Structure|MOD Structure]] for the detail.
 - [[CRM/organisations/government/Cabinet Office|Cabinet Office]]. Coordinates cross-government security policy. Houses [[CRM/organisations/government/National Security Secretariat|National Security Secretariat (NSS)]], [[CRM/organisations/government/Resilience Directorate|Resilience Directorate]], [[CRM/organisations/government/UK Integrated Security Fund|UK Integrated Security Fund (UKISF)]], and the Joint Intelligence Organisation. Since July 2026 it also holds AI strategy, public-sector AI adoption and the AI Security Institute. UK Security Vetting is part of the Cabinet Office; see [[Intelligence/defence-landscape/Security Clearance Primer|Security Clearance Primer]].
 - [[CRM/organisations/government/BIST|BIST (Department for Business, Innovation, Science and Trade)]], formerly the Department for Business and Trade. Business growth, trade, and now science and innovation. Sponsors [[CRM/organisations/government/UKRI|UKRI]] and [[CRM/organisations/government/ARIA|ARIA]]; the [[CRM/organisations/government/UK Space Agency|UK Space Agency]] and the Export Control Joint Unit are part of it; it works with the British Business Bank. The Investment Security Unit is moving to it (see below).
 - **Department for Digital, Culture, Media and Sport (DCMS).** Expanded in July 2026 to take digital: the Government Digital Service, telecoms, online safety and digital identity policy.
@@ -42,7 +42,7 @@ Many defence-relevant programmes are joint between MOD and another department. K
 - **MOD + BIST.** Research and innovation funding (UKRI and Innovate UK, ARIA), export licensing through ECJU, and investment screening. The MOD's own innovation route is UK Defence Innovation (UKDI, formerly DASA).
 - **MOD + Home Office.** Border, counter-terror, and resilience-adjacent technology. See the Home Office front doors below.
 - **MOD + Cabinet Office.** National-security strategy, resilience, integrated security planning, vetting, and government AI.
-- **MOD exports.** Defence export promotion moved from DBT to the MOD in July 2025. The Defence Investment Plan (30 June 2026) describes UK Defence and Security Exports (UKDSE) as now inside the NAD Group, in NA-Intl; gov.uk's UKDSE page still says it is part of BIST, so check gov.uk if in doubt.
+- **MOD exports.** Defence export promotion moved from DBT to the MOD in July 2025. The Defence Investment Plan (30 June 2026) describes UK Defence and Security Exports (UKDSE) as now inside National Armaments, in NA-Intl; gov.uk's UKDSE page still says it is part of BIST, so check gov.uk if in doubt.
 
 ## Home Office front doors for security suppliers
 
