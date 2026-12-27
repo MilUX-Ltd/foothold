@@ -1,5 +1,17 @@
 # Foothold changelog
 
+## 2.8.4, 2026-12-27
+
+The MOD's National Armaments Director Group (NAD Group) is now called National Armaments, and the pack uses the new name. Run `/foothold-update` to bring this release in; the changed pages under `Intelligence/` and `CRM/` are listed and need one yes, and the others are shown file by file.
+
+**Changed**
+
+- **National Armaments replaces the NAD Group** across the defence landscape and organisation pages, following GOV.UK. The nine areas are the same. The folder and file keep the old name, so links in your vault still work.
+- **DE&S is shown as closed** and merged into National Armaments, as GOV.UK records it. The National Armaments Delivery Executive page says GOV.UK does not use that name.
+- **The Defence Events Calendar** adds SDSC-UK, UDT, The Security Event, ITEC, DroneX, International Security Expo and Future Soldier Technology, and the date of the Combined Naval Event.
+- **The Security Clearance Primer** names the MOD's Industry Security Assurance Centre, which helps companies get facility clearance.
+- **NATO and International** adds the Export Support Team and the UK Capability Showcase.
+
 ## 2.8.3, 2026-12-17
 
 One defence landscape page has been brought up to date from its public sources. Run `/foothold-update` to bring this release in; the changed pages are shown file by file.
