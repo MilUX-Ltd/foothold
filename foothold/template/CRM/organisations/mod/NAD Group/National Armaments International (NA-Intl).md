@@ -4,7 +4,7 @@ name: National Armaments International
 acronym: NA-Intl
 former_name: International Collaboration & Exports (ICE)
 led_by: DG International
-parent: "[[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]"
+parent: "[[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]"
 status: active
 category: mod-component
 renamed: 2026-04-13
@@ -27,7 +27,7 @@ tags:
 
 ## Summary
 
-NA-Intl unifies Defence exports and international collaboration functions into a single organisation that strengthens UK defence capabilities and economic growth. It forges long-term international partnerships, drives defence exports and capability collaboration, and co-develops cutting-edge solutions with allies, partners, and industry. It works across government, international partners, industry and academia, and across the NAD Group, so exportability and collaboration are considered in capability decisions.
+NA-Intl unifies Defence exports and international collaboration functions into a single organisation that strengthens UK defence capabilities and economic growth. It forges long-term international partnerships, drives defence exports and capability collaboration, and co-develops cutting-edge solutions with allies, partners, and industry. It works across government, international partners, industry and academia, and across National Armaments, so exportability and collaboration are considered in capability decisions.
 
 It houses **UK Defence and Security Exports (UKDSE)**, now operating under the broader "International Collaboration and Exports" banner inside the MOD, and **MOD Saudi Armed Forces Projects (MODSAP)** — the long-standing UK–Saudi Arabia government-to-government programme — alongside the wider international collaboration relationships across NAD.
 
@@ -37,7 +37,7 @@ Led by **DG International**. The mix of role titles below DG level ('Deputy Dire
 
 ## UK Defence and Security Exports (UKDSE)
 
-Helps UK defence, cyber, and physical security companies to export, and helps overseas defence companies invest in the UK. Following a Machinery of Government change effective **31 July 2025**, responsibility for defence exports promotion moved from the Department for Business and Trade (DBT) to the Ministry of Defence (MOD); the UKDSE team moved across as part of that change and is now positioned under "International Collaboration and Exports", which sits as NA-Intl inside the NAD Group. The Defence Investment Plan (30 June 2026) confirms UKDSE is now in the NAD Group. BIST's gov.uk page still lists a UK Defence and Security Exports group, and gov.uk's UKDSE page still says it is part of BIST, so check gov.uk if in doubt. For SMEs, the MOD's [SME Defence Export Faculty](https://www.gov.uk/guidance/sme-defence-export-faculty) is the starting point.
+Helps UK defence, cyber, and physical security companies to export, and helps overseas defence companies invest in the UK. Following a Machinery of Government change effective **31 July 2025**, responsibility for defence exports promotion moved from the Department for Business and Trade (DBT) to the Ministry of Defence (MOD); the UKDSE team moved across as part of that change and is now positioned under "International Collaboration and Exports", which sits as NA-Intl inside National Armaments. The Defence Investment Plan (30 June 2026) confirms UKDSE is now in National Armaments. BIST's gov.uk page still lists a UK Defence and Security Exports group, and gov.uk's UKDSE page still says it is part of BIST, so check gov.uk if in doubt. For SMEs, the MOD's [SME Defence Export Faculty](https://www.gov.uk/guidance/sme-defence-export-faculty) is the starting point.
 
 GOV.UK: [UK Defence and Security Exports](https://www.gov.uk/government/organisations/uk-defence-and-security-exports); [About us](https://www.gov.uk/government/organisations/uk-defence-and-security-exports/about); [Contacts at UK Defence and Security Exports](https://www.gov.uk/government/publications/contacts-at-uk-defence-and-security-exports). Wikipedia: [UK Defence and Security Exports](https://en.wikipedia.org/wiki/UK_Defence_and_Security_Exports).
 
@@ -55,9 +55,9 @@ Headline figures from [UK Defence Export Statistics 2024](https://www.gov.uk/gov
 
 ## Related
 
-### Inside NAD Group
+### Inside National Armaments
 
-- [[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]: parent organisation.
+- [[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]: parent organisation.
 - [[CRM/organisations/mod/NAD Group/National Armaments Commercial & Industry (NA-C&I)|National Armaments Commercial & Industry (NA-C&I)]]: peer pillar; UK shipbuilding industry strategy.
 - [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)|National Armaments Innovation (NA-Innov)]]: peer pillar; innovation function.
 

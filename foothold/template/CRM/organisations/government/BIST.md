@@ -44,7 +44,7 @@ BIST supports businesses to invest, innovate, export and grow, and now holds sci
 
 ## Defence exports
 
-Defence export promotion moved from DBT to the MOD in July 2025. The Defence Investment Plan (30 June 2026) describes UK Defence and Security Exports (UKDSE) as now inside the NAD Group, in [[CRM/organisations/mod/NAD Group/National Armaments International (NA-Intl)|NA-Intl]]. BIST's gov.uk page still lists a UK Defence and Security Exports group, so treat the MOD as the home for defence export support and check gov.uk if in doubt. SMEs can use the MOD's [SME Defence Export Faculty](https://www.gov.uk/guidance/sme-defence-export-faculty) (27 May 2026).
+Defence export promotion moved from DBT to the MOD in July 2025. The Defence Investment Plan (30 June 2026) describes UK Defence and Security Exports (UKDSE) as now inside National Armaments, in [[CRM/organisations/mod/NAD Group/National Armaments International (NA-Intl)|NA-Intl]]. BIST's gov.uk page still lists a UK Defence and Security Exports group, so treat the MOD as the home for defence export support and check gov.uk if in doubt. SMEs can use the MOD's [SME Defence Export Faculty](https://www.gov.uk/guidance/sme-defence-export-faculty) (27 May 2026).
 
 ## Sources
 

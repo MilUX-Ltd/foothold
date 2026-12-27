@@ -43,7 +43,7 @@ Nearly half of accepted suppliers are SMEs, the vast majority based in the UK. T
 
 ## Strategic context
 
-HTCDF underpins UK indigenous hypersonic capability development at a moment when hypersonics are a peer-competitor priority area globally. Sits inside the wider NAD Group structure under the post-April-2026 reorganisation, alongside the wider Defence Industrial Strategy 2025.
+HTCDF underpins UK indigenous hypersonic capability development at a moment when hypersonics are a peer-competitor priority area globally. Sits inside the wider National Armaments structure under the post-April-2026 reorganisation, alongside the wider Defence Industrial Strategy 2025.
 
 ## Source material
 

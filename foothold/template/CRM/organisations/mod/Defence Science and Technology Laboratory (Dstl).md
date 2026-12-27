@@ -36,7 +36,7 @@ The MOD is both Dstl's owner and its main customer. The MOD Chief Operating Offi
 
 ## Where it sits
 
-gov.uk places Dstl, together with UK Defence Innovation (UKDI), in National Armaments Innovation (NA-Innov), one of the nine areas of the National Armaments Director Group ([gov.uk: NAD Group](https://www.gov.uk/government/groups/national-armaments-director-nad-group)). That page now carries a notice that the group is superseded by a [National Armaments](https://www.gov.uk/government/organisations/national-armaments) organisation page, with no date given. See [[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]] and [[Intelligence/defence-landscape/MOD Structure|MOD Structure]].
+gov.uk places Dstl, together with UK Defence Innovation (UKDI), in National Armaments Innovation (NA-Innov), one of the nine areas of [National Armaments](https://www.gov.uk/government/organisations/national-armaments). The source is the earlier [NAD Group page](https://www.gov.uk/government/groups/national-armaments-director-nad-group), which gov.uk has marked as superseded; the new page names the nine areas but not the bodies inside them. See [[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]] and [[Intelligence/defence-landscape/MOD Structure|MOD Structure]].
 
 The Dstl "About" page on gov.uk still says the Defence and Security Accelerator is part of Dstl. Other gov.uk pages say it became part of UKDI. This pack follows the later pages: see [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)|National Armaments Innovation (NA-Innov)]].
 
@@ -63,7 +63,7 @@ Programme pages in this pack that involve Dstl include [[Intelligence/defence-la
 ### Inside NA-Innov
 
 - [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)|National Armaments Innovation (NA-Innov)]]: parent area; also holds UKDI.
-- [[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]: wider group.
+- [[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]: wider group.
 - [[CRM/organisations/mod/Defence Wargaming Centre|Defence Wargaming Centre]]: the pack lists Dstl as its parent.
 
 ### Wider context
@@ -82,5 +82,5 @@ Programme pages in this pack that involve Dstl include [[Intelligence/defence-la
 - GOV.UK: [R-Cloud for suppliers](https://www.gov.uk/guidance/r-cloud-for-suppliers).
 - GOV.UK: [Security requirements for selling to or working with Dstl](https://www.gov.uk/guidance/security-requirements-for-selling-to-or-working-with-dstl).
 - GOV.UK: [Dstl Framework Document, March 2025](https://www.gov.uk/government/publications/defence-science-and-technology-laboratory-framework-document/defence-science-and-technology-laboratory-dstl-framework-document-july-2021).
-- GOV.UK: [National Armaments Director Group](https://www.gov.uk/government/groups/national-armaments-director-nad-group) and [National Armaments](https://www.gov.uk/government/organisations/national-armaments).
+- GOV.UK: [National Armaments](https://www.gov.uk/government/organisations/national-armaments).
 - GOV.UK: [Dstl annual reports and accounts](https://www.gov.uk/government/collections/dstl-annual-reports-and-accounts) for current staffing and spend.

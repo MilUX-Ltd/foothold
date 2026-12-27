@@ -4,7 +4,7 @@ name: National Armaments Corporate
 acronym: NA-C
 former_name: Corporate & Shared Services
 led_by: DG Corporate (also Senior Responsible Owner for NAD Group implementation)
-parent: "[[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]"
+parent: "[[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]"
 renamed: 2026-04-13
 status: active
 category: mod-component
@@ -29,7 +29,7 @@ tags:
 
 ## Summary
 
-The integrated and streamlined corporate services pillar for the NAD Group and the wider MOD. Bringing together expertise and services from across the NAD Group into a unified, leaner, and more efficient Corporate structure, with a shared purpose of improved war readiness: streamlining operations, strengthening collaboration, and aligning with Defence-wide best practices.
+The integrated and streamlined corporate services pillar for National Armaments and the wider MOD. Bringing together expertise and services from across National Armaments into a unified, leaner, and more efficient Corporate structure, with a shared purpose of improved war readiness: streamlining operations, strengthening collaboration, and aligning with Defence-wide best practices.
 
 Sponsored Public Bodies aligned to NA-C:
 
@@ -126,9 +126,9 @@ Single source procurement is used when there is only one potential supplier (for
 
 ## Related
 
-### Inside NAD Group
+### Inside National Armaments
 
-- [[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]: parent organisation.
+- [[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]: parent organisation.
 - [[CRM/organisations/mod/NAD Group/National Armaments Materiel (NA-M)|National Armaments Materiel (NA-M)]]: peer pillar; former DE&S Core Delivery.
 - [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)|National Armaments Innovation (NA-Innov)]]: peer pillar.
 

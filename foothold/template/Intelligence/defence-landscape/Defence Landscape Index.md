@@ -2,7 +2,7 @@
 type: index
 name: Defence Landscape Index
 status: active
-last_updated: 2026-11-28
+last_updated: 2026-12-27
 source: based on the inink Hitchhiker's Guide to the Valley of Death
 source-url: https://inink.io/hitchhikers-guide-to-the-valley-of-death/
 tags:
@@ -38,7 +38,7 @@ Each map covers one functional view over the landscape. Entities are wikilinked 
 - [[Intelligence/defence-landscape/Cyber Essentials|Cyber Essentials]]. What the five controls ask, what they do not cover, and the April 2026 automatic fails.
 - [[Intelligence/defence-landscape/Defence Cyber Certification|Defence Cyber Certification]]. Cyber Security Model version 4, DCC Level 0 and the MOD's request for 31 December 2026.
 - [[Intelligence/defence-landscape/Government Departments|Government Departments]]. HMG departments with defence and security roles.
-- [[Intelligence/defence-landscape/MOD Structure|MOD Structure]]. MOD internal organisation, including the NAD Group.
+- [[Intelligence/defence-landscape/MOD Structure|MOD Structure]]. MOD internal organisation, including National Armaments.
 - [[Intelligence/defence-landscape/Innovation Organisations|Innovation Organisations]]. UKDI (formerly DASA), BattleLab, jHub, Dstl, and innovation units.
 - [[Intelligence/defence-landscape/Centres of Excellence|Centres of Excellence]]. Defence AI Centre, Wargaming Centre, Digital Engineering, drone hub, T&E.
 - [[Intelligence/defence-landscape/Security and Intelligence|Security and Intelligence]]. MI5, MI6, GCHQ, NCSC, JTAC, ACE.
@@ -57,7 +57,7 @@ Per-entity catalogues (one folder of pages per category):
 
 **The Valley of Death.** The gap between successful innovation or demonstration and actual procurement or deployment in defence. SMEs often struggle to cross this gap due to the complexity of MOD procurement, long timelines, and the challenge of navigating from a UKDI (formerly DASA) competition win to a funded programme of record.
 
-**Defence Reform and the Strategic Defence Review (SDR).** Reshaping the landscape significantly in 2025-2026. Many organisations are being restructured, merged, or created. The major structural change is the establishment of the **National Armaments Director Group (NAD Group)** in March 2025, bringing DE&S, Dstl, DIO, Defence Digital, Defence Support and the innovation functions into nine areas under a single enterprise. See [[Intelligence/defence-landscape/MOD Structure|MOD Structure]].
+**Defence Reform and the Strategic Defence Review (SDR).** Reshaping the landscape significantly in 2025-2026. Many organisations are being restructured, merged, or created. The major structural change is the establishment of **National Armaments** in March 2025 (called the National Armaments Director Group, or NAD Group, until November 2026), bringing DE&S, Dstl, DIO, Defence Digital, Defence Support and the innovation functions into nine areas under a single enterprise. See [[Intelligence/defence-landscape/MOD Structure|MOD Structure]].
 
 **The Defence Investment Plan (30 June 2026).** The four-year spending plan that turns the SDR into budget lines, and cancels some programmes. See [[Intelligence/defence-landscape/Defence Investment Plan 2026|Defence Investment Plan 2026]].
 

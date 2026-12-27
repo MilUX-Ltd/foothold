@@ -5,7 +5,7 @@ name: What's New in the Defence Landscape
 parent: "[[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]]"
 status: active
 created: 2026-10-15
-last_reviewed: 2026-10-15
+last_reviewed: 2026-12-27
 tags:
   - defence-landscape
   - updates
@@ -14,6 +14,13 @@ tags:
 # What's New in the Defence Landscape
 
 What changed in Foothold's defence landscape pages, and when, newest first. Run `/foothold-update` to bring each change into your vault. Every change is checked against a public source, linked from the page it changed.
+
+## 27 December 2026
+
+- **The NAD Group is now called National Armaments.** gov.uk published the [new organisation page](https://www.gov.uk/government/organisations/national-armaments) on 4 November 2026. The nine areas are the same. DE&S is closed on gov.uk and recorded as merged into National Armaments. See [[Intelligence/defence-landscape/MOD Structure|MOD Structure]].
+- **Who to ask about company clearances.** [[Intelligence/defence-landscape/Security Clearance Primer|Security Clearance Primer]] names the MOD's Industry Security Assurance Centre.
+- **Export help.** [[Intelligence/defence-landscape/NATO and International|NATO and International]] adds the Export Support Team and the UK Capability Showcase.
+- [[Intelligence/events/Defence Events Calendar|Defence Events Calendar]] adds seven UK events and the date of the Combined Naval Event.
 
 ## 15 October 2026 (Foothold 2.2.0)
 

@@ -54,7 +54,7 @@ This consolidation is the headline structural change in UK defence innovation si
 ### Wider context
 
 - [[CRM/organisations/mod/NAD Group/National Armaments Materiel (NA-M)|DE&S / NA-M]]: FCI's original home; still operationally tightly coupled.
-- [[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]: grandparent through UKDI.
+- [[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]: grandparent through UKDI.
 - [[Intelligence/defence-landscape/MOD Structure|MOD Structure]]: landscape map.
 - [[Intelligence/defence-landscape/Innovation Organisations|Innovation Organisations]]: wider innovation context.
 

@@ -14,7 +14,7 @@ The publications that orient a new defence-sector founder fastest. Curated for f
 
 | Publication | Why it matters |
 |---|---|
-| [Strategic Defence Review 2025: Making Britain Safer Secure at Home, Strong Abroad](https://www.gov.uk/government/publications/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad) | The post-2025 strategic baseline. Shapes the structural reforms (UKDI, CSOC, NAD Group). |
+| [Strategic Defence Review 2025: Making Britain Safer Secure at Home, Strong Abroad](https://www.gov.uk/government/publications/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad) | The post-2025 strategic baseline. Shapes the structural reforms (UKDI, CSOC, National Armaments). |
 | [Defence Industrial Strategy 2025 (PDF)](https://assets.publishing.service.gov.uk/media/68bea3fc223d92d088f01d69/Defence_Industrial_Strategy_2025_-_Making_Defence_an_Engine_for_Growth.pdf) | "Making Defence an Engine for Growth." Defence-tech industry direction post-SDR. |
 | [The Defence Investment Plan (MOD and HM Treasury, 30 June 2026)](https://www.gov.uk/government/publications/the-defence-investment-plan) | £298bn over four years (FY26/27 to FY29/30): the budget lines that put the SDR into effect, plus the cancellations. Read as a demand signal in [[Intelligence/defence-landscape/Defence Investment Plan 2026\|Defence Investment Plan 2026]]. |
 | [UK Space Strategy (8 September 2026)](https://www.gov.uk/government/publications/uk-space-strategy) | UK Space Agency, BIST and MOD strategy: £7.8bn of investment to 2030 across civil and defence space. |
@@ -26,7 +26,7 @@ The publications that orient a new defence-sector founder fastest. Curated for f
 | [Integrated Review: Global Britain in a Competitive Age (2021)](https://www.gov.uk/government/publications/global-britain-in-a-competitive-age-the-integrated-review-of-security-defence-development-and-foreign-policy) | Cross-domain UK security policy. National Cyber Force was announced here. |
 | [Integrated Review Refresh (2023)](https://www.gov.uk/government/publications/integrated-review-refresh-2023-responding-to-a-more-contested-and-volatile-world) | Sharper response to Russia / Ukraine and the wider 2020s threat environment. |
 | [Defence Command Paper 2023 Refresh](https://www.gov.uk/government/publications/defence-command-paper-2023-defences-response-to-a-more-contested-and-volatile-world) | Operationalises the Integrated Review for Defence. |
-| [Defence Reform Act 2014 collection](https://www.gov.uk/government/collections/defence-reform-act-2014) | The legislative basis for the DE&S model; still relevant as the post-2026 NAD Group structure inherits its delegations. |
+| [Defence Reform Act 2014 collection](https://www.gov.uk/government/collections/defence-reform-act-2014) | The legislative basis for the DE&S model; still relevant as the post-2026 National Armaments structure inherits its delegations. |
 | [How Defence Works (PDF, V6.0, Sep 2020)](https://assets.publishing.service.gov.uk/media/5f6a2232e90e073fd9f7f466/20200922-How_Defence_Works_V6.0_Sep_2020.pdf) | The MOD's own primer on how the Department is structured and how decisions flow. Older but still the canonical orientation document. |
 | [The UK's nuclear deterrent: the National Endeavour explained](https://www.gov.uk/government/publications/uk-nuclear-deterrence-factsheet/the-uks-nuclear-deterrent-the-national-endeavour-explained) | Clear primer on the Defence Nuclear Enterprise. |
 
@@ -165,7 +165,7 @@ Defence moves on announcements. These free alerts tell you when the official sou
 
 This is a reference index, not a curriculum. Reading the right dozen beats reading a hundred. The faster route in:
 
-1. **Start with three**: [How Defence Works](https://assets.publishing.service.gov.uk/media/5f6a2232e90e073fd9f7f466/20200922-How_Defence_Works_V6.0_Sep_2020.pdf) (the MOD's own primer on how the Department is structured and how decisions flow, version 6.0, September 2020; it predates the NAD Group, UKDI and CSOC, so read it alongside [[Intelligence/defence-landscape/MOD Structure|MOD Structure]]), the SDR 2025, and the Procurement Act 2023 short guide for suppliers.
+1. **Start with three**: [How Defence Works](https://assets.publishing.service.gov.uk/media/5f6a2232e90e073fd9f7f466/20200922-How_Defence_Works_V6.0_Sep_2020.pdf) (the MOD's own primer on how the Department is structured and how decisions flow, version 6.0, September 2020; it predates National Armaments, UKDI and CSOC, so read it alongside [[Intelligence/defence-landscape/MOD Structure|MOD Structure]]), the SDR 2025, and the Procurement Act 2023 short guide for suppliers.
 2. **Then the money and the direction**: the Defence Industrial Strategy 2025 and the Defence Investment Plan (2026), read as a demand signal in [[Intelligence/defence-landscape/Defence Investment Plan 2026|Defence Investment Plan 2026]].
 3. **One innovation anchor**: read How to work with UKDI, and the Defence AI Playbook before any AI pitch.
 4. **One doctrinal touch**: skim Global Strategic Trends.

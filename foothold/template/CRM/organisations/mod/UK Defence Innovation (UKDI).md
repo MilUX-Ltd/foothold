@@ -33,10 +33,10 @@ This page says what UKDI is. For what is open now and how to start a conversatio
 
 ## Where it sits
 
-UKDI is part of the Ministry of Defence ([gov.uk organisation page](https://www.gov.uk/government/organisations/uk-defence-innovation)). Within the MOD it sits in the National Armaments Director (NAD) Group, in the National Armaments Innovation area, which gov.uk lists as including Dstl and UKDI ([gov.uk: NAD Group](https://www.gov.uk/government/groups/national-armaments-director-nad-group)).
+UKDI is part of the Ministry of Defence ([gov.uk organisation page](https://www.gov.uk/government/organisations/uk-defence-innovation)). Within the MOD it sits in National Armaments, in the National Armaments Innovation area. gov.uk listed that area as including Dstl and UKDI on its earlier [NAD Group page](https://www.gov.uk/government/groups/national-armaments-director-nad-group), now marked as superseded by [National Armaments](https://www.gov.uk/government/organisations/national-armaments).
 
 - [[CRM/organisations/mod/NAD Group/National Armaments Innovation (NA-Innov)|National Armaments Innovation (NA-Innov)]]: parent area, and the pack's fuller page on UKDI, Dstl and the Defence Investment Unit.
-- [[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]: the wider group.
+- [[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]: the wider group.
 - The Rapid Innovation Team, for urgent operational problems using commercially available technology, sits inside UKDI: [[CRM/organisations/mod/Rapid Innovation Team|Rapid Innovation Team]].
 - UKDI works with Dstl, the British Army and the Department for Transport on individual competitions, as its gov.uk news page shows. The UKDI Help Centre uses a Dstl email address.
 
@@ -80,7 +80,7 @@ The step-by-step is in [[Intelligence/defence-landscape/UKDI - How to Engage|UKD
 - GOV.UK: [Launch of new body to harness innovative tech for the UK's Armed Forces](https://www.gov.uk/government/news/launch-of-new-body-to-harness-innovative-tech-for-the-uks-armed-forces) (1 July 2025).
 - GOV.UK: [A new era for Defence Innovation: DASA, DIU and DE&S FCI unite under UKDI](https://www.gov.uk/guidance/a-new-era-for-defence-innovation-dasa-diu-and-des-fci-unite-under-uk-defence-innovation-ukdi) (1 July 2025).
 - GOV.UK: [UKDI unifies innovation to accelerate frontline capabilities](https://www.gov.uk/government/news/ukdi-unifies-innovation-to-accelerate-frontline-capabilities-and-drive-national-growth) (15 July 2026).
-- GOV.UK: [National Armaments Director Group](https://www.gov.uk/government/groups/national-armaments-director-nad-group).
+- GOV.UK: [National Armaments](https://www.gov.uk/government/organisations/national-armaments).
 - GOV.UK: [How to work with UK Defence Innovation (UKDI)](https://www.gov.uk/guidance/how-to-work-with-uk-defence-innovation-ukdi) (updated 15 October 2026).
 - GOV.UK: [Advice for UKDI prospective applicants](https://www.gov.uk/guidance/advice-for-uk-defence-innovation-ukdi-prospective-applicants) (updated 23 September 2026).
 - GOV.UK: [UKDI live funding opportunities](https://www.gov.uk/government/collections/live-funding-opportunities) (updated 23 November 2026).

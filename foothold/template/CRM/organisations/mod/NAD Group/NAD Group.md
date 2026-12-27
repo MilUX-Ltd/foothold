@@ -1,13 +1,13 @@
 ---
 type: organisation
-name: National Armaments Director Group
-acronym: NAD Group
+name: National Armaments
+former_name: National Armaments Director Group (NAD Group)
 led_by: National Armaments Director
 established: 2025-03
 restructured: 2026-04-13
 status: active
 category: mod-component
-last_updated: 2026-11-28
+last_updated: 2026-12-27
 tags:
   - government
   - defence
@@ -15,19 +15,21 @@ tags:
   - nad-group
 ---
 
-# National Armaments Director Group (NAD Group)
+# National Armaments
 
 ## Overview
 
-The National Armaments Director Group (NAD Group) is a senior-level organisation within UK Defence responsible for delivering warfighting capability. Established March 2025; restructured 13 April 2026 with new identity, branding, and consolidated leadership under nine areas, one of which is National Armaments Infrastructure (the Defence Infrastructure Organisation). NAD Group oversees the acquisition, integration, fielding, and in-service support of military capability across multiple value streams and mission threads.
+> **Formerly the National Armaments Director Group (NAD Group).** gov.uk published a National Armaments organisation page on 4 November 2026 and marks its NAD Group page as superseded by it. The nine areas have not changed. Some gov.uk pages still use the old name, and this page keeps its old file name so that links in your vault still work.
 
-NAD Group is led by the **National Armaments Director**.
+National Armaments is a senior-level organisation within UK Defence responsible for delivering warfighting capability. Established March 2025; restructured 13 April 2026 with new identity, branding, and consolidated leadership under nine areas, one of which is National Armaments Infrastructure (the Defence Infrastructure Organisation). National Armaments oversees the acquisition, integration, fielding, and in-service support of military capability across multiple value streams and mission threads.
 
-**GOV.UK:** [National Armaments Director (NAD) Group](https://www.gov.uk/government/groups/national-armaments-director-nad-group)
+National Armaments is led by the **National Armaments Director**.
 
-> **How gov.uk lists it (checked 15 October 2026).** The gov.uk NAD Group page lists nine areas: NA-Intl, NA-P&P, NA-M (formerly part of DE&S), NA-Innov (Dstl and UKDI, formerly DASA), NA-L&S (formerly Defence Support), NA-D&D (formerly Defence Digital), NA-C&I (including the National Shipbuilding Office), NA-C (Corporate Services Modernisation and Defence Business Services) and National Armaments Infrastructure (the DIO). It counts the DIO as one of the nine and does not list Finance as an area. Where this page and gov.uk differ, gov.uk wins. [[Intelligence/defence-landscape/MOD Structure|MOD Structure]] follows the gov.uk list.
+**GOV.UK:** [National Armaments](https://www.gov.uk/government/organisations/national-armaments); [About us](https://www.gov.uk/government/organisations/national-armaments/about)
 
-## NAD Group Structure (post-13 April 2026)
+> **How gov.uk lists it (checked 27 December 2026).** gov.uk's [About us page](https://www.gov.uk/government/organisations/national-armaments/about) names the nine areas below. What sits inside each comes from the earlier [NAD Group page](https://www.gov.uk/government/groups/national-armaments-director-nad-group), as checked on 15 October 2026: NA-Intl, NA-P&P, NA-M (formerly part of DE&S), NA-Innov (Dstl and UKDI, formerly DASA), NA-L&S (formerly Defence Support), NA-D&D (formerly Defence Digital), NA-C&I (including the National Shipbuilding Office), NA-C (Corporate Services Modernisation and Defence Business Services) and National Armaments Infrastructure (the DIO). It counts the DIO as one of the nine and does not list Finance as an area. Where this page and gov.uk differ, gov.uk wins. [[Intelligence/defence-landscape/MOD Structure|MOD Structure]] follows the gov.uk list.
+
+## National Armaments Structure (post-13 April 2026)
 
 Nine areas, as gov.uk lists them; National Armaments Infrastructure is the Defence Infrastructure Organisation (name retained). Brand and naming consolidation announced 13 April 2026 by the National Armaments Director.
 
@@ -45,7 +47,7 @@ Nine areas, as gov.uk lists them; National Armaments Infrastructure is the Defen
 
 [[CRM/organisations/mod/NAD Group/NAD Group Finance|NAD Group Finance]] is the Group's finance function, led by a Group Finance Director. gov.uk does not list Finance as an area, so it is a corporate function, not a tenth area.
 
-The Defence Investment Plan (30 June 2026, paragraph 20) places a **Defence Investment Unit** within the NAD Group as the MOD's centre of expertise for finance and investment. It does not say which area it sits in.
+The Defence Investment Plan (30 June 2026, paragraph 20) places a **Defence Investment Unit** within National Armaments as the MOD's centre of expertise for finance and investment. It does not say which area it sits in.
 
 The mix of role titles below DG level ('Deputy Director', 'Head of', 'Lead') reflects current local nuances across the Group and will be standardised as the new operating conditions are confirmed.
 
@@ -55,14 +57,14 @@ The mix of role titles below DG level ('Deputy Director', 'Head of', 'Lead') ref
 
 ### Former DE&S
 
-- **Defence Equipment & Support (DE&S)** was renamed the **National Armaments Delivery Executive (NADEx)** in April 2026. Core-delivery functions now sit as NA-M. Staff Terms and Conditions unchanged.
+- **Defence Equipment & Support (DE&S)** is [closed on gov.uk](https://www.gov.uk/government/organisations/defence-equipment-and-support), which records it as merged into National Armaments on 31 March 2026. Core-delivery functions now sit as NA-M. See [[CRM/organisations/mod/NAD Group/National Armaments Delivery Executive|National Armaments Delivery Executive]] for the agency's reported new name.
 
 ## Strategic context
 
-NAD Group operates in a strategic environment defined by accelerating technological change, contested supply chains, and adversaries that adapt faster than traditional acquisition cycles. The structural challenge it sets out to solve: fragmented delivery, excessive work in progress, long and variable lead times, weak feedback loops, and governance optimised for compliance rather than operational effect.
+National Armaments operates in a strategic environment defined by accelerating technological change, contested supply chains, and adversaries that adapt faster than traditional acquisition cycles. The structural challenge it sets out to solve: fragmented delivery, excessive work in progress, long and variable lead times, weak feedback loops, and governance optimised for compliance rather than operational effect.
 
 ## Related
 
-- [[Intelligence/defence-landscape/MOD Structure|MOD Structure]] — NAD Group within the MOD
+- [[Intelligence/defence-landscape/MOD Structure|MOD Structure]] — National Armaments within the MOD
 - [[Intelligence/defence-landscape/Innovation Organisations|Innovation Organisations]]: UKDI (formerly DASA), Dstl
 - [[Intelligence/defence-landscape/Defence Landscape Index|Defence Landscape Index]] — defence innovation landscape

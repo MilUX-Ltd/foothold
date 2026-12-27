@@ -4,7 +4,7 @@ name: National Armaments Logistics & Support
 acronym: NA-L&S
 former_name: Defence Support
 led_by: DG Logistics & Support (also Chief Defence Logistics & Support, CDLS, for cross-MOD working)
-parent: "[[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]"
+parent: "[[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]"
 status: active
 category: mod-component
 renamed: 2026-04-13
@@ -26,7 +26,7 @@ tags:
 
 ## Summary
 
-NA-L&S enables, sustains, and modernises the warfighting readiness of the UK Armed Forces through integrated, resilient, efficient Support. It is both a NAD Group delivery pillar and a pan-Defence Functional authority shaping how Support is designed, assured and delivered. It coheres MOD's inventory management, sustainment, and through-life logistics across the Defence enterprise.
+NA-L&S enables, sustains, and modernises the warfighting readiness of the UK Armed Forces through integrated, resilient, efficient Support. It is both a National Armaments delivery pillar and a pan-Defence Functional authority shaping how Support is designed, assured and delivered. It coheres MOD's inventory management, sustainment, and through-life logistics across the Defence enterprise.
 
 A unified Logistics & Support pillar gives the Group clearer authority and accountability, stronger levers to improve availability and sustainment, and a single Support voice focused on enabling warfighting readiness. **The Oil & Pipelines Agency (OPA)** is a sponsored Public Body aligned to NA-L&S.
 
@@ -34,7 +34,7 @@ Led by **DG Logistics & Support**, who also holds the cross-MOD post of **Chief 
 
 ## Role in the landscape
 
-NA-L&S is the new name for what was previously called the **Defence Support** function, established on 1 April 2020 originally under UK Strategic Command (now CSOC). The 13 April 2026 NAD Group reorganisation moved the function under NAD Group leadership while retaining the cross-MOD CDLS post for joint working.
+NA-L&S is the new name for what was previously called the **Defence Support** function, established on 1 April 2020 originally under UK Strategic Command (now CSOC). The 13 April 2026 NAD Group reorganisation moved the function under National Armaments leadership while retaining the cross-MOD CDLS post for joint working.
 
 ### Leadership
 
@@ -68,9 +68,9 @@ Logistics modernisation has involved suppliers such as Leidos. See [ADS Advance:
 
 ## Related
 
-### Inside NAD Group
+### Inside National Armaments
 
-- [[CRM/organisations/mod/NAD Group/NAD Group|NAD Group]]: parent organisation.
+- [[CRM/organisations/mod/NAD Group/NAD Group|National Armaments]]: parent organisation.
 - [[CRM/organisations/mod/NAD Group/National Armaments Materiel (NA-M)|National Armaments Materiel (NA-M)]]: peer pillar; principal customer-side function (purchase and deliver to Front Line Commands).
 - [[CRM/organisations/mod/NAD Group/National Armaments Plans & Portfolios (NA-P&P)|National Armaments Plans & Portfolios (NA-P&P)]]: peer pillar; portfolio sequencing.
 - [[CRM/organisations/mod/NAD Group/Defence Infrastructure Organisation (DIO)|Defence Infrastructure Organisation (DIO)]]: complementary infrastructure function.

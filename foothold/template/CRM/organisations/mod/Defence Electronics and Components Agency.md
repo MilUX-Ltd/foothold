@@ -54,7 +54,7 @@ DE&S Deca is the **global repair hub** for maintenance, repair, overhaul, and up
 
 ## Related
 
-### Inside the NAD Group structure
+### Inside the National Armaments structure
 
 - [[CRM/organisations/mod/NAD Group/National Armaments Materiel (NA-M)|National Armaments Materiel (NA-M)]]: parent.
 - [[CRM/organisations/mod/NAD Group/National Armaments Logistics & Support (NA-L&S)|National Armaments Logistics & Support (NA-L&S)]]: closely related logistics function.
