@@ -1,5 +1,14 @@
 # Foothold changelog
 
+## 2.8.5, 2026-12-29
+
+The Grail Alliance page has been brought up to date from its public sources. Run `/foothold-update` to bring this release in; the changed page under `CRM/` is listed and needs one yes.
+
+**Changed**
+
+- **The Grail Alliance page describes Grail as it is now**: a software platform from Tiberius Aerospace with four products. The Alliance's own website now redirects to Tiberius, whose Grail pages do not mention the Alliance, so the page opens with a warning. The old membership figures and time-saving claims are gone.
+- **The same page says who Grail suits** and lists what to check in its terms before you sign up.
+
 ## 2.8.4, 2026-12-27
 
 The MOD's National Armaments Director Group (NAD Group) is now called National Armaments, and the pack uses the new name. Run `/foothold-update` to bring this release in; the changed pages under `Intelligence/` and `CRM/` are listed and need one yes, and the others are shown file by file.
